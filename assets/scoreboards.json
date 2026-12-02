@@ -1,22 +1,4 @@
 {
- "2026-11-24": [
-  {
-   "gameId": 2026020385,
-   "date": "2026-11-24",
-   "status": "FINAL",
-   "away": "VGK",
-   "awayScore": 5,
-   "home": "EDM",
-   "homeScore": 3,
-   "venue": "Rogers Place",
-   "broadcasts": [
-    "TNT",
-    "HBO MAX",
-    "SN",
-    "TVAS"
-   ]
-  }
- ],
  "2026-11-25": [
   {
    "gameId": 2026020386,
@@ -784,11 +766,11 @@
   {
    "gameId": 2026020436,
    "date": "2026-12-01",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "CGY",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "DET",
-   "homeScore": null,
+   "homeScore": 1,
    "venue": "Little Caesars Arena",
    "broadcasts": [
     "SNW",
@@ -798,11 +780,11 @@
   {
    "gameId": 2026020438,
    "date": "2026-12-01",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "FLA",
-   "awayScore": null,
+   "awayScore": 6,
    "home": "NYI",
-   "homeScore": null,
+   "homeScore": 3,
    "venue": "UBS Arena",
    "broadcasts": [
     "MSGSN",
@@ -812,11 +794,11 @@
   {
    "gameId": 2026020439,
    "date": "2026-12-01",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "VAN",
-   "awayScore": null,
+   "awayScore": 0,
    "home": "WSH",
-   "homeScore": null,
+   "homeScore": 3,
    "venue": "Capital One Arena",
    "broadcasts": [
     "SNP",
@@ -826,11 +808,11 @@
   {
    "gameId": 2026020437,
    "date": "2026-12-01",
-   "status": "19:30 HE",
+   "status": "FINAL",
    "away": "SJS",
-   "awayScore": null,
+   "awayScore": 2,
    "home": "NJD",
-   "homeScore": null,
+   "homeScore": 5,
    "venue": "Prudential Center",
    "broadcasts": [
     "ESPN+",
@@ -842,11 +824,11 @@
   {
    "gameId": 2026020440,
    "date": "2026-12-01",
-   "status": "20:00 HE",
+   "status": "FINAL",
    "away": "COL",
-   "awayScore": null,
+   "awayScore": 6,
    "home": "BOS",
-   "homeScore": null,
+   "homeScore": 3,
    "venue": "TD Garden",
    "broadcasts": [
     "TNT",
@@ -859,11 +841,11 @@
   {
    "gameId": 2026020441,
    "date": "2026-12-01",
-   "status": "20:00 HE",
+   "status": "FINAL",
    "away": "BUF",
-   "awayScore": null,
+   "awayScore": 2,
    "home": "EDM",
-   "homeScore": null,
+   "homeScore": 3,
    "venue": "Rogers Place",
    "broadcasts": [
     "SN",
@@ -875,11 +857,11 @@
   {
    "gameId": 2026020442,
    "date": "2026-12-01",
-   "status": "21:40 HE",
+   "status": "FINAL",
    "away": "DAL",
-   "awayScore": null,
+   "awayScore": 4,
    "home": "SEA",
-   "homeScore": null,
+   "homeScore": 2,
    "venue": "Climate Pledge Arena",
    "broadcasts": [
     "Prime Video",
@@ -890,11 +872,11 @@
   {
    "gameId": 2026020443,
    "date": "2026-12-01",
-   "status": "22:00 HE",
+   "status": "FINAL",
    "away": "MIN",
-   "awayScore": null,
+   "awayScore": 5,
    "home": "ANA",
-   "homeScore": null,
+   "homeScore": 4,
    "venue": "Honda Center",
    "broadcasts": [
     "TVAS",
@@ -906,11 +888,11 @@
   {
    "gameId": 2026020444,
    "date": "2026-12-01",
-   "status": "22:00 HE",
+   "status": "FINAL",
    "away": "VGK",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "LAK",
-   "homeScore": null,
+   "homeScore": 4,
    "venue": "Crypto.com Arena",
    "broadcasts": [
     "SN",
@@ -1706,6 +1688,53 @@
     "Prime Video",
     "NBCSCA",
     "KONG"
+   ]
+  }
+ ],
+ "2026-12-09": [
+  {
+   "gameId": 2026020496,
+   "date": "2026-12-09",
+   "status": "19:00 HE",
+   "away": "DET",
+   "awayScore": null,
+   "home": "NJD",
+   "homeScore": null,
+   "venue": "Prudential Center",
+   "broadcasts": [
+    "TNT",
+    "truTV",
+    "HBO MAX"
+   ]
+  },
+  {
+   "gameId": 2026020497,
+   "date": "2026-12-09",
+   "status": "19:30 HE",
+   "away": "TOR",
+   "awayScore": null,
+   "home": "DAL",
+   "homeScore": null,
+   "venue": "American Airlines Center",
+   "broadcasts": [
+    "Prime",
+    "Prime Video",
+    "KDFI"
+   ]
+  },
+  {
+   "gameId": 2026020498,
+   "date": "2026-12-09",
+   "status": "21:30 HE",
+   "away": "SJS",
+   "awayScore": null,
+   "home": "LAK",
+   "homeScore": null,
+   "venue": "Crypto.com Arena",
+   "broadcasts": [
+    "TNT",
+    "truTV",
+    "HBO MAX"
    ]
   }
  ]

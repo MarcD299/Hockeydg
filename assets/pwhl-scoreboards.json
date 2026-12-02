@@ -1,6 +1,6 @@
 {
  "ligue": "PWHL",
- "date_donnees": "2026-12-01",
+ "date_donnees": "2026-12-02",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-11-30",
@@ -29,7 +29,7 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "matchs": []
  },
  "prochains": [
@@ -192,6 +192,53 @@
      "heure_locale": "7:00 pm (America/Toronto)",
      "heure_he": "7:00pm",
      "arena": "Coca-Cola Coliseum | Toronto"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "matchs": [
+    {
+     "game_id": "372",
+     "date": "2026-12-09",
+     "visiteur": {
+      "code": "OTT",
+      "nom": "Charge d’Ottawa",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/5.png"
+     },
+     "domicile": {
+      "code": "BOS",
+      "nom": "Fleet de Boston",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/New_York)",
+     "heure_he": "7:00pm",
+     "arena": "Agganis Arena | Boston"
+    },
+    {
+     "game_id": "377",
+     "date": "2026-12-09",
+     "visiteur": {
+      "code": "SEA",
+      "nom": "Torrent de Seattle",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png"
+     },
+     "domicile": {
+      "code": "SJ",
+      "nom": "Sea Lions de San Jose",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "10:00 pm (America/Toronto)",
+     "heure_he": "10:00pm",
+     "arena": "SAP Center | San Jose"
     }
    ]
   }
