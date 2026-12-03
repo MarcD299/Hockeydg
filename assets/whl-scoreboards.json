@@ -1,34 +1,8 @@
 {
  "ligue": "WHL",
- "date_donnees": "2026-12-02",
+ "date_donnees": "2026-12-03",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-01",
-  "matchs": [
-   {
-    "game_id": "1023366",
-    "date": "2026-12-01",
-    "visiteur": {
-     "code": "PG",
-     "nom": "Prince George Cougars",
-     "buts": "1",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
-    },
-    "domicile": {
-     "code": "MH",
-     "nom": "Medicine Hat Tigers",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/206.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:00 pm (America/Edmonton)",
-    "heure_he": "8:00pm",
-    "arena": "Co-op Place - Medicine Hat, AB"
-   }
-  ]
- },
- "aujourdhui": {
   "date": "2026-12-02",
   "matchs": [
    {
@@ -37,17 +11,17 @@
     "visiteur": {
      "code": "PG",
      "nom": "Prince George Cougars",
-     "buts": "0",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
     },
     "domicile": {
      "code": "LET",
      "nom": "Lethbridge Hurricanes",
-     "buts": "0",
+     "buts": "5",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:00 pm (America/Edmonton)",
     "heure_he": "8:00pm",
     "arena": "VisitLethbridge.com Arena - Lethbridge, AB"
@@ -58,22 +32,26 @@
     "visiteur": {
      "code": "SPO",
      "nom": "Spokane Chiefs",
-     "buts": "0",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png"
     },
     "domicile": {
      "code": "EVT",
      "nom": "Everett Silvertips",
-     "buts": "0",
+     "buts": "4",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final OT",
     "heure_locale": "7:05 pm (America/Los_Angeles)",
     "heure_he": "10:05pm",
     "arena": "Angel of the Winds Arena - Everett, WA"
    }
   ]
+ },
+ "aujourdhui": {
+  "date": "2026-12-03",
+  "matchs": []
  },
  "prochains": [
   {
@@ -122,27 +100,6 @@
      "arena": "Assiniboine Credit Union Place - Brandon, MB"
     },
     {
-     "game_id": "1023370",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "PA",
-      "nom": "Prince Albert Raiders",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
-     },
-     "domicile": {
-      "code": "CGY",
-      "nom": "Calgary Hitmen",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Edmonton)",
-     "heure_he": "8:00pm",
-     "arena": "Scotiabank Saddledome - Calgary, AB"
-    },
-    {
      "game_id": "1023372",
      "date": "2026-12-04",
      "visiteur": {
@@ -183,6 +140,27 @@
      "heure_locale": "7:00 pm (America/Edmonton)",
      "heure_he": "8:00pm",
      "arena": "Marchant Crane Centrium - Red Deer, AB"
+    },
+    {
+     "game_id": "1023370",
+     "date": "2026-12-04",
+     "visiteur": {
+      "code": "PA",
+      "nom": "Prince Albert Raiders",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
+     },
+     "domicile": {
+      "code": "CGY",
+      "nom": "Calgary Hitmen",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Edmonton)",
+     "heure_he": "8:00pm",
+     "arena": "Scotiabank Saddledome - Calgary, AB"
     },
     {
      "game_id": "1023371",
@@ -421,27 +399,6 @@
      "arena": "Veterans Memorial Coliseum - Portland, OR"
     },
     {
-     "game_id": "1023381",
-     "date": "2026-12-05",
-     "visiteur": {
-      "code": "KEL",
-      "nom": "Kelowna Rockets",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
-     },
-     "domicile": {
-      "code": "EVT",
-      "nom": "Everett Silvertips",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:05 pm (America/Los_Angeles)",
-     "heure_he": "9:05pm",
-     "arena": "Angel of the Winds Arena - Everett, WA"
-    },
-    {
      "game_id": "1023383",
      "date": "2026-12-05",
      "visiteur": {
@@ -461,6 +418,27 @@
      "heure_locale": "6:05 pm (America/Vancouver)",
      "heure_he": "8:05pm",
      "arena": "South Okanagan Events Centre - Penticton, BC"
+    },
+    {
+     "game_id": "1023381",
+     "date": "2026-12-05",
+     "visiteur": {
+      "code": "KEL",
+      "nom": "Kelowna Rockets",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
+     },
+     "domicile": {
+      "code": "EVT",
+      "nom": "Everett Silvertips",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:05 pm (America/Los_Angeles)",
+     "heure_he": "9:05pm",
+     "arena": "Angel of the Winds Arena - Everett, WA"
     },
     {
      "game_id": "1023387",
@@ -503,6 +481,137 @@
      "heure_locale": "6:05 pm (America/Los_Angeles)",
      "heure_he": "9:05pm",
      "arena": "Toyota Center - Kennewick, WA"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "matchs": [
+    {
+     "game_id": "1023389",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "PG",
+      "nom": "Prince George Cougars",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
+     },
+     "domicile": {
+      "code": "CGY",
+      "nom": "Calgary Hitmen",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Edmonton)",
+     "heure_he": "3:00pm",
+     "arena": "Scotiabank Saddledome - Calgary, AB"
+    },
+    {
+     "game_id": "1023392",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "REG",
+      "nom": "Regina Pats",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
+     },
+     "domicile": {
+      "code": "SAS",
+      "nom": "Saskatoon Blades",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Regina)",
+     "heure_he": "5:00pm",
+     "arena": "SaskTel Centre - Saskatoon, SK"
+    },
+    {
+     "game_id": "1023390",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "PA",
+      "nom": "Prince Albert Raiders",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
+     },
+     "domicile": {
+      "code": "EDM",
+      "nom": "Edmonton Oil Kings",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Edmonton)",
+     "heure_he": "5:00pm",
+     "arena": "Rogers Place - Edmonton, AB"
+    },
+    {
+     "game_id": "1023394",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "VAN",
+      "nom": "Vancouver Giants",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
+     },
+     "domicile": {
+      "code": "WEN",
+      "nom": "Wenatchee Wild",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Los_Angeles)",
+     "heure_he": "7:00pm",
+     "arena": "Town Toyota Center - Wenatchee, WA"
+    },
+    {
+     "game_id": "1023391",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "TC",
+      "nom": "Tri-City Americans",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+     },
+     "domicile": {
+      "code": "EVT",
+      "nom": "Everett Silvertips",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:05 pm (America/Los_Angeles)",
+     "heure_he": "7:05pm",
+     "arena": "Angel of the Winds Arena - Everett, WA"
+    },
+    {
+     "game_id": "1023393",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "VIC",
+      "nom": "Victoria Royals",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
+     },
+     "domicile": {
+      "code": "SEA",
+      "nom": "Seattle Thunderbirds",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:05 pm (America/Los_Angeles)",
+     "heure_he": "7:05pm",
+     "arena": "accesso ShoWare Center - Kent, WA"
     }
    ]
   }
@@ -640,16 +749,16 @@
     {
      "nom": "Lethbridge Hurricanes",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png",
-     "pj": "25",
-     "v": "10",
+     "pj": "26",
+     "v": "11",
      "d": "12",
      "dp": "3",
-     "bp": "77",
-     "bc": "99",
-     "pts": "23",
-     "an_pct": "22.6",
-     "dn_pct": "75.3",
-     "sequence": "2L"
+     "bp": "82",
+     "bc": "102",
+     "pts": "25",
+     "an_pct": "24.4",
+     "dn_pct": "74.7",
+     "sequence": "1W"
     },
     {
      "nom": "Moose Jaw Warriors",
@@ -687,16 +796,16 @@
     {
      "nom": "Spokane Chiefs",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
-     "pj": "22",
+     "pj": "23",
      "v": "16",
      "d": "4",
-     "dp": "2",
-     "bp": "74",
-     "bc": "53",
-     "pts": "34",
-     "an_pct": "18.7",
-     "dn_pct": "81.2",
-     "sequence": "1L"
+     "dp": "3",
+     "bp": "77",
+     "bc": "57",
+     "pts": "35",
+     "an_pct": "19.2",
+     "dn_pct": "79.6",
+     "sequence": "2L"
     },
     {
      "nom": "Victoria Royals",
@@ -741,6 +850,20 @@
      "sequence": "2W"
     },
     {
+     "nom": "Everett Silvertips",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png",
+     "pj": "27",
+     "v": "12",
+     "d": "10",
+     "dp": "5",
+     "bp": "63",
+     "bc": "76",
+     "pts": "29",
+     "an_pct": "19.2",
+     "dn_pct": "80.4",
+     "sequence": "3W"
+    },
+    {
      "nom": "Kelowna Rockets",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png",
      "pj": "23",
@@ -753,20 +876,6 @@
      "an_pct": "27.7",
      "dn_pct": "77.1",
      "sequence": "1W"
-    },
-    {
-     "nom": "Everett Silvertips",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png",
-     "pj": "26",
-     "v": "11",
-     "d": "10",
-     "dp": "5",
-     "bp": "59",
-     "bc": "73",
-     "pts": "27",
-     "an_pct": "17.6",
-     "dn_pct": "80.8",
-     "sequence": "2W"
     },
     {
      "nom": "Portland Winterhawks",
@@ -827,16 +936,16 @@
     {
      "nom": "Prince George Cougars",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png",
-     "pj": "24",
+     "pj": "25",
      "v": "7",
-     "d": "12",
+     "d": "13",
      "dp": "5",
-     "bp": "55",
-     "bc": "89",
+     "bp": "58",
+     "bc": "94",
      "pts": "19",
-     "an_pct": "15.4",
-     "dn_pct": "73.3",
-     "sequence": "5L"
+     "an_pct": "16.3",
+     "dn_pct": "71.4",
+     "sequence": "6L"
     }
    ]
   }
@@ -883,6 +992,26 @@
    "pun": "12"
   },
   {
+   "joueur": "Dayne Beuker",
+   "equipe": "Lethbridge Hurricanes",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png",
+   "pj": "26",
+   "b": "19",
+   "p": "17",
+   "pts": "36",
+   "pun": "2"
+  },
+  {
+   "joueur": "Chase Harrington",
+   "equipe": "Spokane Chiefs",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
+   "pj": "22",
+   "b": "10",
+   "p": "26",
+   "pts": "36",
+   "pun": "55"
+  },
+  {
    "joueur": "Carter Sanderson",
    "equipe": "Calgary Hitmen",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png",
@@ -903,16 +1032,6 @@
    "pun": "8"
   },
   {
-   "joueur": "Chase Harrington",
-   "equipe": "Spokane Chiefs",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
-   "pj": "21",
-   "b": "10",
-   "p": "25",
-   "pts": "35",
-   "pun": "48"
-  },
-  {
    "joueur": "Markus Ruck",
    "equipe": "Medicine Hat Tigers",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/206.png",
@@ -931,16 +1050,6 @@
    "p": "19",
    "pts": "34",
    "pun": "7"
-  },
-  {
-   "joueur": "Dayne Beuker",
-   "equipe": "Lethbridge Hurricanes",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png",
-   "pj": "25",
-   "b": "18",
-   "p": "15",
-   "pts": "33",
-   "pun": "2"
   }
  ],
  "meneurs_gardiens": [
@@ -948,10 +1057,10 @@
    "gardien": "Carter Esler",
    "equipe": "Spokane Chiefs",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
-   "pj": "14",
+   "pj": "15",
    "v": "11",
-   "moy": "2.11",
-   "pct": "0.918",
+   "moy": "2.23",
+   "pct": "0.916",
    "blanch": "0"
   },
   {
@@ -988,10 +1097,10 @@
    "gardien": "Jayden Kraus",
    "equipe": "Everett Silvertips",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png",
-   "pj": "10",
-   "v": "4",
-   "moy": "2.36",
-   "pct": "0.924",
+   "pj": "11",
+   "v": "5",
+   "moy": "2.41",
+   "pct": "0.923",
    "blanch": "0"
   },
   {

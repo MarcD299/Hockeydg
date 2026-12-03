@@ -1,6 +1,6 @@
 {
  "ligue": "OHL",
- "date_donnees": "2026-12-02",
+ "date_donnees": "2026-12-03",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-11-29",
@@ -92,99 +92,95 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-02",
-  "matchs": []
+  "date": "2026-12-03",
+  "matchs": [
+   {
+    "game_id": "29263",
+    "date": "2026-12-03",
+    "visiteur": {
+     "code": "BRAM",
+     "nom": "Brampton Steelheads",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
+    },
+    "domicile": {
+     "code": "NIAG",
+     "nom": "Niagara IceDogs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/20.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Meridian Centre"
+   },
+   {
+    "game_id": "29264",
+    "date": "2026-12-03",
+    "visiteur": {
+     "code": "ER",
+     "nom": "Erie Otters",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/8.png"
+    },
+    "domicile": {
+     "code": "NB",
+     "nom": "North Bay Battalion",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Boart Longyear Memorial Gardens"
+   },
+   {
+    "game_id": "29262",
+    "date": "2026-12-03",
+    "visiteur": {
+     "code": "SOO",
+     "nom": "Soo Greyhounds",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/16.png"
+    },
+    "domicile": {
+     "code": "BAR",
+     "nom": "Barrie Colts",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/7.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Sadlon Arena"
+   },
+   {
+    "game_id": "29265",
+    "date": "2026-12-03",
+    "visiteur": {
+     "code": "FLNT",
+     "nom": "Flint Firebirds",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
+    },
+    "domicile": {
+     "code": "PBO",
+     "nom": "Peterborough Petes",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/6.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
+    "arena": "Peterborough Memorial Centre"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-03",
-   "matchs": [
-    {
-     "game_id": "29263",
-     "date": "2026-12-03",
-     "visiteur": {
-      "code": "BRAM",
-      "nom": "Brampton Steelheads",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
-     },
-     "domicile": {
-      "code": "NIAG",
-      "nom": "Niagara IceDogs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/20.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Meridian Centre"
-    },
-    {
-     "game_id": "29264",
-     "date": "2026-12-03",
-     "visiteur": {
-      "code": "ER",
-      "nom": "Erie Otters",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/8.png"
-     },
-     "domicile": {
-      "code": "NB",
-      "nom": "North Bay Battalion",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Boart Longyear Memorial Gardens"
-    },
-    {
-     "game_id": "29262",
-     "date": "2026-12-03",
-     "visiteur": {
-      "code": "SOO",
-      "nom": "Soo Greyhounds",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/16.png"
-     },
-     "domicile": {
-      "code": "BAR",
-      "nom": "Barrie Colts",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/7.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Sadlon Arena"
-    },
-    {
-     "game_id": "29265",
-     "date": "2026-12-03",
-     "visiteur": {
-      "code": "FLNT",
-      "nom": "Flint Firebirds",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
-     },
-     "domicile": {
-      "code": "PBO",
-      "nom": "Peterborough Petes",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/6.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Toronto)",
-     "heure_he": "7:05pm",
-     "arena": "Peterborough Memorial Centre"
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "matchs": [

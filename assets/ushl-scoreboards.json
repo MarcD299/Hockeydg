@@ -1,6 +1,6 @@
 {
  "ligue": "USHL",
- "date_donnees": "2026-12-02",
+ "date_donnees": "2026-12-03",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-11-28",
@@ -176,36 +176,32 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-02",
-  "matchs": []
+  "date": "2026-12-03",
+  "matchs": [
+   {
+    "game_id": "13648",
+    "date": "2026-12-03",
+    "visiteur": {
+     "code": "YNG",
+     "nom": "Youngstown Phantoms",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/24.png"
+    },
+    "domicile": {
+     "code": "MKG",
+     "nom": "Muskegon Lumberjacks",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/18.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:10 pm (America/Toronto)",
+    "heure_he": "7:10pm",
+    "arena": "Rochester Ice Center"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-03",
-   "matchs": [
-    {
-     "game_id": "13648",
-     "date": "2026-12-03",
-     "visiteur": {
-      "code": "YNG",
-      "nom": "Youngstown Phantoms",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/24.png"
-     },
-     "domicile": {
-      "code": "MKG",
-      "nom": "Muskegon Lumberjacks",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/18.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:10 pm (America/Toronto)",
-     "heure_he": "7:10pm",
-     "arena": "Rochester Ice Center"
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "matchs": [
@@ -544,7 +540,7 @@
      "bp": "96",
      "bc": "65",
      "pts": "32",
-     "an_pct": "21.4",
+     "an_pct": "20.7",
      "dn_pct": "81.2",
      "sequence": "1L"
     },
@@ -559,7 +555,7 @@
      "bc": "70",
      "pts": "30",
      "an_pct": "21.0",
-     "dn_pct": "81.7",
+     "dn_pct": "82.3",
      "sequence": "1W"
     },
     {

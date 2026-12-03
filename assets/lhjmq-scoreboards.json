@@ -1,6 +1,6 @@
 {
  "ligue": "LHJMQ",
- "date_donnees": "2026-12-02",
+ "date_donnees": "2026-12-03",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-11-29",
@@ -134,36 +134,32 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-02",
-  "matchs": []
+  "date": "2026-12-03",
+  "matchs": [
+   {
+    "game_id": "32822",
+    "date": "2026-12-03",
+    "visiteur": {
+     "code": "She",
+     "nom": "Sherbrooke, Phœnix ",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
+    },
+    "domicile": {
+     "code": "Dru",
+     "nom": "Drummondville, Voltigeurs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Centre Marcel Dionne"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-03",
-   "matchs": [
-    {
-     "game_id": "32822",
-     "date": "2026-12-03",
-     "visiteur": {
-      "code": "She",
-      "nom": "Sherbrooke, Phœnix ",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
-     },
-     "domicile": {
-      "code": "Dru",
-      "nom": "Drummondville, Voltigeurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Marcel Dionne"
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "matchs": [
@@ -451,27 +447,6 @@
    "date": "2026-12-06",
    "matchs": [
     {
-     "game_id": "32955",
-     "date": "2026-12-06",
-     "visiteur": {
-      "code": "Cap",
-      "nom": "Cape Breton, Eagles",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
-     },
-     "domicile": {
-      "code": "NFL",
-      "nom": "Terre-Neuve, Régiment",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "3:00 pm (America/St_Johns)",
-     "heure_he": "1:30pm",
-     "arena": "Mary Brown's Centre"
-    },
-    {
      "game_id": "32760",
      "date": "2026-12-06",
      "visiteur": {
@@ -512,6 +487,27 @@
      "heure_locale": "3:00 pm (America/Halifax)",
      "heure_he": "2:00pm",
      "arena": "Scotiabank Centre"
+    },
+    {
+     "game_id": "32955",
+     "date": "2026-12-06",
+     "visiteur": {
+      "code": "Cap",
+      "nom": "Cape Breton, Eagles",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+     },
+     "domicile": {
+      "code": "NFL",
+      "nom": "Terre-Neuve, Régiment",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/St_Johns)",
+     "heure_he": "2:30pm",
+     "arena": "Mary Brown's Centre"
     },
     {
      "game_id": "32698",
