@@ -1,124 +1,138 @@
 {
- "yesterday_2026-12-02": [],
- "today_2026-12-03": [
+ "yesterday_2026-12-03": [
   {
    "uuid": "zyfculzbn9",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
+   "state": "post-game",
    "overtime": false,
    "shootout": false,
    "home": {
     "code": "RBK",
     "name": "Rögle BK",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/rbk1_rbk.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/rbk1_rbk.svg",
+    "score": 1
    },
    "away": {
     "code": "VLH",
     "name": "Växjö Lakers",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/vlh1_vlh.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/vlh1_vlh.svg",
+    "score": 3
    }
   },
   {
    "uuid": "aio3ph6j0x",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
-   "overtime": false,
+   "state": "post-game",
+   "overtime": true,
    "shootout": false,
    "home": {
     "code": "HV71",
     "name": "HV71",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/hv711_hv71.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/hv711_hv71.svg",
+    "score": 2
    },
    "away": {
     "code": "SAIK",
     "name": "Skellefteå AIK",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/saik1_saik.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/saik1_saik.svg",
+    "score": 3
    }
   },
   {
    "uuid": "joln4zkr5i",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
+   "state": "post-game",
    "overtime": false,
    "shootout": false,
    "home": {
     "code": "LHC",
     "name": "Linköping HC",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/lhc1_lhc.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/lhc1_lhc.svg",
+    "score": 5
    },
    "away": {
     "code": "FBK",
     "name": "Färjestad BK",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/fbk1_fbk.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/fbk1_fbk.svg",
+    "score": 2
    }
   },
   {
    "uuid": "nihz6da5sk",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
+   "state": "post-game",
    "overtime": false,
    "shootout": false,
    "home": {
     "code": "FHC",
     "name": "Frölunda HC",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/fhc1_fhc.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/fhc1_fhc.svg",
+    "score": 4
    },
    "away": {
     "code": "TIK",
     "name": "Timrå IK",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/tik1_tik.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/tik1_tik.svg",
+    "score": 1
    }
   },
   {
    "uuid": "nl433zm53f",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
+   "state": "post-game",
    "overtime": false,
-   "shootout": false,
+   "shootout": true,
    "home": {
     "code": "MIF",
     "name": "Malmö Redhawks",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/mif1_mif.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/mif1_mif.svg",
+    "score": 1
    },
    "away": {
     "code": "BIF",
     "name": "Brynäs IF",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/bif1_bif.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/bif1_bif.svg",
+    "score": 2
    }
   },
   {
    "uuid": "ottev8m4yn",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
+   "state": "post-game",
    "overtime": false,
-   "shootout": false,
+   "shootout": true,
    "home": {
     "code": "IFB",
     "name": "Björklöven",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/ifb1_ifb.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/ifb1_ifb.svg",
+    "score": 4
    },
    "away": {
     "code": "DIF",
     "name": "Djurgårdens IF",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/dif1_dif.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/dif1_dif.svg",
+    "score": 3
    }
   },
   {
    "uuid": "udfvrbco71",
    "date": "2026-12-03T13:00:00-05:00",
-   "state": "pre-game",
+   "state": "post-game",
    "overtime": false,
    "shootout": false,
    "home": {
     "code": "OHK",
     "name": "Örebro Hockey",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/ohk1_ohk.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/ohk1_ohk.svg",
+    "score": 6
    },
    "away": {
     "code": "LHF",
     "name": "Luleå Hockey",
-    "logo": "https://sportality.cdn.s8y.se/team-logos/lhf1_lhf.svg"
+    "logo": "https://sportality.cdn.s8y.se/team-logos/lhf1_lhf.svg",
+    "score": 3
    }
   }
- ]
+ ],
+ "today_2026-12-04": []
 }

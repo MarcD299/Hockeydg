@@ -1,6 +1,6 @@
 {
  "ligue": "WHL",
- "date_donnees": "2026-12-03",
+ "date_donnees": "2026-12-04",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-02",
@@ -50,225 +50,221 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-03",
-  "matchs": []
+  "date": "2026-12-04",
+  "matchs": [
+   {
+    "game_id": "1023375",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "SC",
+     "nom": "Swift Current Broncos",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/216.png"
+    },
+    "domicile": {
+     "code": "REG",
+     "nom": "Regina Pats",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Regina)",
+    "heure_he": "8:00pm",
+    "arena": "Brandt Centre - Regina, SK"
+   },
+   {
+    "game_id": "1023369",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "SAS",
+     "nom": "Saskatoon Blades",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png"
+    },
+    "domicile": {
+     "code": "BDN",
+     "nom": "Brandon Wheat Kings",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/201.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Winnipeg)",
+    "heure_he": "7:00pm",
+    "arena": "Assiniboine Credit Union Place - Brandon, MB"
+   },
+   {
+    "game_id": "1023372",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "MJ",
+     "nom": "Moose Jaw Warriors",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/207.png"
+    },
+    "domicile": {
+     "code": "MH",
+     "nom": "Medicine Hat Tigers",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/206.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Edmonton)",
+    "heure_he": "8:00pm",
+    "arena": "Co-op Place - Medicine Hat, AB"
+   },
+   {
+    "game_id": "1023374",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "PG",
+     "nom": "Prince George Cougars",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
+    },
+    "domicile": {
+     "code": "RD",
+     "nom": "Red Deer Rebels",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Edmonton)",
+    "heure_he": "8:00pm",
+    "arena": "Marchant Crane Centrium - Red Deer, AB"
+   },
+   {
+    "game_id": "1023370",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "PA",
+     "nom": "Prince Albert Raiders",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
+    },
+    "domicile": {
+     "code": "CGY",
+     "nom": "Calgary Hitmen",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Edmonton)",
+    "heure_he": "8:00pm",
+    "arena": "Scotiabank Saddledome - Calgary, AB"
+   },
+   {
+    "game_id": "1023371",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "PEN",
+     "nom": "Penticton Vees",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png"
+    },
+    "domicile": {
+     "code": "KAM",
+     "nom": "Kamloops Blazers",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Vancouver)",
+    "heure_he": "9:00pm",
+    "arena": "Sandman Centre - Kamloops, BC"
+   },
+   {
+    "game_id": "1023373",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "VIC",
+     "nom": "Victoria Royals",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
+    },
+    "domicile": {
+     "code": "POR",
+     "nom": "Portland Winterhawks",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Los_Angeles)",
+    "heure_he": "10:00pm",
+    "arena": "Veterans Memorial Coliseum - Portland, OR"
+   },
+   {
+    "game_id": "1023378",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "WEN",
+     "nom": "Wenatchee Wild",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png"
+    },
+    "domicile": {
+     "code": "TC",
+     "nom": "Tri-City Americans",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Los_Angeles)",
+    "heure_he": "10:05pm",
+    "arena": "Toyota Center - Kennewick, WA"
+   },
+   {
+    "game_id": "1023377",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "VAN",
+     "nom": "Vancouver Giants",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
+    },
+    "domicile": {
+     "code": "SPO",
+     "nom": "Spokane Chiefs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Los_Angeles)",
+    "heure_he": "10:05pm",
+    "arena": "Numerica Veterans Arena - Spokane, WA"
+   },
+   {
+    "game_id": "1023376",
+    "date": "2026-12-04",
+    "visiteur": {
+     "code": "KEL",
+     "nom": "Kelowna Rockets",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
+    },
+    "domicile": {
+     "code": "SEA",
+     "nom": "Seattle Thunderbirds",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Los_Angeles)",
+    "heure_he": "10:05pm",
+    "arena": "accesso ShoWare Center - Kent, WA"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-04",
-   "matchs": [
-    {
-     "game_id": "1023375",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "SC",
-      "nom": "Swift Current Broncos",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/216.png"
-     },
-     "domicile": {
-      "code": "REG",
-      "nom": "Regina Pats",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Regina)",
-     "heure_he": "8:00pm",
-     "arena": "Brandt Centre - Regina, SK"
-    },
-    {
-     "game_id": "1023369",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "SAS",
-      "nom": "Saskatoon Blades",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png"
-     },
-     "domicile": {
-      "code": "BDN",
-      "nom": "Brandon Wheat Kings",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/201.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Winnipeg)",
-     "heure_he": "7:00pm",
-     "arena": "Assiniboine Credit Union Place - Brandon, MB"
-    },
-    {
-     "game_id": "1023372",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "MJ",
-      "nom": "Moose Jaw Warriors",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/207.png"
-     },
-     "domicile": {
-      "code": "MH",
-      "nom": "Medicine Hat Tigers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/206.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Edmonton)",
-     "heure_he": "8:00pm",
-     "arena": "Co-op Place - Medicine Hat, AB"
-    },
-    {
-     "game_id": "1023374",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "PG",
-      "nom": "Prince George Cougars",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
-     },
-     "domicile": {
-      "code": "RD",
-      "nom": "Red Deer Rebels",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Edmonton)",
-     "heure_he": "8:00pm",
-     "arena": "Marchant Crane Centrium - Red Deer, AB"
-    },
-    {
-     "game_id": "1023370",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "PA",
-      "nom": "Prince Albert Raiders",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
-     },
-     "domicile": {
-      "code": "CGY",
-      "nom": "Calgary Hitmen",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Edmonton)",
-     "heure_he": "8:00pm",
-     "arena": "Scotiabank Saddledome - Calgary, AB"
-    },
-    {
-     "game_id": "1023371",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "PEN",
-      "nom": "Penticton Vees",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png"
-     },
-     "domicile": {
-      "code": "KAM",
-      "nom": "Kamloops Blazers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Vancouver)",
-     "heure_he": "9:00pm",
-     "arena": "Sandman Centre - Kamloops, BC"
-    },
-    {
-     "game_id": "1023373",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "VIC",
-      "nom": "Victoria Royals",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
-     },
-     "domicile": {
-      "code": "POR",
-      "nom": "Portland Winterhawks",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Los_Angeles)",
-     "heure_he": "10:00pm",
-     "arena": "Veterans Memorial Coliseum - Portland, OR"
-    },
-    {
-     "game_id": "1023376",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "KEL",
-      "nom": "Kelowna Rockets",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
-     },
-     "domicile": {
-      "code": "SEA",
-      "nom": "Seattle Thunderbirds",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Los_Angeles)",
-     "heure_he": "10:05pm",
-     "arena": "accesso ShoWare Center - Kent, WA"
-    },
-    {
-     "game_id": "1023377",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "VAN",
-      "nom": "Vancouver Giants",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
-     },
-     "domicile": {
-      "code": "SPO",
-      "nom": "Spokane Chiefs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Los_Angeles)",
-     "heure_he": "10:05pm",
-     "arena": "Numerica Veterans Arena - Spokane, WA"
-    },
-    {
-     "game_id": "1023378",
-     "date": "2026-12-04",
-     "visiteur": {
-      "code": "WEN",
-      "nom": "Wenatchee Wild",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png"
-     },
-     "domicile": {
-      "code": "TC",
-      "nom": "Tri-City Americans",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Los_Angeles)",
-     "heure_he": "10:05pm",
-     "arena": "Toyota Center - Kennewick, WA"
-    }
-   ]
-  },
   {
    "date": "2026-12-05",
    "matchs": [
@@ -315,6 +311,27 @@
      "arena": "Brandt Centre - Regina, SK"
     },
     {
+     "game_id": "1023380",
+     "date": "2026-12-05",
+     "visiteur": {
+      "code": "MH",
+      "nom": "Medicine Hat Tigers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/206.png"
+     },
+     "domicile": {
+      "code": "EDM",
+      "nom": "Edmonton Oil Kings",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:00 pm (America/Edmonton)",
+     "heure_he": "7:00pm",
+     "arena": "Rogers Place - Edmonton, AB"
+    },
+    {
      "game_id": "1023382",
      "date": "2026-12-05",
      "visiteur": {
@@ -357,27 +374,6 @@
      "arena": "Marchant Crane Centrium - Red Deer, AB"
     },
     {
-     "game_id": "1023380",
-     "date": "2026-12-05",
-     "visiteur": {
-      "code": "MH",
-      "nom": "Medicine Hat Tigers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/206.png"
-     },
-     "domicile": {
-      "code": "EDM",
-      "nom": "Edmonton Oil Kings",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:00 pm (America/Edmonton)",
-     "heure_he": "7:00pm",
-     "arena": "Rogers Place - Edmonton, AB"
-    },
-    {
      "game_id": "1023384",
      "date": "2026-12-05",
      "visiteur": {
@@ -397,27 +393,6 @@
      "heure_locale": "6:00 pm (America/Los_Angeles)",
      "heure_he": "9:00pm",
      "arena": "Veterans Memorial Coliseum - Portland, OR"
-    },
-    {
-     "game_id": "1023383",
-     "date": "2026-12-05",
-     "visiteur": {
-      "code": "KAM",
-      "nom": "Kamloops Blazers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png"
-     },
-     "domicile": {
-      "code": "PEN",
-      "nom": "Penticton Vees",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:05 pm (America/Vancouver)",
-     "heure_he": "8:05pm",
-     "arena": "South Okanagan Events Centre - Penticton, BC"
     },
     {
      "game_id": "1023381",
@@ -441,6 +416,27 @@
      "arena": "Angel of the Winds Arena - Everett, WA"
     },
     {
+     "game_id": "1023388",
+     "date": "2026-12-05",
+     "visiteur": {
+      "code": "VAN",
+      "nom": "Vancouver Giants",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
+     },
+     "domicile": {
+      "code": "TC",
+      "nom": "Tri-City Americans",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:05 pm (America/Los_Angeles)",
+     "heure_he": "9:05pm",
+     "arena": "Toyota Center - Kennewick, WA"
+    },
+    {
      "game_id": "1023387",
      "date": "2026-12-05",
      "visiteur": {
@@ -462,25 +458,25 @@
      "arena": "Numerica Veterans Arena - Spokane, WA"
     },
     {
-     "game_id": "1023388",
+     "game_id": "1023383",
      "date": "2026-12-05",
      "visiteur": {
-      "code": "VAN",
-      "nom": "Vancouver Giants",
+      "code": "KAM",
+      "nom": "Kamloops Blazers",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png"
      },
      "domicile": {
-      "code": "TC",
-      "nom": "Tri-City Americans",
+      "code": "PEN",
+      "nom": "Penticton Vees",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png"
      },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "6:05 pm (America/Los_Angeles)",
-     "heure_he": "9:05pm",
-     "arena": "Toyota Center - Kennewick, WA"
+     "heure_locale": "6:05 pm (America/Vancouver)",
+     "heure_he": "8:05pm",
+     "arena": "South Okanagan Events Centre - Penticton, BC"
     }
    ]
   },
@@ -612,6 +608,95 @@
      "heure_locale": "4:05 pm (America/Los_Angeles)",
      "heure_he": "7:05pm",
      "arena": "accesso ShoWare Center - Kent, WA"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "matchs": [
+    {
+     "game_id": "1023397",
+     "date": "2026-12-08",
+     "visiteur": {
+      "code": "RD",
+      "nom": "Red Deer Rebels",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png"
+     },
+     "domicile": {
+      "code": "REG",
+      "nom": "Regina Pats",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Regina)",
+     "heure_he": "8:00pm",
+     "arena": "Brandt Centre - Regina, SK"
+    },
+    {
+     "game_id": "1023398",
+     "date": "2026-12-08",
+     "visiteur": {
+      "code": "LET",
+      "nom": "Lethbridge Hurricanes",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png"
+     },
+     "domicile": {
+      "code": "SAS",
+      "nom": "Saskatoon Blades",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Regina)",
+     "heure_he": "8:00pm",
+     "arena": "SaskTel Centre - Saskatoon, SK"
+    },
+    {
+     "game_id": "1023395",
+     "date": "2026-12-08",
+     "visiteur": {
+      "code": "PG",
+      "nom": "Prince George Cougars",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
+     },
+     "domicile": {
+      "code": "EDM",
+      "nom": "Edmonton Oil Kings",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Edmonton)",
+     "heure_he": "8:00pm",
+     "arena": "Rogers Place - Edmonton, AB"
+    },
+    {
+     "game_id": "1023396",
+     "date": "2026-12-08",
+     "visiteur": {
+      "code": "POR",
+      "nom": "Portland Winterhawks",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png"
+     },
+     "domicile": {
+      "code": "PEN",
+      "nom": "Penticton Vees",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:35 pm (America/Vancouver)",
+     "heure_he": "8:35pm",
+     "arena": "South Okanagan Events Centre - Penticton, BC"
     }
    ]
   }

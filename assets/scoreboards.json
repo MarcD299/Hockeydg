@@ -1,5 +1,4 @@
 {
- "2026-11-26": [],
  "2026-11-27": [
   {
    "gameId": 2026020400,
@@ -744,11 +743,11 @@
   {
    "gameId": 2026020448,
    "date": "2026-12-03",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "FLA",
-   "awayScore": null,
+   "awayScore": 2,
    "home": "TOR",
-   "homeScore": null,
+   "homeScore": 1,
    "venue": "Scotiabank Arena",
    "broadcasts": [
     "TVAS",
@@ -759,11 +758,11 @@
   {
    "gameId": 2026020449,
    "date": "2026-12-03",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "NJD",
-   "awayScore": null,
+   "awayScore": 5,
    "home": "OTT",
-   "homeScore": null,
+   "homeScore": 1,
    "venue": "Canadian Tire Centre",
    "broadcasts": [
     "TSN5",
@@ -774,11 +773,11 @@
   {
    "gameId": 2026020450,
    "date": "2026-12-03",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "COL",
-   "awayScore": null,
+   "awayScore": 4,
    "home": "DET",
-   "homeScore": null,
+   "homeScore": 0,
    "venue": "Little Caesars Arena",
    "broadcasts": [
     "DSN",
@@ -789,11 +788,11 @@
   {
    "gameId": 2026020451,
    "date": "2026-12-03",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "SJS",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "NYR",
-   "homeScore": null,
+   "homeScore": 10,
    "venue": "Madison Square Garden",
    "broadcasts": [
     "NBCSCA",
@@ -803,11 +802,11 @@
   {
    "gameId": 2026020453,
    "date": "2026-12-03",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "CBJ",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "CAR",
-   "homeScore": null,
+   "homeScore": 2,
    "venue": "Lenovo Center",
    "broadcasts": [
     "HHN",
@@ -819,11 +818,11 @@
   {
    "gameId": 2026020452,
    "date": "2026-12-03",
-   "status": "19:30 HE",
+   "status": "FINAL",
    "away": "NYI",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "PHI",
-   "homeScore": null,
+   "homeScore": 2,
    "venue": "Xfinity Mobile Arena",
    "broadcasts": [
     "ESPN+",
@@ -835,11 +834,11 @@
   {
    "gameId": 2026020454,
    "date": "2026-12-03",
-   "status": "20:00 HE",
+   "status": "FINAL",
    "away": "CHI",
-   "awayScore": null,
+   "awayScore": 0,
    "home": "NSH",
-   "homeScore": null,
+   "homeScore": 6,
    "venue": "Bridgestone Arena",
    "broadcasts": [
     "CHSN",
@@ -849,11 +848,11 @@
   {
    "gameId": 2026020455,
    "date": "2026-12-03",
-   "status": "20:00 HE",
+   "status": "FINAL",
    "away": "BUF",
-   "awayScore": null,
+   "awayScore": 4,
    "home": "CGY",
-   "homeScore": null,
+   "homeScore": 0,
    "venue": "Scotiabank Saddledome",
    "broadcasts": [
     "SN1",
@@ -863,11 +862,11 @@
   {
    "gameId": 2026020456,
    "date": "2026-12-03",
-   "status": "20:00 HE",
+   "status": "FINAL",
    "away": "WSH",
-   "awayScore": null,
+   "awayScore": 2,
    "home": "EDM",
-   "homeScore": null,
+   "homeScore": 4,
    "venue": "Rogers Place",
    "broadcasts": [
     "SN",
@@ -878,11 +877,11 @@
   {
    "gameId": 2026020457,
    "date": "2026-12-03",
-   "status": "22:00 HE",
+   "status": "FINAL",
    "away": "DAL",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "SEA",
-   "homeScore": null,
+   "homeScore": 4,
    "venue": "Climate Pledge Arena",
    "broadcasts": [
     "ESPN+",
@@ -894,11 +893,11 @@
   {
    "gameId": 2026020458,
    "date": "2026-12-03",
-   "status": "22:00 HE",
+   "status": "FINAL",
    "away": "UTA",
-   "awayScore": null,
+   "awayScore": 1,
    "home": "VGK",
-   "homeScore": null,
+   "homeScore": 6,
    "venue": "T-Mobile Arena",
    "broadcasts": [
     "SN360",
@@ -910,11 +909,11 @@
   {
    "gameId": 2026020459,
    "date": "2026-12-03",
-   "status": "22:00 HE",
+   "status": "FINAL",
    "away": "MIN",
-   "awayScore": null,
+   "awayScore": 5,
    "home": "LAK",
-   "homeScore": null,
+   "homeScore": 3,
    "venue": "Crypto.com Arena",
    "broadcasts": [
     "ABTV ",
@@ -934,6 +933,7 @@
    "homeScore": null,
    "venue": "UBS Arena",
    "broadcasts": [
+    "SN+",
     "TVAS",
     "NBCSCA",
     "MSGSN"
@@ -1690,6 +1690,70 @@
     "ESPN",
     "SN+",
     "TVAS"
+   ]
+  }
+ ],
+ "2026-12-11": [
+  {
+   "gameId": 2026020510,
+   "date": "2026-12-11",
+   "status": "19:00 HE",
+   "away": "NYR",
+   "awayScore": null,
+   "home": "DET",
+   "homeScore": null,
+   "venue": "Little Caesars Arena",
+   "broadcasts": [
+    "NHLN",
+    "TVAS",
+    "DSN",
+    "MSG"
+   ]
+  },
+  {
+   "gameId": 2026020511,
+   "date": "2026-12-11",
+   "status": "19:00 HE",
+   "away": "CGY",
+   "awayScore": null,
+   "home": "PHI",
+   "homeScore": null,
+   "venue": "Xfinity Mobile Arena",
+   "broadcasts": [
+    "SN",
+    "NBCSP"
+   ]
+  },
+  {
+   "gameId": 2026020512,
+   "date": "2026-12-11",
+   "status": "19:00 HE",
+   "away": "NYI",
+   "awayScore": null,
+   "home": "CAR",
+   "homeScore": null,
+   "venue": "Lenovo Center",
+   "broadcasts": [
+    "SN+",
+    "HHN",
+    "MSGSN",
+    "CARNHL"
+   ]
+  },
+  {
+   "gameId": 2026020513,
+   "date": "2026-12-11",
+   "status": "22:00 HE",
+   "away": "LAK",
+   "awayScore": null,
+   "home": "SJS",
+   "homeScore": null,
+   "venue": "SAP Center at San Jose",
+   "broadcasts": [
+    "SN",
+    "TVAS",
+    "ABTV ",
+    "NBCSCA"
    ]
   }
  ]
