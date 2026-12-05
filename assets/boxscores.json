@@ -1,2061 +1,5 @@
 [
  {
-  "gameId": 2026020400,
-  "away": "TOR",
-  "home": "BOS",
-  "awayScore": 3,
-  "homeScore": 1,
-  "periods": [
-   {
-    "period": 1,
-    "away": 1,
-    "home": 1
-   },
-   {
-    "period": 2,
-    "away": 2,
-    "home": 1
-   },
-   {
-    "period": 3,
-    "away": 3,
-    "home": 1
-   }
-  ],
-  "shots": {
-   "away": 18,
-   "home": 29
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/3",
-    "pim": 10,
-    "hits": 23,
-    "blocks": 11,
-    "foPct": 60.3
-   },
-   "home": {
-    "pp": "1/5",
-    "pim": 6,
-    "hits": 20,
-    "blocks": 13,
-    "foPct": 39.7
-   }
-  },
-  "goalies": [
-   {
-    "team": "TOR",
-    "name": "A. Stolarz",
-    "toi": "60:00",
-    "savesShots": "28/29",
-    "shotsAgainst": 29,
-    "goalsAgainst": 1
-   },
-   {
-    "team": "BOS",
-    "name": "J. Swayman",
-    "toi": "56:26",
-    "savesShots": "15/18",
-    "shotsAgainst": 18,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "06:31",
-    "team": "BOS",
-    "scorer": "Casey Mittelstadt",
-    "assists": [
-     "Mason Lohrei",
-     "JJ Peterka"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 1,
-    "time": "16:53",
-    "team": "TOR",
-    "scorer": "Morgan Rielly",
-    "assists": [
-     "Troy Stecher",
-     "Brandon Duhaime"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "17:56",
-    "team": "TOR",
-    "scorer": "Morgan Rielly",
-    "assists": [
-     "Easton Cowan",
-     "Colton Sissons"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "07:24",
-    "team": "TOR",
-    "scorer": "Colton Sissons",
-    "assists": [
-     "Gavin McKenna"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "M. Rielly",
-   "A. Stolarz",
-   "C. Sissons"
-  ]
- },
- {
-  "gameId": 2026020401,
-  "away": "CGY",
-  "home": "NJD",
-  "awayScore": 3,
-  "homeScore": 5,
-  "periods": [
-   {
-    "period": 1,
-    "away": 1,
-    "home": 0
-   },
-   {
-    "period": 2,
-    "away": 3,
-    "home": 2
-   },
-   {
-    "period": 3,
-    "away": 3,
-    "home": 5
-   }
-  ],
-  "shots": {
-   "away": 29,
-   "home": 34
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/2",
-    "pim": 4,
-    "hits": 18,
-    "blocks": 22,
-    "foPct": 48.1
-   },
-   "home": {
-    "pp": "0/2",
-    "pim": 4,
-    "hits": 22,
-    "blocks": 13,
-    "foPct": 51.9
-   }
-  },
-  "goalies": [
-   {
-    "team": "CGY",
-    "name": "D. Cooley",
-    "toi": "58:46",
-    "savesShots": "29/33",
-    "shotsAgainst": 33,
-    "goalsAgainst": 4
-   },
-   {
-    "team": "NJD",
-    "name": "J. Allen",
-    "toi": "60:00",
-    "savesShots": "26/29",
-    "shotsAgainst": 29,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "16:37",
-    "team": "CGY",
-    "scorer": "Joel Hanley",
-    "assists": [
-     "Simon Nemec",
-     "Yegor Sharangovich"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "00:56",
-    "team": "NJD",
-    "scorer": "Luke Hughes",
-    "assists": [
-     "Dougie Hamilton",
-     "Jack Hughes"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "01:08",
-    "team": "NJD",
-    "scorer": "Timo Meier",
-    "assists": [
-     "Jack Hughes"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "12:24",
-    "team": "CGY",
-    "scorer": "Matt Coronato",
-    "assists": [
-     "Morgan Frost",
-     "Aydar Suniev"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "18:06",
-    "team": "CGY",
-    "scorer": "Zach Whitecloud",
-    "assists": [
-     "Yegor Sharangovich",
-     "Simon Nemec"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "07:35",
-    "team": "NJD",
-    "scorer": "Jack Hughes",
-    "assists": [
-     "Arseny Gritsyuk",
-     "Dougie Hamilton"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "16:02",
-    "team": "NJD",
-    "scorer": "Connor Brown",
-    "assists": [
-     "Timo Meier",
-     "Jack Hughes"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "19:49",
-    "team": "NJD",
-    "scorer": "Luke Hughes",
-    "assists": [
-     "Nico Hischier"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "J. Hughes",
-   "T. Meier",
-   "C. Brown"
-  ]
- },
- {
-  "gameId": 2026020402,
-  "away": "UTA",
-  "home": "NSH",
-  "awayScore": 6,
-  "homeScore": 5,
-  "periods": [
-   {
-    "period": 1,
-    "away": 2,
-    "home": 2
-   },
-   {
-    "period": 2,
-    "away": 3,
-    "home": 2
-   },
-   {
-    "period": 3,
-    "away": 5,
-    "home": 5
-   },
-   {
-    "period": 5,
-    "away": 6,
-    "home": 5
-   }
-  ],
-  "shots": {
-   "away": 35,
-   "home": 21
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/2",
-    "pim": 2,
-    "hits": 22,
-    "blocks": 14,
-    "foPct": 58.9
-   },
-   "home": {
-    "pp": "0/1",
-    "pim": 4,
-    "hits": 18,
-    "blocks": 18,
-    "foPct": 41.1
-   }
-  },
-  "goalies": [
-   {
-    "team": "UTA",
-    "name": "K. Vejmelka",
-    "toi": "65:00",
-    "savesShots": "16/21",
-    "shotsAgainst": 21,
-    "goalsAgainst": 5
-   },
-   {
-    "team": "NSH",
-    "name": "J. Saros",
-    "toi": "65:00",
-    "savesShots": "30/35",
-    "shotsAgainst": 35,
-    "goalsAgainst": 5
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "00:52",
-    "team": "NSH",
-    "scorer": "Filip Forsberg",
-    "assists": [
-     "Nils Hoglander",
-     "Shane Wright"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "16:43",
-    "team": "NSH",
-    "scorer": "Roman Josi",
-    "assists": [
-     "Adam Edstrom",
-     "Jack Drury"
-    ],
-    "strength": "sh"
-   },
-   {
-    "period": 1,
-    "time": "18:33",
-    "team": "UTA",
-    "scorer": "Clayton Keller",
-    "assists": [
-     "MacKenzie Weegar",
-     "Vincent Trocheck"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "19:54",
-    "team": "UTA",
-    "scorer": "Mikhail Sergachev",
-    "assists": [
-     "MacKenzie Weegar",
-     "Clayton Keller"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "18:19",
-    "team": "UTA",
-    "scorer": "Anders Lee",
-    "assists": [
-     "Dmitri Simashev",
-     "Mikhail Sergachev"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "02:40",
-    "team": "NSH",
-    "scorer": "Alexander Kerfoot",
-    "assists": [],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "06:58",
-    "team": "UTA",
-    "scorer": "Lawson Crouse",
-    "assists": [
-     "Logan Cooley",
-     "MacKenzie Weegar"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "07:47",
-    "team": "NSH",
-    "scorer": "Ross Colton",
-    "assists": [
-     "Adam Wilsby"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "11:46",
-    "team": "NSH",
-    "scorer": "Mavrik Bourque",
-    "assists": [
-     "Ryan O'Reilly",
-     "Nicolas Hague"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "16:05",
-    "team": "UTA",
-    "scorer": "Anders Lee",
-    "assists": [
-     "Dylan Guenther"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 5,
-    "time": "00:00",
-    "team": "UTA",
-    "scorer": "Vincent Trocheck",
-    "assists": [],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "A. Lee",
-   "A. Kerfoot",
-   "M. Sergachev"
-  ]
- },
- {
-  "gameId": 2026020403,
-  "away": "DAL",
-  "home": "STL",
-  "awayScore": 3,
-  "homeScore": 5,
-  "periods": [
-   {
-    "period": 1,
-    "away": 0,
-    "home": 2
-   },
-   {
-    "period": 2,
-    "away": 2,
-    "home": 2
-   },
-   {
-    "period": 3,
-    "away": 3,
-    "home": 5
-   }
-  ],
-  "shots": {
-   "away": 28,
-   "home": 20
-  },
-  "teamStats": {
-   "away": {
-    "pp": "2/5",
-    "pim": 6,
-    "hits": 43,
-    "blocks": 7,
-    "foPct": 40.7
-   },
-   "home": {
-    "pp": "1/3",
-    "pim": 10,
-    "hits": 17,
-    "blocks": 14,
-    "foPct": 59.3
-   }
-  },
-  "goalies": [
-   {
-    "team": "DAL",
-    "name": "C. DeSmith",
-    "toi": "58:00",
-    "savesShots": "15/19",
-    "shotsAgainst": 19,
-    "goalsAgainst": 4
-   },
-   {
-    "team": "STL",
-    "name": "J. Hofer",
-    "toi": "60:00",
-    "savesShots": "25/28",
-    "shotsAgainst": 28,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "00:26",
-    "team": "STL",
-    "scorer": "Philip Broberg",
-    "assists": [
-     "Aleksanteri Kaskimaki",
-     "Pavel Buchnevich"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "12:19",
-    "team": "STL",
-    "scorer": "Robert Thomas",
-    "assists": [
-     "Jake Neighbours",
-     "Dylan Holloway"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "08:38",
-    "team": "DAL",
-    "scorer": "Roope Hintz",
-    "assists": [
-     "Jason Robertson",
-     "Mikko Rantanen"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 2,
-    "time": "09:44",
-    "team": "DAL",
-    "scorer": "Jason Robertson",
-    "assists": [
-     "Wyatt Johnston",
-     "Miro Heiskanen"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "01:06",
-    "team": "DAL",
-    "scorer": "Jason Robertson",
-    "assists": [
-     "Arttu Hyry",
-     "Roope Hintz"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "06:18",
-    "team": "STL",
-    "scorer": "Dylan Holloway",
-    "assists": [
-     "Robert Thomas",
-     "Jake Neighbours"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "09:47",
-    "team": "STL",
-    "scorer": "Aleksanteri Kaskimaki",
-    "assists": [
-     "Pavel Buchnevich",
-     "Jonatan Berggren"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "19:05",
-    "team": "STL",
-    "scorer": "Dylan Holloway",
-    "assists": [
-     "Jake Neighbours",
-     "Robert Thomas"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "D. Holloway",
-   "A. Kaskimaki",
-   "R. Thomas"
-  ]
- },
- {
-  "gameId": 2026020404,
-  "away": "OTT",
-  "home": "TBL",
-  "awayScore": 6,
-  "homeScore": 2,
-  "periods": [
-   {
-    "period": 1,
-    "away": 2,
-    "home": 0
-   },
-   {
-    "period": 2,
-    "away": 4,
-    "home": 0
-   },
-   {
-    "period": 3,
-    "away": 6,
-    "home": 2
-   }
-  ],
-  "shots": {
-   "away": 21,
-   "home": 21
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/3",
-    "pim": 11,
-    "hits": 13,
-    "blocks": 14,
-    "foPct": 55.6
-   },
-   "home": {
-    "pp": "0/1",
-    "pim": 25,
-    "hits": 30,
-    "blocks": 9,
-    "foPct": 44.4
-   }
-  },
-  "goalies": [
-   {
-    "team": "OTT",
-    "name": "L. Ullmark",
-    "toi": "60:00",
-    "savesShots": "19/21",
-    "shotsAgainst": 21,
-    "goalsAgainst": 2
-   },
-   {
-    "team": "TBL",
-    "name": "D. Hildeby",
-    "toi": "60:00",
-    "savesShots": "15/21",
-    "shotsAgainst": 21,
-    "goalsAgainst": 6
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "03:37",
-    "team": "OTT",
-    "scorer": "Ridly Greig",
-    "assists": [
-     "Thomas Chabot",
-     "Andre Burakovsky"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "12:47",
-    "team": "OTT",
-    "scorer": "Tim Stützle",
-    "assists": [
-     "Michael Amadio"
-    ],
-    "strength": "sh"
-   },
-   {
-    "period": 2,
-    "time": "06:20",
-    "team": "OTT",
-    "scorer": "Michael Amadio",
-    "assists": [
-     "Claude Giroux",
-     "Ridly Greig"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "17:37",
-    "team": "OTT",
-    "scorer": "Tim Stützle",
-    "assists": [
-     "Fabian Zetterlund",
-     "Dylan Cozens"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "06:17",
-    "team": "OTT",
-    "scorer": "Artem Zub",
-    "assists": [
-     "Jake Sanderson",
-     "Nick Cousins"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "07:55",
-    "team": "OTT",
-    "scorer": "Claude Giroux",
-    "assists": [
-     "Michael Amadio",
-     "Tyler Kleven"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "09:04",
-    "team": "TBL",
-    "scorer": "Jake Guentzel",
-    "assists": [
-     "Brandon Hagel"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "13:49",
-    "team": "TBL",
-    "scorer": "Jake Guentzel",
-    "assists": [
-     "Max Crozier"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "M. Amadio",
-   "T. Stützle",
-   "R. Greig"
-  ]
- },
- {
-  "gameId": 2026020405,
-  "away": "VAN",
-  "home": "PHI",
-  "awayScore": 2,
-  "homeScore": 5,
-  "periods": [
-   {
-    "period": 1,
-    "away": 0,
-    "home": 1
-   },
-   {
-    "period": 2,
-    "away": 1,
-    "home": 3
-   },
-   {
-    "period": 3,
-    "away": 2,
-    "home": 5
-   }
-  ],
-  "shots": {
-   "away": 20,
-   "home": 29
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/2",
-    "pim": 12,
-    "hits": 34,
-    "blocks": 16,
-    "foPct": 40.4
-   },
-   "home": {
-    "pp": "3/5",
-    "pim": 6,
-    "hits": 15,
-    "blocks": 11,
-    "foPct": 59.6
-   }
-  },
-  "goalies": [
-   {
-    "team": "VAN",
-    "name": "L. Meriläinen",
-    "toi": "58:39",
-    "savesShots": "24/28",
-    "shotsAgainst": 28,
-    "goalsAgainst": 4
-   },
-   {
-    "team": "PHI",
-    "name": "D. Vladar",
-    "toi": "59:58",
-    "savesShots": "18/20",
-    "shotsAgainst": 20,
-    "goalsAgainst": 2
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "04:55",
-    "team": "PHI",
-    "scorer": "Tyson Foerster",
-    "assists": [
-     "Travis Konecny",
-     "David Jiricek"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 2,
-    "time": "03:45",
-    "team": "PHI",
-    "scorer": "Noah Cates",
-    "assists": [
-     "Simon Benoit",
-     "Nick Seeler"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "10:37",
-    "team": "PHI",
-    "scorer": "Porter Martone",
-    "assists": [
-     "Denver Barkey",
-     "Jamie Drysdale"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 2,
-    "time": "12:05",
-    "team": "VAN",
-    "scorer": "Filip Hronek",
-    "assists": [
-     "Liam Ohgren",
-     "Zeev Buium"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "02:22",
-    "team": "VAN",
-    "scorer": "Jake DeBrusk",
-    "assists": [
-     "Jonathan Lekkerimäki",
-     "Luke Schenn"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "06:02",
-    "team": "PHI",
-    "scorer": "Travis Konecny",
-    "assists": [
-     "Christian Dvorak",
-     "Tyson Foerster"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "18:40",
-    "team": "PHI",
-    "scorer": "Sean Couturier",
-    "assists": [
-     "Rasmus Ristolainen"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "T. Foerster",
-   "T. Konecny",
-   "D. Vladar"
-  ]
- },
- {
-  "gameId": 2026020406,
-  "away": "FLA",
-  "home": "WSH",
-  "awayScore": 3,
-  "homeScore": 2,
-  "periods": [
-   {
-    "period": 1,
-    "away": 0,
-    "home": 1
-   },
-   {
-    "period": 2,
-    "away": 1,
-    "home": 1
-   },
-   {
-    "period": 3,
-    "away": 3,
-    "home": 2
-   }
-  ],
-  "shots": {
-   "away": 31,
-   "home": 26
-  },
-  "teamStats": {
-   "away": {
-    "pp": "1/4",
-    "pim": 8,
-    "hits": 24,
-    "blocks": 11,
-    "foPct": 62.3
-   },
-   "home": {
-    "pp": "1/4",
-    "pim": 8,
-    "hits": 16,
-    "blocks": 16,
-    "foPct": 37.7
-   }
-  },
-  "goalies": [
-   {
-    "team": "FLA",
-    "name": "J. Markstrom",
-    "toi": "60:00",
-    "savesShots": "24/26",
-    "shotsAgainst": 26,
-    "goalsAgainst": 2
-   },
-   {
-    "team": "WSH",
-    "name": "L. Thompson",
-    "toi": "59:41",
-    "savesShots": "28/31",
-    "shotsAgainst": 31,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "10:26",
-    "team": "WSH",
-    "scorer": "Cole Hutson",
-    "assists": [
-     "Ryan Leonard",
-     "Pierre-Luc Dubois"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 2,
-    "time": "04:51",
-    "team": "FLA",
-    "scorer": "Aaron Ekblad",
-    "assists": [
-     "Brady Tkachuk",
-     "Matthew Tkachuk"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "13:06",
-    "team": "WSH",
-    "scorer": "Cole Hutson",
-    "assists": [
-     "Ivan Miroshnichenko",
-     "Justin Sourdif"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "15:42",
-    "team": "FLA",
-    "scorer": "Eetu Luostarinen",
-    "assists": [
-     "Brad Marchand",
-     "Anton Lundell"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "19:36",
-    "team": "FLA",
-    "scorer": "Sam Bennett",
-    "assists": [
-     "Matthew Tkachuk",
-     "Brady Tkachuk"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "S. Bennett",
-   "C. Hutson",
-   "M. Tkachuk"
-  ]
- },
- {
-  "gameId": 2026020407,
-  "away": "DET",
-  "home": "CBJ",
-  "awayScore": 2,
-  "homeScore": 0,
-  "periods": [
-   {
-    "period": 1,
-    "away": 1,
-    "home": 0
-   },
-   {
-    "period": 3,
-    "away": 2,
-    "home": 0
-   }
-  ],
-  "shots": {
-   "away": 21,
-   "home": 18
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/1",
-    "pim": 6,
-    "hits": 23,
-    "blocks": 20,
-    "foPct": 44.4
-   },
-   "home": {
-    "pp": "0/2",
-    "pim": 4,
-    "hits": 33,
-    "blocks": 9,
-    "foPct": 55.6
-   }
-  },
-  "goalies": [
-   {
-    "team": "DET",
-    "name": "J. Gibson",
-    "toi": "60:00",
-    "savesShots": "18/18",
-    "shotsAgainst": 18,
-    "goalsAgainst": 0
-   },
-   {
-    "team": "CBJ",
-    "name": "J. Greaves",
-    "toi": "57:02",
-    "savesShots": "19/21",
-    "shotsAgainst": 21,
-    "goalsAgainst": 2
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "11:51",
-    "team": "DET",
-    "scorer": "J.T. Compher",
-    "assists": [
-     "Ben Chiarot",
-     "Moritz Seider"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "04:37",
-    "team": "DET",
-    "scorer": "Alex DeBrincat",
-    "assists": [
-     "Lucas Raymond",
-     "Albert Johansson"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "J. Gibson",
-   "J. Compher",
-   "J. Greaves"
-  ]
- },
- {
-  "gameId": 2026020408,
-  "away": "COL",
-  "home": "MIN",
-  "awayScore": 4,
-  "homeScore": 3,
-  "periods": [
-   {
-    "period": 1,
-    "away": 0,
-    "home": 2
-   },
-   {
-    "period": 2,
-    "away": 0,
-    "home": 3
-   },
-   {
-    "period": 3,
-    "away": 3,
-    "home": 3
-   },
-   {
-    "period": 5,
-    "away": 4,
-    "home": 3
-   }
-  ],
-  "shots": {
-   "away": 31,
-   "home": 22
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/2",
-    "pim": 8,
-    "hits": 15,
-    "blocks": 12,
-    "foPct": 43.1
-   },
-   "home": {
-    "pp": "0/3",
-    "pim": 6,
-    "hits": 19,
-    "blocks": 16,
-    "foPct": 56.9
-   }
-  },
-  "goalies": [
-   {
-    "team": "COL",
-    "name": "M. Blackwood",
-    "toi": "61:29",
-    "savesShots": "19/22",
-    "shotsAgainst": 22,
-    "goalsAgainst": 3
-   },
-   {
-    "team": "MIN",
-    "name": "J. Wallstedt",
-    "toi": "65:00",
-    "savesShots": "28/31",
-    "shotsAgainst": 31,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "07:49",
-    "team": "MIN",
-    "scorer": "Joel Eriksson Ek",
-    "assists": [
-     "Matt Boldy"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "12:36",
-    "team": "MIN",
-    "scorer": "Blake Coleman",
-    "assists": [
-     "Jonas Brodin",
-     "Zach Bogosian"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "19:16",
-    "team": "MIN",
-    "scorer": "Joel Eriksson Ek",
-    "assists": [
-     "Brock Faber",
-     "Blake Coleman"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "13:37",
-    "team": "COL",
-    "scorer": "Devon Toews",
-    "assists": [
-     "Brock Nelson",
-     "T.J. Hughes"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "16:01",
-    "team": "COL",
-    "scorer": "Artturi Lehkonen",
-    "assists": [
-     "Cale Makar",
-     "Nazem Kadri"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "19:00",
-    "team": "COL",
-    "scorer": "T.J. Hughes",
-    "assists": [
-     "Artturi Lehkonen"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 5,
-    "time": "00:00",
-    "team": "COL",
-    "scorer": "Cale Makar",
-    "assists": [],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "C. Makar",
-   "J. Eriksson Ek",
-   "D. Toews"
-  ]
- },
- {
-  "gameId": 2026020409,
-  "away": "LAK",
-  "home": "ANA",
-  "awayScore": 5,
-  "homeScore": 3,
-  "periods": [
-   {
-    "period": 1,
-    "away": 0,
-    "home": 2
-   },
-   {
-    "period": 2,
-    "away": 3,
-    "home": 3
-   },
-   {
-    "period": 3,
-    "away": 5,
-    "home": 3
-   }
-  ],
-  "shots": {
-   "away": 21,
-   "home": 28
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/2",
-    "pim": 8,
-    "hits": 20,
-    "blocks": 18,
-    "foPct": 65.5
-   },
-   "home": {
-    "pp": "1/4",
-    "pim": 4,
-    "hits": 18,
-    "blocks": 12,
-    "foPct": 34.5
-   }
-  },
-  "goalies": [
-   {
-    "team": "LAK",
-    "name": "D. Kuemper",
-    "toi": "60:00",
-    "savesShots": "25/28",
-    "shotsAgainst": 28,
-    "goalsAgainst": 3
-   },
-   {
-    "team": "ANA",
-    "name": "L. Brossoit",
-    "toi": "58:05",
-    "savesShots": "16/20",
-    "shotsAgainst": 20,
-    "goalsAgainst": 4
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "14:20",
-    "team": "ANA",
-    "scorer": "Stian Solberg",
-    "assists": [
-     "Mikael Granlund",
-     "Alex Killorn"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "15:36",
-    "team": "ANA",
-    "scorer": "Stian Solberg",
-    "assists": [
-     "Tristan Luneau",
-     "Frank Vatrano"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "01:18",
-    "team": "LAK",
-    "scorer": "Mats Zuccarello",
-    "assists": [
-     "Kevin Fiala",
-     "Brian Dumoulin"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "05:30",
-    "team": "LAK",
-    "scorer": "Mats Zuccarello",
-    "assists": [
-     "Kevin Fiala",
-     "Drew Doughty"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "08:49",
-    "team": "LAK",
-    "scorer": "Adrian Kempe",
-    "assists": [
-     "Joel Edmundson",
-     "Artemi Panarin"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "12:32",
-    "team": "ANA",
-    "scorer": "Beckett Sennecke",
-    "assists": [
-     "Mikael Granlund",
-     "Jackson LaCombe"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "02:16",
-    "team": "LAK",
-    "scorer": "Andre Lee",
-    "assists": [
-     "Brian Dumoulin",
-     "Alex Turcotte"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "18:39",
-    "team": "LAK",
-    "scorer": "Trevor Moore",
-    "assists": [
-     "Erik Haula",
-     "Drew Doughty"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "S. Solberg",
-   "M. Zuccarello",
-   "M. Granlund"
-  ]
- },
- {
-  "gameId": 2026020410,
-  "away": "VGK",
-  "home": "SJS",
-  "awayScore": 1,
-  "homeScore": 4,
-  "periods": [
-   {
-    "period": 2,
-    "away": 0,
-    "home": 1
-   },
-   {
-    "period": 3,
-    "away": 1,
-    "home": 4
-   }
-  ],
-  "shots": {
-   "away": 28,
-   "home": 33
-  },
-  "teamStats": {
-   "away": {
-    "pp": "1/4",
-    "pim": 6,
-    "hits": 11,
-    "blocks": 19,
-    "foPct": 66.7
-   },
-   "home": {
-    "pp": "0/3",
-    "pim": 8,
-    "hits": 18,
-    "blocks": 10,
-    "foPct": 33.3
-   }
-  },
-  "goalies": [
-   {
-    "team": "VGK",
-    "name": "C. Hart",
-    "toi": "58:18",
-    "savesShots": "29/32",
-    "shotsAgainst": 32,
-    "goalsAgainst": 3
-   },
-   {
-    "team": "SJS",
-    "name": "Y. Askarov",
-    "toi": "60:00",
-    "savesShots": "27/28",
-    "shotsAgainst": 28,
-    "goalsAgainst": 1
-   }
-  ],
-  "goals": [
-   {
-    "period": 2,
-    "time": "15:51",
-    "team": "SJS",
-    "scorer": "Michael Misa",
-    "assists": [
-     "Alexander Wennberg",
-     "Tyler Toffoli"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "05:22",
-    "team": "SJS",
-    "scorer": "Adam Gaudette",
-    "assists": [
-     "Dmitry Orlov",
-     "Macklin Celebrini"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "10:35",
-    "team": "VGK",
-    "scorer": "Jack Eichel",
-    "assists": [
-     "Mitch Marner",
-     "Tomas Hertl"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "14:04",
-    "team": "SJS",
-    "scorer": "Zack Ostapchuk",
-    "assists": [
-     "Collin Graf",
-     "Barclay Goodrow"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "17:49",
-    "team": "SJS",
-    "scorer": "Macklin Celebrini",
-    "assists": [
-     "Ivar Stenberg",
-     "Adam Gaudette"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "Y. Askarov",
-   "A. Gaudette",
-   "B. Goodrow"
-  ]
- },
- {
-  "gameId": 2026020411,
-  "away": "NYR",
-  "home": "CHI",
-  "awayScore": 1,
-  "homeScore": 2,
-  "periods": [
-   {
-    "period": 1,
-    "away": 1,
-    "home": 2
-   }
-  ],
-  "shots": {
-   "away": 31,
-   "home": 10
-  },
-  "teamStats": {
-   "away": {
-    "pp": "1/3",
-    "pim": 9,
-    "hits": 41,
-    "blocks": 5,
-    "foPct": 48.1
-   },
-   "home": {
-    "pp": "2/2",
-    "pim": 11,
-    "hits": 26,
-    "blocks": 22,
-    "foPct": 51.9
-   }
-  },
-  "goalies": [
-   {
-    "team": "NYR",
-    "name": "D. Garand",
-    "toi": "58:44",
-    "savesShots": "8/10",
-    "shotsAgainst": 10,
-    "goalsAgainst": 2
-   },
-   {
-    "team": "CHI",
-    "name": "S. Knight",
-    "toi": "60:00",
-    "savesShots": "30/31",
-    "shotsAgainst": 31,
-    "goalsAgainst": 1
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "04:23",
-    "team": "CHI",
-    "scorer": "Andrew Mangiapane",
-    "assists": [
-     "Oliver Moore"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 1,
-    "time": "17:41",
-    "team": "NYR",
-    "scorer": "Mika Zibanejad",
-    "assists": [
-     "J.T. Miller",
-     "Adam Fox"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 1,
-    "time": "19:07",
-    "team": "CHI",
-    "scorer": "Andrew Mangiapane",
-    "assists": [
-     "Ryan Donato",
-     "Oliver Moore"
-    ],
-    "strength": "pp"
-   }
-  ],
-  "threeStars": [
-   "A. Mangiapane",
-   "O. Moore",
-   "S. Knight"
-  ]
- },
- {
-  "gameId": 2026020412,
-  "away": "WPG",
-  "home": "NYI",
-  "awayScore": 3,
-  "homeScore": 1,
-  "periods": [
-   {
-    "period": 1,
-    "away": 1,
-    "home": 0
-   },
-   {
-    "period": 2,
-    "away": 3,
-    "home": 0
-   },
-   {
-    "period": 3,
-    "away": 3,
-    "home": 1
-   }
-  ],
-  "shots": {
-   "away": 37,
-   "home": 28
-  },
-  "teamStats": {
-   "away": {
-    "pp": "1/2",
-    "pim": 4,
-    "hits": 14,
-    "blocks": 9,
-    "foPct": 54.5
-   },
-   "home": {
-    "pp": "0/2",
-    "pim": 4,
-    "hits": 20,
-    "blocks": 8,
-    "foPct": 45.5
-   }
-  },
-  "goalies": [
-   {
-    "team": "WPG",
-    "name": "S. Skinner",
-    "toi": "60:00",
-    "savesShots": "27/28",
-    "shotsAgainst": 28,
-    "goalsAgainst": 1
-   },
-   {
-    "team": "NYI",
-    "name": "S. Varlamov",
-    "toi": "58:18",
-    "savesShots": "34/37",
-    "shotsAgainst": 37,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "17:04",
-    "team": "WPG",
-    "scorer": "Kyle Connor",
-    "assists": [
-     "Josh Morrissey",
-     "Dylan Samberg"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "01:16",
-    "team": "WPG",
-    "scorer": "Gabriel Vilardi",
-    "assists": [
-     "Mark Scheifele",
-     "Kyle Connor"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "15:36",
-    "team": "WPG",
-    "scorer": "Kyle Connor",
-    "assists": [
-     "Josh Morrissey",
-     "Gabriel Vilardi"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 3,
-    "time": "05:07",
-    "team": "NYI",
-    "scorer": "Logan Stanley",
-    "assists": [
-     "Anthony Duclair",
-     "Brayden Schenn"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "K. Connor",
-   "G. Vilardi",
-   "S. Varlamov"
-  ]
- },
- {
-  "gameId": 2026020413,
-  "away": "PIT",
-  "home": "BUF",
-  "awayScore": 6,
-  "homeScore": 3,
-  "periods": [
-   {
-    "period": 1,
-    "away": 2,
-    "home": 2
-   },
-   {
-    "period": 2,
-    "away": 5,
-    "home": 3
-   },
-   {
-    "period": 3,
-    "away": 6,
-    "home": 3
-   }
-  ],
-  "shots": {
-   "away": 29,
-   "home": 23
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/1",
-    "pim": 8,
-    "hits": 15,
-    "blocks": 12,
-    "foPct": 50.7
-   },
-   "home": {
-    "pp": "1/3",
-    "pim": 4,
-    "hits": 20,
-    "blocks": 8,
-    "foPct": 49.3
-   }
-  },
-  "goalies": [
-   {
-    "team": "PIT",
-    "name": "S. Murashov",
-    "toi": "60:00",
-    "savesShots": "20/23",
-    "shotsAgainst": 23,
-    "goalsAgainst": 3
-   },
-   {
-    "team": "BUF",
-    "name": "U. Luukkonen",
-    "toi": "23:15",
-    "savesShots": "6/10",
-    "shotsAgainst": 10,
-    "goalsAgainst": 4
-   },
-   {
-    "team": "BUF",
-    "name": "A. Lyon",
-    "toi": "34:36",
-    "savesShots": "17/18",
-    "shotsAgainst": 18,
-    "goalsAgainst": 1
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "00:31",
-    "team": "BUF",
-    "scorer": "Jiri Kulich",
-    "assists": [
-     "Rasmus Dahlin",
-     "Josh Doan"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "07:42",
-    "team": "PIT",
-    "scorer": "Ben Kindel",
-    "assists": [],
-    "strength": "ev"
-   },
-   {
-    "period": 1,
-    "time": "09:19",
-    "team": "BUF",
-    "scorer": "Rasmus Dahlin",
-    "assists": [
-     "Jack Quinn",
-     "Tage Thompson"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 1,
-    "time": "19:20",
-    "team": "PIT",
-    "scorer": "Kris Letang",
-    "assists": [
-     "Evgeni Malkin",
-     "Ben Kindel"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "00:30",
-    "team": "PIT",
-    "scorer": "Rutger McGroarty",
-    "assists": [
-     "Ville Koivunen",
-     "Kaedan Korczak"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "03:15",
-    "team": "PIT",
-    "scorer": "Blake Lizotte",
-    "assists": [
-     "Erik Karlsson",
-     "Connor Dewar"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "12:11",
-    "team": "BUF",
-    "scorer": "Josh Norris",
-    "assists": [
-     "Mattias Samuelsson",
-     "Ryan McLeod"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "18:44",
-    "team": "PIT",
-    "scorer": "Ville Koivunen",
-    "assists": [
-     "Rutger McGroarty"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "17:59",
-    "team": "PIT",
-    "scorer": "Evgeni Malkin",
-    "assists": [
-     "Declan Carlile"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "V. Koivunen",
-   "R. McGroarty",
-   "B. Kindel"
-  ]
- },
- {
-  "gameId": 2026020414,
-  "away": "SEA",
-  "home": "EDM",
-  "awayScore": 4,
-  "homeScore": 2,
-  "periods": [
-   {
-    "period": 1,
-    "away": 1,
-    "home": 0
-   },
-   {
-    "period": 2,
-    "away": 1,
-    "home": 2
-   },
-   {
-    "period": 3,
-    "away": 4,
-    "home": 2
-   }
-  ],
-  "shots": {
-   "away": 32,
-   "home": 27
-  },
-  "teamStats": {
-   "away": {
-    "pp": "0/4",
-    "pim": 18,
-    "hits": 10,
-    "blocks": 15,
-    "foPct": 57.1
-   },
-   "home": {
-    "pp": "1/8",
-    "pim": 10,
-    "hits": 40,
-    "blocks": 10,
-    "foPct": 42.9
-   }
-  },
-  "goalies": [
-   {
-    "team": "SEA",
-    "name": "P. Grubauer",
-    "toi": "40:00",
-    "savesShots": "16/18",
-    "shotsAgainst": 18,
-    "goalsAgainst": 2
-   },
-   {
-    "team": "SEA",
-    "name": "J. Daccord",
-    "toi": "19:22",
-    "savesShots": "9/9",
-    "shotsAgainst": 9,
-    "goalsAgainst": 0
-   },
-   {
-    "team": "EDM",
-    "name": "T. Jarry",
-    "toi": "57:42",
-    "savesShots": "28/31",
-    "shotsAgainst": 31,
-    "goalsAgainst": 3
-   }
-  ],
-  "goals": [
-   {
-    "period": 1,
-    "time": "11:21",
-    "team": "SEA",
-    "scorer": "Jordan Eberle",
-    "assists": [],
-    "strength": "ev"
-   },
-   {
-    "period": 2,
-    "time": "04:57",
-    "team": "EDM",
-    "scorer": "Connor McDavid",
-    "assists": [
-     "Evan Bouchard",
-     "Ryan Nugent-Hopkins"
-    ],
-    "strength": "pp"
-   },
-   {
-    "period": 2,
-    "time": "13:07",
-    "team": "EDM",
-    "scorer": "Leon Draisaitl",
-    "assists": [
-     "Vasily Podkolzin",
-     "Mattias Ekholm"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "12:48",
-    "team": "SEA",
-    "scorer": "Kaapo Kakko",
-    "assists": [
-     "Mackie Samoskevich",
-     "Matty Beniers"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "14:48",
-    "team": "SEA",
-    "scorer": "Kaapo Kakko",
-    "assists": [
-     "Matty Beniers"
-    ],
-    "strength": "ev"
-   },
-   {
-    "period": 3,
-    "time": "18:38",
-    "team": "SEA",
-    "scorer": "Vince Dunn",
-    "assists": [
-     "Frederick Gaudreau",
-     "Chandler Stephenson"
-    ],
-    "strength": "ev"
-   }
-  ],
-  "threeStars": [
-   "K. Kakko",
-   "J. Eberle",
-   "V. Podkolzin"
-  ]
- },
- {
   "gameId": 2026020415,
   "away": "MTL",
   "home": "VGK",
@@ -6453,7 +4397,7 @@
    }
   ],
   "shots": {
-   "away": 21,
+   "away": 22,
    "home": 26
   },
   "teamStats": {
@@ -6485,8 +4429,8 @@
     "team": "OTT",
     "name": "L. Ullmark",
     "toi": "59:51",
-    "savesShots": "16/20",
-    "shotsAgainst": 20,
+    "savesShots": "17/21",
+    "shotsAgainst": 21,
     "goalsAgainst": 4
    }
   ],
@@ -6580,7 +4524,7 @@
   ],
   "shots": {
    "away": 25,
-   "home": 31
+   "home": 32
   },
   "teamStats": {
    "away": {
@@ -6603,8 +4547,8 @@
     "team": "COL",
     "name": "S. Wedgewood",
     "toi": "60:00",
-    "savesShots": "31/31",
-    "shotsAgainst": 31,
+    "savesShots": "32/32",
+    "shotsAgainst": 32,
     "goalsAgainst": 0
    },
    {
@@ -6691,8 +4635,8 @@
    }
   ],
   "shots": {
-   "away": 24,
-   "home": 28
+   "away": 25,
+   "home": 30
   },
   "teamStats": {
    "away": {
@@ -6706,7 +4650,7 @@
     "pp": "3/3",
     "pim": 10,
     "hits": 26,
-    "blocks": 20,
+    "blocks": 18,
     "foPct": 46.9
    }
   },
@@ -6723,16 +4667,16 @@
     "team": "SJS",
     "name": "A. Nedeljkovic",
     "toi": "36:43",
-    "savesShots": "13/20",
-    "shotsAgainst": 20,
+    "savesShots": "15/22",
+    "shotsAgainst": 22,
     "goalsAgainst": 7
    },
    {
     "team": "NYR",
     "name": "D. Garand",
     "toi": "60:00",
-    "savesShots": "21/24",
-    "shotsAgainst": 24,
+    "savesShots": "22/25",
+    "shotsAgainst": 25,
     "goalsAgainst": 3
    }
   ],
@@ -7030,7 +4974,7 @@
    }
   ],
   "shots": {
-   "away": 21,
+   "away": 22,
    "home": 36
   },
   "teamStats": {
@@ -7045,7 +4989,7 @@
     "pp": "2/4",
     "pim": 2,
     "hits": 27,
-    "blocks": 8,
+    "blocks": 9,
     "foPct": 46.0
    }
   },
@@ -7062,8 +5006,8 @@
     "team": "PHI",
     "name": "J. Woll",
     "toi": "57:10",
-    "savesShots": "18/21",
-    "shotsAgainst": 21,
+    "savesShots": "19/22",
+    "shotsAgainst": 22,
     "goalsAgainst": 3
    }
   ],
@@ -7402,14 +5346,14 @@
     "pim": 14,
     "hits": 19,
     "blocks": 8,
-    "foPct": 53.6
+    "foPct": 51.8
    },
    "home": {
     "pp": "0/2",
     "pim": 6,
     "hits": 25,
-    "blocks": 18,
-    "foPct": 46.4
+    "blocks": 17,
+    "foPct": 48.2
    }
   },
   "goalies": [
@@ -7685,7 +5629,7 @@
   ],
   "shots": {
    "away": 23,
-   "home": 34
+   "home": 33
   },
   "teamStats": {
    "away": {
@@ -7708,8 +5652,8 @@
     "team": "UTA",
     "name": "S. Cossa",
     "toi": "59:26",
-    "savesShots": "28/33",
-    "shotsAgainst": 33,
+    "savesShots": "27/32",
+    "shotsAgainst": 32,
     "goalsAgainst": 5
    },
    {
@@ -7825,7 +5769,7 @@
    }
   ],
   "shots": {
-   "away": 29,
+   "away": 28,
    "home": 23
   },
   "teamStats": {
@@ -7857,8 +5801,8 @@
     "team": "LAK",
     "name": "D. Kuemper",
     "toi": "58:30",
-    "savesShots": "25/29",
-    "shotsAgainst": 29,
+    "savesShots": "24/28",
+    "shotsAgainst": 28,
     "goalsAgainst": 4
    }
   ],
@@ -7952,6 +5896,592 @@
    "R. Hartman",
    "B. Faber",
    "J. Wallstedt"
+  ]
+ },
+ {
+  "gameId": 2026020460,
+  "away": "SJS",
+  "home": "NYI",
+  "awayScore": 3,
+  "homeScore": 2,
+  "periods": [
+   {
+    "period": 1,
+    "away": 0,
+    "home": 1
+   },
+   {
+    "period": 2,
+    "away": 3,
+    "home": 1
+   },
+   {
+    "period": 3,
+    "away": 3,
+    "home": 2
+   }
+  ],
+  "shots": {
+   "away": 31,
+   "home": 29
+  },
+  "teamStats": {
+   "away": {
+    "pp": "1/2",
+    "pim": 15,
+    "hits": 30,
+    "blocks": 22,
+    "foPct": 44.6
+   },
+   "home": {
+    "pp": "1/4",
+    "pim": 11,
+    "hits": 12,
+    "blocks": 6,
+    "foPct": 55.4
+   }
+  },
+  "goalies": [
+   {
+    "team": "SJS",
+    "name": "Y. Askarov",
+    "toi": "60:00",
+    "savesShots": "27/29",
+    "shotsAgainst": 29,
+    "goalsAgainst": 2
+   },
+   {
+    "team": "NYI",
+    "name": "S. Varlamov",
+    "toi": "57:51",
+    "savesShots": "28/31",
+    "shotsAgainst": 31,
+    "goalsAgainst": 3
+   }
+  ],
+  "goals": [
+   {
+    "period": 1,
+    "time": "08:22",
+    "team": "NYI",
+    "scorer": "Emil Heineman",
+    "assists": [
+     "Logan Stanley",
+     "Mathew Barzal"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "10:07",
+    "team": "SJS",
+    "scorer": "Mason Marchment",
+    "assists": [
+     "Sam Dickinson"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "15:30",
+    "team": "SJS",
+    "scorer": "Macklin Celebrini",
+    "assists": [
+     "Ivar Stenberg",
+     "Luca Cagnoni"
+    ],
+    "strength": "pp"
+   },
+   {
+    "period": 2,
+    "time": "19:21",
+    "team": "SJS",
+    "scorer": "Mason Marchment",
+    "assists": [
+     "Darnell Nurse",
+     "Michael Kesselring"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 3,
+    "time": "04:43",
+    "team": "NYI",
+    "scorer": "Mathew Barzal",
+    "assists": [
+     "Bo Horvat",
+     "Matias Maccelli"
+    ],
+    "strength": "pp"
+   }
+  ],
+  "threeStars": [
+   "M. Marchment",
+   "M. Celebrini",
+   "M. Barzal"
+  ]
+ },
+ {
+  "gameId": 2026020461,
+  "away": "CHI",
+  "home": "STL",
+  "awayScore": 0,
+  "homeScore": 3,
+  "periods": [
+   {
+    "period": 1,
+    "away": 0,
+    "home": 1
+   },
+   {
+    "period": 2,
+    "away": 0,
+    "home": 2
+   },
+   {
+    "period": 3,
+    "away": 0,
+    "home": 3
+   }
+  ],
+  "shots": {
+   "away": 19,
+   "home": 33
+  },
+  "teamStats": {
+   "away": {
+    "pp": "0/1",
+    "pim": 9,
+    "hits": 20,
+    "blocks": 16,
+    "foPct": 37.7
+   },
+   "home": {
+    "pp": "1/2",
+    "pim": 7,
+    "hits": 19,
+    "blocks": 13,
+    "foPct": 62.3
+   }
+  },
+  "goalies": [
+   {
+    "team": "CHI",
+    "name": "D. Commesso",
+    "toi": "58:56",
+    "savesShots": "31/33",
+    "shotsAgainst": 33,
+    "goalsAgainst": 2
+   },
+   {
+    "team": "STL",
+    "name": "J. Hofer",
+    "toi": "60:00",
+    "savesShots": "19/19",
+    "shotsAgainst": 19,
+    "goalsAgainst": 0
+   }
+  ],
+  "goals": [
+   {
+    "period": 1,
+    "time": "11:28",
+    "team": "STL",
+    "scorer": "Jimmy Snuggerud",
+    "assists": [
+     "Logan Mailloux",
+     "Robert Thomas"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "17:28",
+    "team": "STL",
+    "scorer": "Pius Suter",
+    "assists": [
+     "Jimmy Snuggerud",
+     "Philip Broberg"
+    ],
+    "strength": "pp"
+   },
+   {
+    "period": 3,
+    "time": "18:38",
+    "team": "STL",
+    "scorer": "Jimmy Snuggerud",
+    "assists": [
+     "Robert Thomas"
+    ],
+    "strength": "ev"
+   }
+  ],
+  "threeStars": [
+   "J. Snuggerud",
+   "J. Hofer",
+   "P. Suter"
+  ]
+ },
+ {
+  "gameId": 2026020462,
+  "away": "BUF",
+  "home": "VAN",
+  "awayScore": 6,
+  "homeScore": 4,
+  "periods": [
+   {
+    "period": 1,
+    "away": 1,
+    "home": 3
+   },
+   {
+    "period": 2,
+    "away": 4,
+    "home": 3
+   },
+   {
+    "period": 3,
+    "away": 6,
+    "home": 4
+   }
+  ],
+  "shots": {
+   "away": 19,
+   "home": 25
+  },
+  "teamStats": {
+   "away": {
+    "pp": "1/1",
+    "pim": 6,
+    "hits": 12,
+    "blocks": 13,
+    "foPct": 50.0
+   },
+   "home": {
+    "pp": "1/2",
+    "pim": 4,
+    "hits": 22,
+    "blocks": 4,
+    "foPct": 50.0
+   }
+  },
+  "goalies": [
+   {
+    "team": "BUF",
+    "name": "C. Ellis",
+    "toi": "60:00",
+    "savesShots": "21/25",
+    "shotsAgainst": 25,
+    "goalsAgainst": 4
+   },
+   {
+    "team": "VAN",
+    "name": "L. Meriläinen",
+    "toi": "59:42",
+    "savesShots": "13/18",
+    "shotsAgainst": 18,
+    "goalsAgainst": 5
+   }
+  ],
+  "goals": [
+   {
+    "period": 1,
+    "time": "08:11",
+    "team": "BUF",
+    "scorer": "Konsta Helenius",
+    "assists": [
+     "Owen Power",
+     "Jason Zucker"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "15:42",
+    "team": "VAN",
+    "scorer": "Liam Ohgren",
+    "assists": [
+     "Jonathan Lekkerimäki"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "17:31",
+    "team": "VAN",
+    "scorer": "Marco Rossi",
+    "assists": [
+     "Jamie Oleksiak",
+     "Brock Boeser"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "19:31",
+    "team": "VAN",
+    "scorer": "Jonathan Lekkerimäki",
+    "assists": [
+     "Liam Ohgren",
+     "Ty Mueller"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "01:16",
+    "team": "BUF",
+    "scorer": "Rasmus Dahlin",
+    "assists": [
+     "Jack Quinn",
+     "Zach Benson"
+    ],
+    "strength": "pp"
+   },
+   {
+    "period": 2,
+    "time": "04:02",
+    "team": "BUF",
+    "scorer": "Josh Norris",
+    "assists": [
+     "Jack Quinn",
+     "Owen Power"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "07:54",
+    "team": "BUF",
+    "scorer": "Zach Benson",
+    "assists": [
+     "Jiri Kulich",
+     "Louis Crevier"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 3,
+    "time": "01:40",
+    "team": "BUF",
+    "scorer": "Owen Power",
+    "assists": [
+     "Olen Zellweger",
+     "Zach Benson"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 3,
+    "time": "04:42",
+    "team": "VAN",
+    "scorer": "Jonathan Lekkerimäki",
+    "assists": [
+     "Jake DeBrusk",
+     "Filip Hronek"
+    ],
+    "strength": "pp"
+   },
+   {
+    "period": 3,
+    "time": "19:20",
+    "team": "BUF",
+    "scorer": "Zach Benson",
+    "assists": [],
+    "strength": "ev"
+   }
+  ],
+  "threeStars": [
+   "Z. Benson",
+   "J. Lekkerimäki",
+   "L. Ohgren"
+  ]
+ },
+ {
+  "gameId": 2026020463,
+  "away": "SEA",
+  "home": "ANA",
+  "awayScore": 4,
+  "homeScore": 7,
+  "periods": [
+   {
+    "period": 1,
+    "away": 2,
+    "home": 3
+   },
+   {
+    "period": 2,
+    "away": 3,
+    "home": 5
+   },
+   {
+    "period": 3,
+    "away": 4,
+    "home": 7
+   }
+  ],
+  "shots": {
+   "away": 16,
+   "home": 27
+  },
+  "teamStats": {
+   "away": {
+    "pp": "0/3",
+    "pim": 6,
+    "hits": 19,
+    "blocks": 26,
+    "foPct": 51.7
+   },
+   "home": {
+    "pp": "2/3",
+    "pim": 6,
+    "hits": 26,
+    "blocks": 10,
+    "foPct": 48.3
+   }
+  },
+  "goalies": [
+   {
+    "team": "SEA",
+    "name": "J. Daccord",
+    "toi": "59:37",
+    "savesShots": "20/27",
+    "shotsAgainst": 27,
+    "goalsAgainst": 7
+   },
+   {
+    "team": "ANA",
+    "name": "L. Dostal",
+    "toi": "60:00",
+    "savesShots": "12/16",
+    "shotsAgainst": 16,
+    "goalsAgainst": 4
+   }
+  ],
+  "goals": [
+   {
+    "period": 1,
+    "time": "04:42",
+    "team": "ANA",
+    "scorer": "Drew Helleson",
+    "assists": [
+     "Mikael Granlund",
+     "Alex Killorn"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "08:56",
+    "team": "ANA",
+    "scorer": "Cutter Gauthier",
+    "assists": [
+     "Leo Carlsson"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "11:42",
+    "team": "SEA",
+    "scorer": "Brandon Montour",
+    "assists": [
+     "Chandler Stephenson"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "18:40",
+    "team": "ANA",
+    "scorer": "Troy Terry",
+    "assists": [
+     "Alex Killorn",
+     "Tristan Luneau"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 1,
+    "time": "19:21",
+    "team": "SEA",
+    "scorer": "Chandler Stephenson",
+    "assists": [
+     "Frederick Gaudreau",
+     "Jordan Eberle"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "07:29",
+    "team": "ANA",
+    "scorer": "Stian Solberg",
+    "assists": [
+     "Frank Vatrano"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "07:56",
+    "team": "SEA",
+    "scorer": "Matthew Wood",
+    "assists": [
+     "Brandon Montour",
+     "Jagger Firkus"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 2,
+    "time": "11:35",
+    "team": "ANA",
+    "scorer": "Beckett Sennecke",
+    "assists": [
+     "Jackson LaCombe",
+     "Lukas Dostal"
+    ],
+    "strength": "pp"
+   },
+   {
+    "period": 3,
+    "time": "03:36",
+    "team": "SEA",
+    "scorer": "Ryan Lindgren",
+    "assists": [
+     "Ville Ottavainen",
+     "Matthew Wood"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 3,
+    "time": "09:21",
+    "team": "ANA",
+    "scorer": "Judd Caulfield",
+    "assists": [
+     "Tristan Luneau",
+     "Stian Solberg"
+    ],
+    "strength": "ev"
+   },
+   {
+    "period": 3,
+    "time": "15:03",
+    "team": "ANA",
+    "scorer": "Mikael Granlund",
+    "assists": [
+     "Cutter Gauthier",
+     "Jackson LaCombe"
+    ],
+    "strength": "pp"
+   }
+  ],
+  "threeStars": [
+   "B. Sennecke",
+   "S. Solberg",
+   "M. Granlund"
   ]
  }
 ]

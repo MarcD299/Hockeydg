@@ -1,6 +1,6 @@
 {
  "ligue": "PWHL",
- "date_donnees": "2026-12-04",
+ "date_donnees": "2026-12-05",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-11-30",
@@ -29,78 +29,74 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-04",
-  "matchs": []
+  "date": "2026-12-05",
+  "matchs": [
+   {
+    "game_id": "365",
+    "date": "2026-12-05",
+    "visiteur": {
+     "code": "SEA",
+     "nom": "Torrent de Seattle",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png"
+    },
+    "domicile": {
+     "code": "VAN",
+     "nom": "Goldeneyes de Vancouver",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/9.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "3:00 pm (America/Toronto)",
+    "heure_he": "3:00pm",
+    "arena": "Pacific Coliseum | Vancouver"
+   },
+   {
+    "game_id": "366",
+    "date": "2026-12-05",
+    "visiteur": {
+     "code": "HAM",
+     "nom": "Havoc de Hamilton",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/11.png"
+    },
+    "domicile": {
+     "code": "MTL",
+     "nom": "Victoire de Montréal",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Place Bell | Laval"
+   },
+   {
+    "game_id": "367",
+    "date": "2026-12-05",
+    "visiteur": {
+     "code": "MIN",
+     "nom": "Frost du Minnesota",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/2.png"
+    },
+    "domicile": {
+     "code": "SJ",
+     "nom": "Sea Lions de San Jose",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/New_York)",
+    "heure_he": "7:00pm",
+    "arena": "SAP Center | San Jose"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-05",
-   "matchs": [
-    {
-     "game_id": "365",
-     "date": "2026-12-05",
-     "visiteur": {
-      "code": "SEA",
-      "nom": "Torrent de Seattle",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png"
-     },
-     "domicile": {
-      "code": "VAN",
-      "nom": "Goldeneyes de Vancouver",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/9.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "3:00 pm (America/Toronto)",
-     "heure_he": "3:00pm",
-     "arena": "Pacific Coliseum | Vancouver"
-    },
-    {
-     "game_id": "366",
-     "date": "2026-12-05",
-     "visiteur": {
-      "code": "HAM",
-      "nom": "Havoc de Hamilton",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/11.png"
-     },
-     "domicile": {
-      "code": "MTL",
-      "nom": "Victoire de Montréal",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Place Bell | Laval"
-    },
-    {
-     "game_id": "367",
-     "date": "2026-12-05",
-     "visiteur": {
-      "code": "MIN",
-      "nom": "Frost du Minnesota",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/2.png"
-     },
-     "domicile": {
-      "code": "SJ",
-      "nom": "Sea Lions de San Jose",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/New_York)",
-     "heure_he": "7:00pm",
-     "arena": "SAP Center | San Jose"
-    }
-   ]
-  },
   {
    "date": "2026-12-06",
    "matchs": [
