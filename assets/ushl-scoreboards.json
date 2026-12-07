@@ -1,139 +1,8 @@
 {
  "ligue": "USHL",
- "date_donnees": "2026-12-06",
+ "date_donnees": "2026-12-07",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-05",
-  "matchs": [
-   {
-    "game_id": "13661",
-    "date": "2026-12-05",
-    "visiteur": {
-     "code": "WAT",
-     "nom": "Waterloo Black Hawks",
-     "buts": "1",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/23.png"
-    },
-    "domicile": {
-     "code": "TC",
-     "nom": "Tri-City Storm",
-     "buts": "6",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/22.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "6:05 pm (America/Chicago)",
-    "heure_he": "7:05pm",
-    "arena": "Vee Arena"
-   },
-   {
-    "game_id": "13660",
-    "date": "2026-12-05",
-    "visiteur": {
-     "code": "SF",
-     "nom": "Sioux Falls Stampede",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/20.png"
-    },
-    "domicile": {
-     "code": "OMA",
-     "nom": "Omaha Lancers",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/19.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final 1st OT",
-    "heure_locale": "6:05 pm (America/Chicago)",
-    "heure_he": "7:05pm",
-    "arena": "Liberty First Credit Union Arena"
-   },
-   {
-    "game_id": "13658",
-    "date": "2026-12-05",
-    "visiteur": {
-     "code": "FGO",
-     "nom": "Fargo Force",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/14.png"
-    },
-    "domicile": {
-     "code": "LIN",
-     "nom": "Lincoln Stars",
-     "buts": "6",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/16.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "6:05 pm (America/Chicago)",
-    "heure_he": "7:05pm",
-    "arena": "Ice Box"
-   },
-   {
-    "game_id": "13659",
-    "date": "2026-12-05",
-    "visiteur": {
-     "code": "GB",
-     "nom": "Green Bay Gamblers",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/15.png"
-    },
-    "domicile": {
-     "code": "MAD",
-     "nom": "Madison Capitols",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:05 pm (America/Chicago)",
-    "heure_he": "8:05pm",
-    "arena": "Wings Arena at DeForest Yards"
-   },
-   {
-    "game_id": "13657",
-    "date": "2026-12-05",
-    "visiteur": {
-     "code": "DSM",
-     "nom": "Des Moines Buccaneers",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png"
-    },
-    "domicile": {
-     "code": "DBQ",
-     "nom": "Dubuque Fighting Saints",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:05 pm (America/Chicago)",
-    "heure_he": "8:05pm",
-    "arena": "ImOn Arena (Dubuque)"
-   },
-   {
-    "game_id": "13656",
-    "date": "2026-12-05",
-    "visiteur": {
-     "code": "CHI",
-     "nom": "Chicago Steel",
-     "buts": "1",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/11.png"
-    },
-    "domicile": {
-     "code": "CR",
-     "nom": "Cedar Rapids RoughRiders",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:05 pm (America/Chicago)",
-    "heure_he": "8:05pm",
-    "arena": "ImOn Ice Arena (Cedar Rapids)"
-   }
-  ]
- },
- "aujourdhui": {
   "date": "2026-12-06",
   "matchs": [
    {
@@ -142,22 +11,26 @@
     "visiteur": {
      "code": "DBQ",
      "nom": "Dubuque Fighting Saints",
-     "buts": "0",
+     "buts": "1",
      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png"
     },
     "domicile": {
      "code": "MAD",
      "nom": "Madison Capitols",
-     "buts": "0",
+     "buts": "4",
      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "3:05 pm (America/Chicago)",
     "heure_he": "4:05pm",
     "arena": "Wings Arena at DeForest Yards"
    }
   ]
+ },
+ "aujourdhui": {
+  "date": "2026-12-07",
+  "matchs": []
  },
  "prochains": [
   {
@@ -337,6 +210,179 @@
      "arena": "Denny Sanford PREMIER Center"
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "matchs": [
+    {
+     "game_id": "13679",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "DBQ",
+      "nom": "Dubuque Fighting Saints",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png"
+     },
+     "domicile": {
+      "code": "YNG",
+      "nom": "Youngstown Phantoms",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/24.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:00 pm (America/New_York)",
+     "heure_he": "6:00pm",
+     "arena": "Covelli Centre"
+    },
+    {
+     "game_id": "13676",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "TC",
+      "nom": "Tri-City Storm",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/22.png"
+     },
+     "domicile": {
+      "code": "MKG",
+      "nom": "Muskegon Lumberjacks",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/18.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:10 pm (America/New_York)",
+     "heure_he": "6:10pm",
+     "arena": "Trinity Health Arena"
+    },
+    {
+     "game_id": "13672",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "DSM",
+      "nom": "Des Moines Buccaneers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png"
+     },
+     "domicile": {
+      "code": "FGO",
+      "nom": "Fargo Force",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/14.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:05 pm (America/Chicago)",
+     "heure_he": "7:05pm",
+     "arena": "Scheels Arena"
+    },
+    {
+     "game_id": "13673",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "CHI",
+      "nom": "Chicago Steel",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/11.png"
+     },
+     "domicile": {
+      "code": "GB",
+      "nom": "Green Bay Gamblers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/15.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:05 pm (America/Chicago)",
+     "heure_he": "7:05pm",
+     "arena": "Resch Center"
+    },
+    {
+     "game_id": "13674",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "SF",
+      "nom": "Sioux Falls Stampede",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/20.png"
+     },
+     "domicile": {
+      "code": "LIN",
+      "nom": "Lincoln Stars",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/16.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:05 pm (America/Chicago)",
+     "heure_he": "7:05pm",
+     "arena": "Ice Box"
+    },
+    {
+     "game_id": "13677",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "OMA",
+      "nom": "Omaha Lancers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/19.png"
+     },
+     "domicile": {
+      "code": "SC",
+      "nom": "Sioux City Musketeers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:05 pm (America/Chicago)",
+     "heure_he": "7:05pm",
+     "arena": "Tyson Events Center"
+    },
+    {
+     "game_id": "13678",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "NTDP",
+      "nom": "USA Hockey NTDP",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/21.png"
+     },
+     "domicile": {
+      "code": "WAT",
+      "nom": "Waterloo Black Hawks",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/23.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:35 pm (America/Chicago)",
+     "heure_he": "7:35pm",
+     "arena": "Young Arena"
+    },
+    {
+     "game_id": "13675",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "CR",
+      "nom": "Cedar Rapids RoughRiders",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png"
+     },
+     "domicile": {
+      "code": "MAD",
+      "nom": "Madison Capitols",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/Chicago)",
+     "heure_he": "8:05pm",
+     "arena": "Wings Arena at DeForest Yards"
+    }
+   ]
   }
  ],
  "classement": [
@@ -428,32 +474,32 @@
      "sequence": "2W"
     },
     {
-     "nom": "Dubuque Fighting Saints",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
-     "pj": "25",
-     "v": "12",
-     "d": "11",
+     "nom": "Madison Capitols",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png",
+     "pj": "22",
+     "v": "13",
+     "d": "7",
      "dp": "2",
-     "bp": "98",
-     "bc": "92",
-     "pts": "26",
-     "an_pct": "22.5",
-     "dn_pct": "75.0",
+     "bp": "87",
+     "bc": "72",
+     "pts": "28",
+     "an_pct": "22.7",
+     "dn_pct": "72.9",
      "sequence": "2W"
     },
     {
-     "nom": "Madison Capitols",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png",
-     "pj": "21",
+     "nom": "Dubuque Fighting Saints",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
+     "pj": "26",
      "v": "12",
-     "d": "7",
+     "d": "12",
      "dp": "2",
-     "bp": "83",
-     "bc": "71",
+     "bp": "99",
+     "bc": "96",
      "pts": "26",
-     "an_pct": "21.9",
-     "dn_pct": "72.3",
-     "sequence": "1W"
+     "an_pct": "22.3",
+     "dn_pct": "74.5",
+     "sequence": "1L"
     },
     {
      "nom": "Sioux City Musketeers",
@@ -582,6 +628,16 @@
    "pun": "4"
   },
   {
+   "joueur": "Olle Darth",
+   "equipe": "Dubuque Fighting Saints",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
+   "pj": "26",
+   "b": "17",
+   "p": "15",
+   "pts": "32",
+   "pun": "10"
+  },
+  {
    "joueur": "Henry Lechner",
    "equipe": "Cedar Rapids RoughRiders",
    "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
@@ -590,16 +646,6 @@
    "p": "18",
    "pts": "32",
    "pun": "8"
-  },
-  {
-   "joueur": "Olle Darth",
-   "equipe": "Dubuque Fighting Saints",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
-   "pj": "25",
-   "b": "17",
-   "p": "14",
-   "pts": "31",
-   "pun": "10"
   },
   {
    "joueur": "Dylan Krayer",
@@ -655,7 +701,7 @@
    "joueur": "Caden Dabrowski",
    "equipe": "Dubuque Fighting Saints",
    "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
-   "pj": "20",
+   "pj": "21",
    "b": "12",
    "p": "16",
    "pts": "28",
@@ -734,6 +780,16 @@
    "blanch": "3"
   },
   {
+   "gardien": "Elliot Lennon",
+   "equipe": "Madison Capitols",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png",
+   "pj": "14",
+   "v": "9",
+   "moy": "2.72",
+   "pct": "0.906",
+   "blanch": "1"
+  },
+  {
    "gardien": "Stepan Houdek",
    "equipe": "Chicago Steel",
    "logo": "https://assets.leaguestat.com/ushl/logos/50x50/11.png",
@@ -751,16 +807,6 @@
    "v": "6",
    "moy": "2.80",
    "pct": "0.893",
-   "blanch": "1"
-  },
-  {
-   "gardien": "Elliot Lennon",
-   "equipe": "Madison Capitols",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png",
-   "pj": "13",
-   "v": "8",
-   "moy": "2.85",
-   "pct": "0.902",
    "blanch": "1"
   },
   {
