@@ -1,6 +1,6 @@
 {
  "ligue": "OHL",
- "date_donnees": "2026-12-07",
+ "date_donnees": "2026-12-08",
  "source": "HockeyTech/LeagueStat",
  "boxscores": {
   "29280": {
@@ -8519,7 +8519,7 @@
     "time_tbd": "0",
     "timezone": "America/Toronto",
     "start_time": "15:06:00",
-    "end_time": "17:40:00",
+    "end_time": "17:35:00",
     "forfeit": "0",
     "shootout": "0",
     "shootout_first_shooter_home": "0",
@@ -8544,7 +8544,7 @@
     "home_goals_actual": "0",
     "visiting_goals_actual": "0",
     "public_notes": "",
-    "private_notes": "Teddy Bear Toss Goal: 13:56 Period 1 (Causing Delay of Game) (Delay: 4:54mins)",
+    "private_notes": "TBT: (1) 13:56 - Delay of 4:54 mins; EOG adjusted to 5:35",
     "league_game_notes": "",
     "home_team_notes": "",
     "visiting_team_notes": "",
@@ -8565,7 +8565,7 @@
     "visiting_audio_url_fr": "",
     "tickets_url": "https://www.ticketmaster.ca/ottawa-67s-tickets/artist/838347?home_away=home",
     "tickets_url_fr": "",
-    "last_modified": "2026-12-06 23:53:12",
+    "last_modified": "2026-12-07 19:08:36",
     "imported_id": "",
     "created": "2026-06-15 20:06:45",
     "htv_game_id": "1153718",
@@ -8574,10 +8574,10 @@
     "uses_spalk_rc": "",
     "tournament_id": "",
     "start_time_without_seconds": "15:06",
-    "end_time_without_seconds": "17:40",
+    "end_time_without_seconds": "17:35",
     "12_hour_start_time_without_seconds": "3:06 pm",
-    "12_hour_end_time_without_seconds": "5:40 pm",
-    "length": "2:34",
+    "12_hour_end_time_without_seconds": "5:35 pm",
+    "length": "2:29",
     "timezone_short": "EST"
    },
    "txt_title": "GAME SUMMARY",
@@ -8586,7 +8586,7 @@
    "txt_shots": "Shots",
    "game_ident": "29283",
    "game_date": "Sunday, December  6, 2026",
-   "game_length": "2:34",
+   "game_length": "2:29",
    "status_title": "End",
    "status_value": "Final OT",
    "periods": {
@@ -8905,7 +8905,7 @@
      "period": "1st",
      "offence": "33",
      "pp": "1",
-     "bench": "0",
+     "bench": "1",
      "penalty_shot": "0",
      "minutes": 2,
      "minutes_formatted": "2:00",
@@ -8914,12 +8914,8 @@
      "lang_penalty_description": "Too Many Men",
      "s": 227,
      "player_penalized_info": {
-      "player_id": "9321",
-      "jersey_number": "12",
       "team_id": "5",
-      "team_code": "OTT",
-      "first_name": "Spencer",
-      "last_name": "Bowes"
+      "team_code": "OTT"
      },
      "player_served_info": {
       "player_id": "9321",
@@ -9831,7 +9827,7 @@
       "goals": 0,
       "assists": 1,
       "plusminus": "+1",
-      "pim": 2,
+      "pim": 0,
       "faceoff_wins": "4",
       "faceoff_attempts": "6",
       "hits": "0",
@@ -10752,7 +10748,7 @@
    },
    "pimBench": {
     "visitor": 0,
-    "home": 0
+    "home": 2
    },
    "powerPlayGoals": {
     "visitor": 1,
@@ -10863,7 +10859,7 @@
     "time_tbd": "0",
     "timezone": "America/Toronto",
     "start_time": "16:04:00",
-    "end_time": "18:24:00",
+    "end_time": "18:17:00",
     "forfeit": "0",
     "shootout": "0",
     "shootout_first_shooter_home": "0",
@@ -10887,8 +10883,8 @@
     "visiting_goal_count": "2",
     "home_goals_actual": "0",
     "visiting_goals_actual": "0",
-    "public_notes": "Teddy Bear Toss: Started at 4:09 pm game resumed at 4:16 pm Total time 7:16",
-    "private_notes": "",
+    "public_notes": "",
+    "private_notes": "TBT- delay at 4:09 - game resumed 4:16; EOG adjusted 7 mins to 6:17",
     "league_game_notes": "",
     "home_team_notes": "",
     "visiting_team_notes": "",
@@ -10909,7 +10905,7 @@
     "visiting_audio_url_fr": "",
     "tickets_url": "https://wfcucentre.evenue.net/event/S27/G16",
     "tickets_url_fr": "",
-    "last_modified": "2026-12-06 23:37:48",
+    "last_modified": "2026-12-07 17:31:14",
     "imported_id": "",
     "created": "2026-06-15 20:06:45",
     "htv_game_id": "1153744",
@@ -10918,10 +10914,10 @@
     "uses_spalk_rc": "",
     "tournament_id": "",
     "start_time_without_seconds": "16:04",
-    "end_time_without_seconds": "18:24",
+    "end_time_without_seconds": "18:17",
     "12_hour_start_time_without_seconds": "4:04 pm",
-    "12_hour_end_time_without_seconds": "6:24 pm",
-    "length": "2:20",
+    "12_hour_end_time_without_seconds": "6:17 pm",
+    "length": "2:13",
     "timezone_short": "EST"
    },
    "txt_title": "GAME SUMMARY",
@@ -10930,7 +10926,7 @@
    "txt_shots": "Shots",
    "game_ident": "29284",
    "game_date": "Sunday, December  6, 2026",
-   "game_length": "2:20",
+   "game_length": "2:13",
    "status_title": "End",
    "status_value": "Final",
    "periods": {

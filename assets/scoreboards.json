@@ -1,98 +1,4 @@
 {
- "2026-11-30": [
-  {
-   "gameId": 2026020430,
-   "date": "2026-11-30",
-   "status": "FINAL",
-   "away": "OTT",
-   "awayScore": 3,
-   "home": "NSH",
-   "homeScore": 2,
-   "venue": "Bridgestone Arena",
-   "broadcasts": [
-    "NHLN",
-    "TSN5",
-    "RDS",
-    "SCRIPPS"
-   ]
-  },
-  {
-   "gameId": 2026020431,
-   "date": "2026-11-30",
-   "status": "FINAL",
-   "away": "CAR",
-   "awayScore": 5,
-   "home": "NYR",
-   "homeScore": 0,
-   "venue": "Madison Square Garden",
-   "broadcasts": [
-    "HHN",
-    "MSG",
-    "CARNHL"
-   ]
-  },
-  {
-   "gameId": 2026020432,
-   "date": "2026-11-30",
-   "status": "FINAL",
-   "away": "CBJ",
-   "awayScore": 5,
-   "home": "PIT",
-   "homeScore": 3,
-   "venue": "PPG Paints Arena",
-   "broadcasts": [
-    "TVAS",
-    "WWHO",
-    "CBJHN",
-    "SN-PIT",
-    "CBJNHL"
-   ]
-  },
-  {
-   "gameId": 2026020433,
-   "date": "2026-11-30",
-   "status": "FINAL",
-   "away": "PHI",
-   "awayScore": 2,
-   "home": "TOR",
-   "homeScore": 3,
-   "venue": "Scotiabank Arena",
-   "broadcasts": [
-    "SN+",
-    "NBCSP"
-   ]
-  },
-  {
-   "gameId": 2026020434,
-   "date": "2026-11-30",
-   "status": "FINAL",
-   "away": "CHI",
-   "awayScore": 3,
-   "home": "WPG",
-   "homeScore": 2,
-   "venue": "Canada Life Centre",
-   "broadcasts": [
-    "SN+",
-    "CHSN"
-   ]
-  },
-  {
-   "gameId": 2026020435,
-   "date": "2026-11-30",
-   "status": "FINAL",
-   "away": "MTL",
-   "awayScore": 0,
-   "home": "UTA",
-   "homeScore": 1,
-   "venue": "Delta Center",
-   "broadcasts": [
-    "TSN2",
-    "RDS",
-    "Mammoth+",
-    "Utah16"
-   ]
-  }
- ],
  "2026-12-01": [
   {
    "gameId": 2026020436,
@@ -809,11 +715,11 @@
   {
    "gameId": 2026020482,
    "date": "2026-12-07",
-   "status": "13:00 HE",
+   "status": "FINAL",
    "away": "COL",
-   "awayScore": null,
+   "awayScore": 2,
    "home": "NYI",
-   "homeScore": null,
+   "homeScore": 1,
    "venue": "UBS Arena",
    "broadcasts": [
     "NHLN",
@@ -825,11 +731,11 @@
   {
    "gameId": 2026020483,
    "date": "2026-12-07",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "CBJ",
-   "awayScore": null,
+   "awayScore": 3,
    "home": "TBL",
-   "homeScore": null,
+   "homeScore": 2,
    "venue": "Benchmark International Arena",
    "broadcasts": [
     "SN+",
@@ -843,11 +749,11 @@
   {
    "gameId": 2026020484,
    "date": "2026-12-07",
-   "status": "19:00 HE",
+   "status": "FINAL",
    "away": "NJD",
-   "awayScore": null,
+   "awayScore": 9,
    "home": "NYR",
-   "homeScore": null,
+   "homeScore": 2,
    "venue": "Madison Square Garden",
    "broadcasts": [
     "NHLN",
@@ -858,11 +764,11 @@
   {
    "gameId": 2026020485,
    "date": "2026-12-07",
-   "status": "21:00 HE",
+   "status": "FINAL",
    "away": "WSH",
-   "awayScore": null,
+   "awayScore": 4,
    "home": "VAN",
-   "homeScore": null,
+   "homeScore": 2,
    "venue": "Rogers Arena",
    "broadcasts": [
     "SN+",
@@ -1636,6 +1542,176 @@
    "broadcasts": [
     "SN+",
     "NBCSCA"
+   ]
+  }
+ ],
+ "2026-12-15": [
+  {
+   "gameId": 2026020536,
+   "date": "2026-12-15",
+   "status": "19:00 HE",
+   "away": "FLA",
+   "awayScore": null,
+   "home": "BOS",
+   "homeScore": null,
+   "venue": "TD Garden",
+   "broadcasts": [
+    "TNT",
+    "HBO MAX",
+    "SN",
+    "TVAS"
+   ]
+  },
+  {
+   "gameId": 2026020537,
+   "date": "2026-12-15",
+   "status": "19:00 HE",
+   "away": "CGY",
+   "awayScore": null,
+   "home": "BUF",
+   "homeScore": null,
+   "venue": "KeyBank Center",
+   "broadcasts": [
+    "SNW",
+    "MSG-B"
+   ]
+  },
+  {
+   "gameId": 2026020539,
+   "date": "2026-12-15",
+   "status": "19:00 HE",
+   "away": "NYR",
+   "awayScore": null,
+   "home": "NJD",
+   "homeScore": null,
+   "venue": "Prudential Center",
+   "broadcasts": [
+    "MSGSN2",
+    "MSG"
+   ]
+  },
+  {
+   "gameId": 2026020540,
+   "date": "2026-12-15",
+   "status": "19:00 HE",
+   "away": "TBL",
+   "awayScore": null,
+   "home": "PIT",
+   "homeScore": null,
+   "venue": "PPG Paints Arena",
+   "broadcasts": [
+    "The Spot",
+    "SN-PIT"
+   ]
+  },
+  {
+   "gameId": 2026020541,
+   "date": "2026-12-15",
+   "status": "19:00 HE",
+   "away": "CAR",
+   "awayScore": null,
+   "home": "CBJ",
+   "homeScore": null,
+   "venue": "Nationwide Arena",
+   "broadcasts": [
+    "HHN",
+    "CBJHN",
+    "CARNHL",
+    "CBJNHL"
+   ]
+  },
+  {
+   "gameId": 2026020538,
+   "date": "2026-12-15",
+   "status": "19:30 HE",
+   "away": "LAK",
+   "awayScore": null,
+   "home": "DET",
+   "homeScore": null,
+   "venue": "Little Caesars Arena",
+   "broadcasts": [
+    "ESPN+",
+    "HULU",
+    "Disney+",
+    "SN+"
+   ]
+  },
+  {
+   "gameId": 2026020542,
+   "date": "2026-12-15",
+   "status": "20:00 HE",
+   "away": "WPG",
+   "awayScore": null,
+   "home": "STL",
+   "homeScore": null,
+   "venue": "Enterprise Center",
+   "broadcasts": [
+    "TSN3",
+    "BN+",
+    "STLNHL"
+   ]
+  },
+  {
+   "gameId": 2026020543,
+   "date": "2026-12-15",
+   "status": "20:00 HE",
+   "away": "SEA",
+   "awayScore": null,
+   "home": "NSH",
+   "homeScore": null,
+   "venue": "Bridgestone Arena",
+   "broadcasts": [
+    "Prime Video",
+    "KONG",
+    "SCRIPPS"
+   ]
+  },
+  {
+   "gameId": 2026020544,
+   "date": "2026-12-15",
+   "status": "20:00 HE",
+   "away": "TOR",
+   "awayScore": null,
+   "home": "MIN",
+   "homeScore": null,
+   "venue": "Grand Casino Arena",
+   "broadcasts": [
+    "TSN4",
+    "Wild+",
+    "MINNHL"
+   ]
+  },
+  {
+   "gameId": 2026020545,
+   "date": "2026-12-15",
+   "status": "21:00 HE",
+   "away": "NYI",
+   "awayScore": null,
+   "home": "UTA",
+   "homeScore": null,
+   "venue": "Delta Center",
+   "broadcasts": [
+    "Mammoth+",
+    "Utah16",
+    "MSGSN"
+   ]
+  },
+  {
+   "gameId": 2026020546,
+   "date": "2026-12-15",
+   "status": "21:30 HE",
+   "away": "WSH",
+   "awayScore": null,
+   "home": "DAL",
+   "homeScore": null,
+   "venue": "American Airlines Center",
+   "broadcasts": [
+    "TNT",
+    "truTV",
+    "HBO MAX",
+    "SN360",
+    "TVAS",
+    "MNMT"
    ]
   }
  ]
