@@ -1,6 +1,6 @@
 {
  "ligue": "USHL",
- "date_donnees": "2026-12-07",
+ "date_donnees": "2026-12-10",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-06",
@@ -29,36 +29,32 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-07",
-  "matchs": []
+  "date": "2026-12-10",
+  "matchs": [
+   {
+    "game_id": "13663",
+    "date": "2026-12-10",
+    "visiteur": {
+     "code": "DSM",
+     "nom": "Des Moines Buccaneers",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png"
+    },
+    "domicile": {
+     "code": "FGO",
+     "nom": "Fargo Force",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/14.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Chicago)",
+    "heure_he": "8:05pm",
+    "arena": "Scheels Arena"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-10",
-   "matchs": [
-    {
-     "game_id": "13663",
-     "date": "2026-12-10",
-     "visiteur": {
-      "code": "DSM",
-      "nom": "Des Moines Buccaneers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png"
-     },
-     "domicile": {
-      "code": "FGO",
-      "nom": "Fargo Force",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/14.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Chicago)",
-     "heure_he": "8:05pm",
-     "arena": "Scheels Arena"
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "matchs": [
@@ -147,25 +143,25 @@
      "arena": "Scheels Arena"
     },
     {
-     "game_id": "13666",
+     "game_id": "13669",
      "date": "2026-12-11",
      "visiteur": {
-      "code": "GB",
-      "nom": "Green Bay Gamblers",
+      "code": "SC",
+      "nom": "Sioux City Musketeers",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/15.png"
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/8.png"
      },
      "domicile": {
-      "code": "MAD",
-      "nom": "Madison Capitols",
+      "code": "SF",
+      "nom": "Sioux Falls Stampede",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png"
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/20.png"
      },
      "statut": "À VENIR",
      "detail": "",
      "heure_locale": "7:05 pm (America/Chicago)",
      "heure_he": "8:05pm",
-     "arena": "Wings Arena at DeForest Yards"
+     "arena": "Denny Sanford PREMIER Center"
     },
     {
      "game_id": "13668",
@@ -189,25 +185,25 @@
      "arena": "Liberty First Credit Union Arena"
     },
     {
-     "game_id": "13669",
+     "game_id": "13666",
      "date": "2026-12-11",
      "visiteur": {
-      "code": "SC",
-      "nom": "Sioux City Musketeers",
+      "code": "GB",
+      "nom": "Green Bay Gamblers",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/8.png"
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/15.png"
      },
      "domicile": {
-      "code": "SF",
-      "nom": "Sioux Falls Stampede",
+      "code": "MAD",
+      "nom": "Madison Capitols",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/20.png"
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/17.png"
      },
      "statut": "À VENIR",
      "detail": "",
      "heure_locale": "7:05 pm (America/Chicago)",
      "heure_he": "8:05pm",
-     "arena": "Denny Sanford PREMIER Center"
+     "arena": "Wings Arena at DeForest Yards"
     }
    ]
   },
@@ -383,6 +379,53 @@
      "arena": "Wings Arena at DeForest Yards"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "matchs": [
+    {
+     "game_id": "13671",
+     "date": "2026-12-13",
+     "visiteur": {
+      "code": "DBQ",
+      "nom": "Dubuque Fighting Saints",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png"
+     },
+     "domicile": {
+      "code": "YNG",
+      "nom": "Youngstown Phantoms",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/24.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/New_York)",
+     "heure_he": "4:00pm",
+     "arena": "Covelli Centre"
+    },
+    {
+     "game_id": "13680",
+     "date": "2026-12-13",
+     "visiteur": {
+      "code": "LIN",
+      "nom": "Lincoln Stars",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/16.png"
+     },
+     "domicile": {
+      "code": "SC",
+      "nom": "Sioux City Musketeers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "5:05 pm (America/Chicago)",
+     "heure_he": "6:05pm",
+     "arena": "Tyson Events Center"
+    }
+   ]
   }
  ],
  "classement": [
@@ -526,7 +569,7 @@
      "bc": "77",
      "pts": "24",
      "an_pct": "20.8",
-     "dn_pct": "79.8",
+     "dn_pct": "80.2",
      "sequence": "1L"
     },
     {
@@ -539,7 +582,7 @@
      "bp": "70",
      "bc": "80",
      "pts": "23",
-     "an_pct": "15.0",
+     "an_pct": "14.7",
      "dn_pct": "83.2",
      "sequence": "1L"
     },
@@ -668,6 +711,16 @@
    "pun": "14"
   },
   {
+   "joueur": "Caden Dabrowski",
+   "equipe": "Dubuque Fighting Saints",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
+   "pj": "21",
+   "b": "12",
+   "p": "17",
+   "pts": "29",
+   "pun": "14"
+  },
+  {
    "joueur": "Cody Sokol",
    "equipe": "Waterloo Black Hawks",
    "logo": "https://assets.leaguestat.com/ushl/logos/50x50/23.png",
@@ -696,16 +749,6 @@
    "p": "15",
    "pts": "28",
    "pun": "12"
-  },
-  {
-   "joueur": "Caden Dabrowski",
-   "equipe": "Dubuque Fighting Saints",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png",
-   "pj": "21",
-   "b": "12",
-   "p": "16",
-   "pts": "28",
-   "pun": "14"
   },
   {
    "joueur": "David Bosco",
@@ -796,7 +839,7 @@
    "pj": "12",
    "v": "8",
    "moy": "2.79",
-   "pct": "0.903",
+   "pct": "0.906",
    "blanch": "2"
   },
   {

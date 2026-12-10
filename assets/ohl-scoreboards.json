@@ -1,175 +1,239 @@
 {
  "ligue": "OHL",
- "date_donnees": "2026-12-07",
+ "date_donnees": "2026-12-10",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "matchs": [
    {
-    "game_id": "29280",
-    "date": "2026-12-06",
+    "game_id": "29287",
+    "date": "2026-12-09",
     "visiteur": {
      "code": "GUE",
      "nom": "Guelph Storm",
-     "buts": "4",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
     },
     "domicile": {
-     "code": "LDN",
-     "nom": "London Knights",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/14.png"
+     "code": "BRAM",
+     "nom": "Brampton Steelheads",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
     },
     "statut": "FINAL",
     "detail": "Final SO",
-    "heure_locale": "2:00 pm (America/Toronto)",
-    "heure_he": "2:00pm",
-    "arena": "Canada Life Place"
+    "heure_locale": "11:00 am (America/Toronto)",
+    "heure_he": "11:00am",
+    "arena": "CAA Centre"
    },
    {
-    "game_id": "29281",
-    "date": "2026-12-06",
+    "game_id": "29288",
+    "date": "2026-12-09",
     "visiteur": {
-     "code": "SOO",
-     "nom": "Soo Greyhounds",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/16.png"
+     "code": "SAG",
+     "nom": "Saginaw Spirit",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png"
     },
     "domicile": {
-     "code": "NB",
-     "nom": "North Bay Battalion",
-     "buts": "6",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
+     "code": "FLNT",
+     "nom": "Flint Firebirds",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final SO",
+    "heure_locale": "7:00 pm (America/New_York)",
+    "heure_he": "7:00pm",
+    "arena": "Dort Financial Center"
+   },
+   {
+    "game_id": "29289",
+    "date": "2026-12-09",
+    "visiteur": {
+     "code": "SBY",
+     "nom": "Sudbury Wolves",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png"
+    },
+    "domicile": {
+     "code": "SOO",
+     "nom": "Soo Greyhounds",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/16.png"
     },
     "statut": "FINAL",
     "detail": "Final",
-    "heure_locale": "2:00 pm (America/Toronto)",
-    "heure_he": "2:00pm",
-    "arena": "Boart Longyear Memorial Gardens"
-   },
+    "heure_locale": "7:07 pm (America/Toronto)",
+    "heure_he": "7:07pm",
+    "arena": "GFL Memorial Gardens"
+   }
+  ]
+ },
+ "aujourdhui": {
+  "date": "2026-12-10",
+  "matchs": [
    {
-    "game_id": "29279",
-    "date": "2026-12-06",
+    "game_id": "29290",
+    "date": "2026-12-10",
     "visiteur": {
+     "code": "OS",
+     "nom": "Owen Sound Attack",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png"
+    },
+    "domicile": {
      "code": "BAR",
      "nom": "Barrie Colts",
      "buts": "0",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/7.png"
     },
-    "domicile": {
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Sadlon Arena"
+   },
+   {
+    "game_id": "29292",
+    "date": "2026-12-10",
+    "visiteur": {
      "code": "KGN",
      "nom": "Kingston Frontenacs",
-     "buts": "4",
+     "buts": "0",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/2.png"
     },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "2:05 pm (America/Toronto)",
-    "heure_he": "2:05pm",
-    "arena": "Slush Puppie Place"
-   },
-   {
-    "game_id": "29283",
-    "date": "2026-12-06",
-    "visiteur": {
-     "code": "FLNT",
-     "nom": "Flint Firebirds",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
-    },
     "domicile": {
-     "code": "OTT",
-     "nom": "Ottawa 67's",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/5.png"
+     "code": "NB",
+     "nom": "North Bay Battalion",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
     },
-    "statut": "FINAL",
-    "detail": "Final OT",
-    "heure_locale": "3:00 pm (America/Toronto)",
-    "heure_he": "3:00pm",
-    "arena": "TD Place"
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Boart Longyear Memorial Gardens"
    },
    {
-    "game_id": "29284",
-    "date": "2026-12-06",
+    "game_id": "29291",
+    "date": "2026-12-10",
     "visiteur": {
      "code": "BFD",
      "nom": "Brantford Bulldogs",
-     "buts": "2",
+     "buts": "0",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png"
+    },
+    "domicile": {
+     "code": "NIAG",
+     "nom": "Niagara IceDogs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/20.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Meridian Centre"
+   },
+   {
+    "game_id": "29293",
+    "date": "2026-12-10",
+    "visiteur": {
+     "code": "OSH",
+     "nom": "Oshawa Generals",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/4.png"
+    },
+    "domicile": {
+     "code": "PBO",
+     "nom": "Peterborough Petes",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/6.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
+    "arena": "Peterborough Memorial Centre"
+   },
+   {
+    "game_id": "29294",
+    "date": "2026-12-10",
+    "visiteur": {
+     "code": "OTT",
+     "nom": "Ottawa 67's",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/5.png"
     },
     "domicile": {
      "code": "WSR",
      "nom": "Windsor Spitfires",
-     "buts": "5",
+     "buts": "0",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png"
     },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "4:05 pm (America/Toronto)",
-    "heure_he": "4:05pm",
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
     "arena": "WFCU Centre"
-   },
-   {
-    "game_id": "29282",
-    "date": "2026-12-06",
-    "visiteur": {
-     "code": "ER",
-     "nom": "Erie Otters",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/8.png"
-    },
-    "domicile": {
-     "code": "OSH",
-     "nom": "Oshawa Generals",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/4.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "6:05 pm (America/Toronto)",
-    "heure_he": "6:05pm",
-    "arena": "Tribute Communities Centre"
    }
   ]
  },
- "aujourdhui": {
-  "date": "2026-12-07",
-  "matchs": []
- },
  "prochains": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-11",
    "matchs": [
     {
-     "game_id": "29286",
-     "date": "2026-12-08",
+     "game_id": "29295",
+     "date": "2026-12-11",
      "visiteur": {
-      "code": "WSR",
-      "nom": "Windsor Spitfires",
+      "code": "NIAG",
+      "nom": "Niagara IceDogs",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/20.png"
      },
      "domicile": {
-      "code": "LDN",
-      "nom": "London Knights",
+      "code": "BRAM",
+      "nom": "Brampton Steelheads",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/14.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
      },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "6:30 pm (America/Toronto)",
-     "heure_he": "6:30pm",
-     "arena": "Canada Life Place"
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "CAA Centre"
     },
     {
-     "game_id": "29285",
-     "date": "2026-12-08",
+     "game_id": "29296",
+     "date": "2026-12-11",
      "visiteur": {
-      "code": "SAR",
-      "nom": "Sarnia Sting",
+      "code": "PBO",
+      "nom": "Peterborough Petes",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/15.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/6.png"
+     },
+     "domicile": {
+      "code": "BFD",
+      "nom": "Brantford Bulldogs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "TD Civic Centre"
+    },
+    {
+     "game_id": "29298",
+     "date": "2026-12-11",
+     "visiteur": {
+      "code": "OSH",
+      "nom": "Oshawa Generals",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/4.png"
      },
      "domicile": {
       "code": "KIT",
@@ -182,36 +246,73 @@
      "heure_locale": "7:00 pm (America/Toronto)",
      "heure_he": "7:00pm",
      "arena": "Kitchener Memorial Auditorium"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "matchs": [
+    },
     {
-     "game_id": "29287",
-     "date": "2026-12-09",
+     "game_id": "29299",
+     "date": "2026-12-11",
      "visiteur": {
-      "code": "GUE",
-      "nom": "Guelph Storm",
+      "code": "OTT",
+      "nom": "Ottawa 67's",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/5.png"
      },
      "domicile": {
-      "code": "BRAM",
-      "nom": "Brampton Steelheads",
+      "code": "LDN",
+      "nom": "London Knights",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/14.png"
      },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "11:00 am (America/Toronto)",
-     "heure_he": "11:00am",
-     "arena": "CAA Centre"
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "Canada Life Place"
     },
     {
-     "game_id": "29288",
-     "date": "2026-12-09",
+     "game_id": "29300",
+     "date": "2026-12-11",
+     "visiteur": {
+      "code": "FLNT",
+      "nom": "Flint Firebirds",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
+     },
+     "domicile": {
+      "code": "SAR",
+      "nom": "Sarnia Sting",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/15.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/Toronto)",
+     "heure_he": "7:05pm",
+     "arena": "Progressive Auto Sales Arena"
+    },
+    {
+     "game_id": "29302",
+     "date": "2026-12-11",
+     "visiteur": {
+      "code": "OS",
+      "nom": "Owen Sound Attack",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png"
+     },
+     "domicile": {
+      "code": "SBY",
+      "nom": "Sudbury Wolves",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/Toronto)",
+     "heure_he": "7:05pm",
+     "arena": "Sudbury Community Arena"
+    },
+    {
+     "game_id": "29297",
+     "date": "2026-12-11",
      "visiteur": {
       "code": "SAG",
       "nom": "Saginaw Spirit",
@@ -219,25 +320,25 @@
       "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png"
      },
      "domicile": {
-      "code": "FLNT",
-      "nom": "Flint Firebirds",
+      "code": "GUE",
+      "nom": "Guelph Storm",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
      },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "7:00 pm (America/New_York)",
-     "heure_he": "7:00pm",
-     "arena": "Dort Financial Center"
+     "heure_locale": "7:07 pm (America/Toronto)",
+     "heure_he": "7:07pm",
+     "arena": "Sleeman Centre"
     },
     {
-     "game_id": "29289",
-     "date": "2026-12-09",
+     "game_id": "29301",
+     "date": "2026-12-11",
      "visiteur": {
-      "code": "SBY",
-      "nom": "Sudbury Wolves",
+      "code": "KGN",
+      "nom": "Kingston Frontenacs",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/2.png"
      },
      "domicile": {
       "code": "SOO",
@@ -254,37 +355,58 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-12",
    "matchs": [
     {
-     "game_id": "29290",
-     "date": "2026-12-10",
+     "game_id": "29304",
+     "date": "2026-12-12",
      "visiteur": {
-      "code": "OS",
-      "nom": "Owen Sound Attack",
+      "code": "SAG",
+      "nom": "Saginaw Spirit",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png"
      },
      "domicile": {
-      "code": "BAR",
-      "nom": "Barrie Colts",
+      "code": "ER",
+      "nom": "Erie Otters",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/7.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/8.png"
      },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Sadlon Arena"
+     "heure_locale": "6:00 pm (America/New_York)",
+     "heure_he": "6:00pm",
+     "arena": "Erie Insurance Arena"
     },
     {
-     "game_id": "29291",
-     "date": "2026-12-10",
+     "game_id": "29305",
+     "date": "2026-12-12",
      "visiteur": {
-      "code": "BFD",
-      "nom": "Brantford Bulldogs",
+      "code": "GUE",
+      "nom": "Guelph Storm",
       "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png"
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
+     },
+     "domicile": {
+      "code": "FLNT",
+      "nom": "Flint Firebirds",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/New_York)",
+     "heure_he": "7:00pm",
+     "arena": "Dort Financial Center"
+    },
+    {
+     "game_id": "29306",
+     "date": "2026-12-12",
+     "visiteur": {
+      "code": "NB",
+      "nom": "North Bay Battalion",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
      },
      "domicile": {
       "code": "NIAG",
@@ -299,67 +421,25 @@
      "arena": "Meridian Centre"
     },
     {
-     "game_id": "29292",
-     "date": "2026-12-10",
+     "game_id": "29303",
+     "date": "2026-12-12",
      "visiteur": {
-      "code": "KGN",
-      "nom": "Kingston Frontenacs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/2.png"
-     },
-     "domicile": {
-      "code": "NB",
-      "nom": "North Bay Battalion",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Boart Longyear Memorial Gardens"
-    },
-    {
-     "game_id": "29293",
-     "date": "2026-12-10",
-     "visiteur": {
-      "code": "OSH",
-      "nom": "Oshawa Generals",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/4.png"
-     },
-     "domicile": {
-      "code": "PBO",
-      "nom": "Peterborough Petes",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/6.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Toronto)",
-     "heure_he": "7:05pm",
-     "arena": "Peterborough Memorial Centre"
-    },
-    {
-     "game_id": "29294",
-     "date": "2026-12-10",
-     "visiteur": {
-      "code": "OTT",
-      "nom": "Ottawa 67's",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/5.png"
-     },
-     "domicile": {
       "code": "WSR",
       "nom": "Windsor Spitfires",
       "buts": "0",
       "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png"
      },
+     "domicile": {
+      "code": "BAR",
+      "nom": "Barrie Colts",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/7.png"
+     },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "7:05 pm (America/Toronto)",
-     "heure_he": "7:05pm",
-     "arena": "WFCU Centre"
+     "heure_locale": "7:30 pm (America/Toronto)",
+     "heure_he": "7:30pm",
+     "arena": "Sadlon Arena"
     }
    ]
   }
@@ -385,16 +465,16 @@
     {
      "nom": "Sudbury Wolves",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png",
-     "pj": "28",
+     "pj": "29",
      "v": "17",
-     "d": "9",
+     "d": "10",
      "dp": "2",
-     "bp": "102",
-     "bc": "82",
+     "bp": "104",
+     "bc": "85",
      "pts": "36",
-     "an_pct": "23.5",
-     "dn_pct": "82.4",
-     "sequence": "3W"
+     "an_pct": "23.8",
+     "dn_pct": "82.0",
+     "sequence": "1L"
     },
     {
      "nom": "Kingston Frontenacs",
@@ -497,16 +577,16 @@
     {
      "nom": "Brampton Steelheads",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png",
-     "pj": "29",
-     "v": "7",
+     "pj": "30",
+     "v": "8",
      "d": "19",
      "dp": "3",
-     "bp": "74",
-     "bc": "119",
-     "pts": "17",
-     "an_pct": "17.6",
-     "dn_pct": "77.6",
-     "sequence": "2L"
+     "bp": "78",
+     "bc": "122",
+     "pts": "19",
+     "an_pct": "17.9",
+     "dn_pct": "76.5",
+     "sequence": "1W"
     }
    ]
   },
@@ -516,86 +596,86 @@
     {
      "nom": "Guelph Storm",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png",
-     "pj": "28",
+     "pj": "29",
      "v": "23",
      "d": "5",
-     "dp": "0",
-     "bp": "127",
-     "bc": "80",
-     "pts": "46",
-     "an_pct": "28.6",
-     "dn_pct": "82.2",
-     "sequence": "4W"
+     "dp": "1",
+     "bp": "130",
+     "bc": "84",
+     "pts": "47",
+     "an_pct": "29.5",
+     "dn_pct": "81.9",
+     "sequence": "1L"
     },
     {
      "nom": "Windsor Spitfires",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png",
-     "pj": "30",
-     "v": "17",
+     "pj": "31",
+     "v": "18",
      "d": "10",
      "dp": "3",
-     "bp": "107",
-     "bc": "92",
-     "pts": "37",
-     "an_pct": "22.3",
+     "bp": "115",
+     "bc": "94",
+     "pts": "39",
+     "an_pct": "21.8",
      "dn_pct": "84.0",
-     "sequence": "2W"
+     "sequence": "3W"
     },
     {
      "nom": "Kitchener Rangers",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/10.png",
-     "pj": "30",
-     "v": "20",
+     "pj": "31",
+     "v": "21",
      "d": "6",
      "dp": "4",
-     "bp": "113",
+     "bp": "117",
      "bc": "80",
-     "pts": "44",
-     "an_pct": "24.7",
+     "pts": "46",
+     "an_pct": "24.5",
      "dn_pct": "77.3",
-     "sequence": "1L"
+     "sequence": "1W"
     },
     {
      "nom": "Flint Firebirds",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png",
-     "pj": "28",
-     "v": "17",
+     "pj": "29",
+     "v": "18",
      "d": "9",
      "dp": "2",
-     "bp": "112",
-     "bc": "90",
-     "pts": "36",
-     "an_pct": "19.1",
-     "dn_pct": "79.0",
-     "sequence": "1W"
+     "bp": "116",
+     "bc": "93",
+     "pts": "38",
+     "an_pct": "19.3",
+     "dn_pct": "78.2",
+     "sequence": "2W"
     },
     {
      "nom": "Soo Greyhounds",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/16.png",
-     "pj": "31",
-     "v": "16",
+     "pj": "32",
+     "v": "17",
      "d": "13",
      "dp": "2",
-     "bp": "106",
-     "bc": "110",
-     "pts": "34",
-     "an_pct": "19.8",
-     "dn_pct": "72.2",
-     "sequence": "1L"
+     "bp": "109",
+     "bc": "112",
+     "pts": "36",
+     "an_pct": "20.2",
+     "dn_pct": "72.0",
+     "sequence": "1W"
     },
     {
      "nom": "London Knights",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/14.png",
-     "pj": "28",
+     "pj": "29",
      "v": "15",
-     "d": "9",
+     "d": "10",
      "dp": "4",
-     "bp": "104",
-     "bc": "101",
+     "bp": "106",
+     "bc": "109",
      "pts": "34",
-     "an_pct": "19.8",
-     "dn_pct": "69.6",
-     "sequence": "1L"
+     "an_pct": "19.6",
+     "dn_pct": "70.5",
+     "sequence": "2L"
     },
     {
      "nom": "Erie Otters",
@@ -614,30 +694,30 @@
     {
      "nom": "Saginaw Spirit",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png",
-     "pj": "28",
+     "pj": "29",
      "v": "12",
      "d": "12",
-     "dp": "4",
-     "bp": "102",
-     "bc": "102",
-     "pts": "28",
-     "an_pct": "25.7",
-     "dn_pct": "72.5",
-     "sequence": "1W"
+     "dp": "5",
+     "bp": "105",
+     "bc": "106",
+     "pts": "29",
+     "an_pct": "26.4",
+     "dn_pct": "72.6",
+     "sequence": "1L"
     },
     {
      "nom": "Sarnia Sting",
      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/15.png",
-     "pj": "30",
+     "pj": "31",
      "v": "12",
-     "d": "16",
+     "d": "17",
      "dp": "2",
      "bp": "109",
-     "bc": "123",
+     "bc": "127",
      "pts": "26",
      "an_pct": "29.8",
-     "dn_pct": "74.8",
-     "sequence": "2L"
+     "dn_pct": "75.0",
+     "sequence": "3L"
     },
     {
      "nom": "Owen Sound Attack",
@@ -661,40 +741,40 @@
    "joueur": "Ryan Roobroeck",
    "equipe": "Guelph Storm",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png",
-   "pj": "26",
+   "pj": "27",
    "b": "22",
-   "p": "28",
-   "pts": "50",
+   "p": "29",
+   "pts": "51",
    "pun": "16"
   },
   {
    "joueur": "Owen Griffin",
    "equipe": "Guelph Storm",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png",
-   "pj": "26",
+   "pj": "27",
    "b": "13",
-   "p": "34",
-   "pts": "47",
+   "p": "35",
+   "pts": "48",
    "pun": "22"
   },
   {
    "joueur": "Dima Zhilkin",
    "equipe": "Saginaw Spirit",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png",
-   "pj": "27",
+   "pj": "28",
    "b": "22",
-   "p": "22",
-   "pts": "44",
+   "p": "23",
+   "pts": "45",
    "pun": "31"
   },
   {
    "joueur": "Cameron Arquette",
    "equipe": "Kitchener Rangers",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/10.png",
-   "pj": "30",
-   "b": "21",
+   "pj": "31",
+   "b": "22",
    "p": "23",
-   "pts": "44",
+   "pts": "45",
    "pun": "20"
   },
   {
@@ -708,6 +788,16 @@
    "pun": "4"
   },
   {
+   "joueur": "Tanner Lam",
+   "equipe": "Kitchener Rangers",
+   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/10.png",
+   "pj": "31",
+   "b": "13",
+   "p": "27",
+   "pts": "40",
+   "pun": "10"
+  },
+  {
    "joueur": "Spencer Bowes",
    "equipe": "Ottawa 67's",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/5.png",
@@ -715,7 +805,7 @@
    "b": "23",
    "p": "16",
    "pts": "39",
-   "pun": "22"
+   "pun": "20"
   },
   {
    "joueur": "Michael Dec",
@@ -728,34 +818,24 @@
    "pun": "10"
   },
   {
-   "joueur": "Tanner Lam",
-   "equipe": "Kitchener Rangers",
-   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/10.png",
-   "pj": "30",
-   "b": "13",
-   "p": "26",
-   "pts": "39",
-   "pun": "10"
-  },
-  {
-   "joueur": "Pierce Mbuyi",
-   "equipe": "Owen Sound Attack",
-   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png",
-   "pj": "29",
-   "b": "20",
-   "p": "16",
-   "pts": "36",
-   "pun": "48"
-  },
-  {
    "joueur": "Braidy Wassilyn",
    "equipe": "Saginaw Spirit",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png",
-   "pj": "28",
+   "pj": "29",
    "b": "14",
-   "p": "22",
-   "pts": "36",
+   "p": "23",
+   "pts": "37",
    "pun": "2"
+  },
+  {
+   "joueur": "Bogdan Yakushevsky",
+   "equipe": "Windsor Spitfires",
+   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png",
+   "pj": "31",
+   "b": "14",
+   "p": "23",
+   "pts": "37",
+   "pun": "12"
   }
  ],
  "meneurs_gardiens": [
@@ -783,11 +863,21 @@
    "gardien": "Michael Newlove",
    "equipe": "Windsor Spitfires",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png",
-   "pj": "23",
-   "v": "12",
-   "moy": "2.46",
-   "pct": "0.895",
+   "pj": "24",
+   "v": "13",
+   "moy": "2.44",
+   "pct": "0.898",
    "blanch": "4"
+  },
+  {
+   "gardien": "Jason Schaubel",
+   "equipe": "Kitchener Rangers",
+   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/10.png",
+   "pj": "22",
+   "v": "15",
+   "moy": "2.54",
+   "pct": "0.904",
+   "blanch": "2"
   },
   {
    "gardien": "Royden Smith",
@@ -800,34 +890,24 @@
    "blanch": "2"
   },
   {
-   "gardien": "Jason Schaubel",
-   "equipe": "Kitchener Rangers",
-   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/10.png",
-   "pj": "21",
-   "v": "14",
-   "moy": "2.66",
-   "pct": "0.900",
+   "gardien": "Vilmer Salen Forsberg",
+   "equipe": "Brantford Bulldogs",
+   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png",
+   "pj": "19",
+   "v": "10",
+   "moy": "2.64",
+   "pct": "0.915",
    "blanch": "1"
   },
   {
    "gardien": "Trenten Bennett",
    "equipe": "Flint Firebirds",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png",
-   "pj": "13",
-   "v": "7",
-   "moy": "2.68",
-   "pct": "0.906",
-   "blanch": "2"
-  },
-  {
-   "gardien": "Vilmer Salen Forsberg",
-   "equipe": "Brantford Bulldogs",
-   "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png",
-   "pj": "19",
-   "v": "10",
+   "pj": "14",
+   "v": "8",
    "moy": "2.69",
-   "pct": "0.913",
-   "blanch": "1"
+   "pct": "0.907",
+   "blanch": "2"
   },
   {
    "gardien": "Mike McIvor",
@@ -843,10 +923,10 @@
    "gardien": "Bjorn Bronas",
    "equipe": "Sudbury Wolves",
    "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png",
-   "pj": "14",
+   "pj": "15",
    "v": "7",
-   "moy": "2.91",
-   "pct": "0.902",
+   "moy": "2.92",
+   "pct": "0.903",
    "blanch": "1"
   },
   {
