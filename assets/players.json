@@ -26,24 +26,48 @@
    }
   },
   "seasonStats": {
-   "gp": 31,
+   "gp": 33,
    "g": 18,
-   "a": 15,
-   "p": 33,
-   "plusMinus": -7,
+   "a": 20,
+   "p": 38,
+   "plusMinus": -4,
    "pim": 10,
-   "shots": 72,
-   "shootingPctg": 25.0,
-   "ppPoints": 15,
+   "shots": 79,
+   "shootingPctg": 22.8,
+   "ppPoints": 16,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 1277,
+   "gp": 1279,
    "g": 642,
-   "a": 647,
-   "p": 1289
+   "a": 652,
+   "p": 1294
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "SEA",
+    "homeAway": "R",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "16:03",
+    "shots": 2,
+    "plusMinus": 2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "VAN",
+    "homeAway": "R",
+    "g": 0,
+    "a": 3,
+    "p": 3,
+    "toi": "13:08",
+    "shots": 5,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "CGY",
@@ -78,30 +102,6 @@
     "toi": "18:31",
     "shots": 1,
     "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-03",
-    "opponent": "CHI",
-    "homeAway": "H",
-    "g": 2,
-    "a": 1,
-    "p": 3,
-    "toi": "13:15",
-    "shots": 4,
-    "plusMinus": 3,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "OTT",
-    "homeAway": "H",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "20:12",
-    "shots": 3,
-    "plusMinus": 1,
     "pim": 0
    }
   ],
@@ -194,6 +194,182 @@
     ]
    }
   ]
+ },
+ "8474593": {
+  "playerId": 8474593,
+  "firstName": "Jacob",
+  "lastName": "Markstrom",
+  "sweaterNumber": 25,
+  "position": "G",
+  "birthDate": "1990-01-31",
+  "birthCity": "Gavle",
+  "birthCountry": "SWE",
+  "heightCm": 198,
+  "weightKg": 94,
+  "shootsCatches": "L",
+  "draft": "2008 R2 #1 FLA",
+  "team": "FLA",
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8474593.png",
+  "bio": {
+   "birthCity": "Gavle",
+   "birthCountry": "SWE",
+   "draftDetails": {
+    "year": 2008,
+    "teamAbbrev": "FLA",
+    "round": 2,
+    "pickInRound": 1,
+    "overallPick": 31
+   }
+  },
+  "seasonStats": {
+   "gp": 20,
+   "w": 14,
+   "l": 4,
+   "ot": 1,
+   "gaa": 2.473023,
+   "savePct": 0.903808,
+   "so": 2,
+   "saves": null,
+   "shotsAgainst": null
+  },
+  "careerStats": {
+   "gp": 598,
+   "w": 278,
+   "l": 235,
+   "gaa": 2.724253,
+   "savePct": 0.906448,
+   "so": 27
+  },
+  "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "DET",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "64:51",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "PIT",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-08",
+    "opponent": "BOS",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:55",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-03",
+    "opponent": "TOR",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-01",
+    "opponent": "NYI",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   }
+  ],
+  "seasonTotals": [
+   {
+    "season": 20062007,
+    "team": null,
+    "gp": 13,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 2.05,
+    "savePct": null,
+    "so": 0
+   },
+   {
+    "season": 20062007,
+    "team": null,
+    "gp": 1,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 2.77,
+    "savePct": null,
+    "so": 0
+   },
+   {
+    "season": 20062007,
+    "team": null,
+    "gp": 3,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 1.86,
+    "savePct": null,
+    "so": 1
+   },
+   {
+    "season": 20062007,
+    "team": null,
+    "gp": 1,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 9.76,
+    "savePct": null,
+    "so": 0
+   },
+   {
+    "season": 20072008,
+    "team": null,
+    "gp": 1,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 3.0,
+    "savePct": null,
+    "so": 0
+   }
+  ],
+  "awards": []
  },
  "8475184": {
   "playerId": 8475184,
@@ -580,24 +756,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
-   "g": 3,
+   "gp": 34,
+   "g": 4,
    "a": 6,
-   "p": 9,
+   "p": 10,
    "plusMinus": -2,
    "pim": 8,
-   "shots": 43,
-   "shootingPctg": 7.0,
+   "shots": 45,
+   "shootingPctg": 8.9,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 818,
-   "g": 134,
+   "gp": 820,
+   "g": 135,
    "a": 286,
-   "p": 420
+   "p": 421
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "13:24",
+    "shots": 1,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "16:51",
+    "shots": 1,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -633,30 +833,6 @@
     "shots": 2,
     "plusMinus": -1,
     "pim": 2
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "15:25",
-    "shots": 0,
-    "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "15:26",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
    }
   ],
   "seasonTotals": [
@@ -755,24 +931,48 @@
    }
   },
   "seasonStats": {
-   "gp": 9,
+   "gp": 11,
    "g": 1,
    "a": 4,
    "p": 5,
-   "plusMinus": 4,
+   "plusMinus": 5,
    "pim": 6,
-   "shots": 16,
-   "shootingPctg": 6.2,
+   "shots": 19,
+   "shootingPctg": 5.3,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 714,
+   "gp": 716,
    "g": 82,
    "a": 225,
    "p": 307
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "23:14",
+    "shots": 0,
+    "plusMinus": 2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "24:06",
+    "shots": 3,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-11-12",
     "opponent": "BOS",
@@ -807,30 +1007,6 @@
     "toi": "25:37",
     "shots": 0,
     "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-10-23",
-    "opponent": "CHI",
-    "homeAway": "R",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "20:15",
-    "shots": 3,
-    "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-10-10",
-    "opponent": "DET",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "23:01",
-    "shots": 2,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -930,25 +1106,49 @@
    }
   },
   "seasonStats": {
-   "gp": 22,
+   "gp": 24,
    "w": 13,
-   "l": 7,
-   "ot": 2,
-   "gaa": 2.407541,
-   "savePct": 0.898662,
+   "l": 8,
+   "ot": 3,
+   "gaa": 2.408944,
+   "savePct": 0.89913,
    "so": 0,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 620,
+   "gp": 622,
    "w": 383,
-   "l": 185,
-   "gaa": 2.495675,
-   "savePct": 0.916248,
+   "l": 186,
+   "gaa": 2.495434,
+   "savePct": 0.916212,
    "so": 42
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "PIT",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "65:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "BOS",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "58:46",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-07",
     "opponent": "CBJ",
@@ -981,30 +1181,6 @@
     "a": null,
     "p": null,
     "toi": "59:48",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "FLA",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "CAR",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "58:47",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -1127,25 +1303,37 @@
    }
   },
   "seasonStats": {
-   "gp": 16,
-   "w": 14,
+   "gp": 17,
+   "w": 15,
    "l": 1,
    "ot": 0,
-   "gaa": 2.222263,
-   "savePct": 0.914573,
+   "gaa": 2.269977,
+   "savePct": 0.911271,
    "so": 1,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 641,
-   "w": 359,
+   "gp": 642,
+   "w": 360,
    "l": 209,
-   "gaa": 2.575699,
-   "savePct": 0.915733,
+   "gaa": 2.57638,
+   "savePct": 0.915659,
    "so": 46
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "BOS",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-09",
     "opponent": "DET",
@@ -1185,18 +1373,6 @@
    {
     "date": "2026-12-01",
     "opponent": "SJS",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "WPG",
     "homeAway": "H",
     "g": null,
     "a": null,
@@ -1325,24 +1501,48 @@
    }
   },
   "seasonStats": {
-   "gp": 23,
+   "gp": 25,
    "g": 8,
    "a": 4,
    "p": 12,
-   "plusMinus": 3,
-   "pim": 27,
-   "shots": 44,
-   "shootingPctg": 18.2,
+   "plusMinus": 2,
+   "pim": 32,
+   "shots": 45,
+   "shootingPctg": 17.8,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 711,
+   "gp": 713,
    "g": 168,
    "a": 117,
    "p": 285
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "15:35",
+    "shots": 0,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "13:27",
+    "shots": 1,
+    "plusMinus": -1,
+    "pim": 5
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -1378,30 +1578,6 @@
     "shots": 3,
     "plusMinus": -1,
     "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "13:20",
-    "shots": 1,
-    "plusMinus": -1,
-    "pim": 5
-   },
-   {
-    "date": "2026-11-14",
-    "opponent": "COL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "10:46",
-    "shots": 1,
-    "plusMinus": -2,
-    "pim": 2
    }
   ],
   "seasonTotals": [
@@ -1500,25 +1676,49 @@
    }
   },
   "seasonStats": {
-   "gp": 19,
-   "w": 16,
+   "gp": 21,
+   "w": 17,
    "l": 3,
-   "ot": 0,
-   "gaa": 1.677792,
-   "savePct": 0.932166,
+   "ot": 1,
+   "gaa": 1.658919,
+   "savePct": 0.93159,
    "so": 1,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 360,
-   "w": 207,
+   "gp": 362,
+   "w": 208,
    "l": 102,
-   "gaa": 2.521732,
-   "savePct": 0.914831,
+   "gaa": 2.515723,
+   "savePct": 0.914871,
    "so": 16
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "EDM",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "61:07",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "VGK",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "ANA",
@@ -1551,30 +1751,6 @@
     "a": null,
     "p": null,
     "toi": "59:51",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "NSH",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-27",
-    "opponent": "TBL",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:00",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -1689,25 +1865,49 @@
    }
   },
   "seasonStats": {
-   "gp": 23,
-   "w": 10,
+   "gp": 25,
+   "w": 12,
    "l": 7,
    "ot": 5,
-   "gaa": 2.583125,
-   "savePct": 0.910334,
+   "gaa": 2.493966,
+   "savePct": 0.912921,
    "so": 2,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 490,
-   "w": 240,
+   "gp": 492,
+   "w": 242,
    "l": 179,
-   "gaa": 2.733404,
-   "savePct": 0.911649,
+   "gaa": 2.728066,
+   "savePct": 0.911771,
    "so": 29
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "SEA",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "61:10",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "VAN",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "CGY",
@@ -1740,30 +1940,6 @@
     "a": null,
     "p": null,
     "toi": "59:52",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "OTT",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "58:30",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-27",
-    "opponent": "UTA",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "65:00",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -1865,25 +2041,37 @@
    }
   },
   "seasonStats": {
-   "gp": 12,
-   "w": 6,
+   "gp": 13,
+   "w": 7,
    "l": 2,
    "ot": 4,
-   "gaa": 2.616754,
-   "savePct": 0.906627,
+   "gaa": 2.494541,
+   "savePct": 0.910615,
    "so": 2,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 338,
-   "w": 176,
+   "gp": 339,
+   "w": 177,
    "l": 108,
-   "gaa": 2.796559,
-   "savePct": 0.906935,
+   "gaa": 2.7909,
+   "savePct": 0.907084,
    "so": 25
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "BUF",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-11-27",
     "opponent": "SEA",
@@ -1928,18 +2116,6 @@
     "a": null,
     "p": null,
     "toi": "60:47",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-03",
-    "opponent": "NJD",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "64:47",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -2041,24 +2217,36 @@
    }
   },
   "seasonStats": {
-   "gp": 31,
+   "gp": 32,
    "g": 20,
    "a": 11,
    "p": 31,
    "plusMinus": 23,
-   "pim": 4,
-   "shots": 73,
-   "shootingPctg": 27.4,
+   "pim": 6,
+   "shots": 76,
+   "shootingPctg": 26.3,
    "ppPoints": 5,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 691,
+   "gp": 692,
    "g": 185,
    "a": 182,
    "p": 367
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "WSH",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "19:39",
+    "shots": 3,
+    "plusMinus": 0,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "STL",
@@ -2105,18 +2293,6 @@
     "toi": "16:55",
     "shots": 2,
     "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "BOS",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "19:36",
-    "shots": 3,
-    "plusMinus": 2,
     "pim": 0
    }
   ],
@@ -2223,24 +2399,48 @@
    }
   },
   "seasonStats": {
-   "gp": 33,
-   "g": 28,
-   "a": 29,
-   "p": 57,
-   "plusMinus": 27,
-   "pim": 12,
-   "shots": 119,
-   "shootingPctg": 23.5,
-   "ppPoints": 17,
+   "gp": 35,
+   "g": 29,
+   "a": 30,
+   "p": 59,
+   "plusMinus": 28,
+   "pim": 14,
+   "shots": 127,
+   "shootingPctg": 22.8,
+   "ppPoints": 19,
    "shPoints": 2
   },
   "careerStats": {
-   "gp": 888,
-   "g": 462,
-   "a": 648,
-   "p": 1110
+   "gp": 890,
+   "g": 463,
+   "a": 649,
+   "p": 1112
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "OTT",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "21:10",
+    "shots": 3,
+    "plusMinus": 0,
+    "pim": 2
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "BUF",
+    "homeAway": "R",
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "toi": "22:29",
+    "shots": 5,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "MIN",
@@ -2274,30 +2474,6 @@
     "p": 2,
     "toi": "22:13",
     "shots": 5,
-    "plusMinus": 3,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "BUF",
-    "homeAway": "H",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "22:50",
-    "shots": 4,
-    "plusMinus": -1,
-    "pim": 2
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "SEA",
-    "homeAway": "R",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "27:10",
-    "shots": 2,
     "plusMinus": 3,
     "pim": 0
    }
@@ -2423,24 +2599,48 @@
    }
   },
   "seasonStats": {
-   "gp": 18,
-   "g": 3,
+   "gp": 20,
+   "g": 5,
    "a": 6,
-   "p": 9,
+   "p": 11,
    "plusMinus": -3,
-   "pim": 8,
-   "shots": 59,
-   "shootingPctg": 5.1,
-   "ppPoints": 4,
+   "pim": 10,
+   "shots": 64,
+   "shootingPctg": 7.8,
+   "ppPoints": 5,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 826,
-   "g": 279,
+   "gp": 828,
+   "g": 281,
    "a": 373,
-   "p": 652
+   "p": 654
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "15:36",
+    "shots": 4,
+    "plusMinus": 0,
+    "pim": 2
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "20:43",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -2476,30 +2676,6 @@
     "shots": 3,
     "plusMinus": 1,
     "pim": 2
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "18:46",
-    "shots": 0,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "18:25",
-    "shots": 2,
-    "plusMinus": -1,
-    "pim": 0
    }
   ],
   "seasonTotals": [
@@ -2598,25 +2774,37 @@
    }
   },
   "seasonStats": {
-   "gp": 21,
+   "gp": 22,
    "w": 12,
-   "l": 6,
+   "l": 7,
    "ot": 3,
-   "gaa": 2.398753,
-   "savePct": 0.918167,
+   "gaa": 2.43206,
+   "savePct": 0.916667,
    "so": 1,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 329,
+   "gp": 330,
    "w": 166,
-   "l": 119,
-   "gaa": 2.583086,
-   "savePct": 0.914957,
+   "l": 120,
+   "gaa": 2.584804,
+   "savePct": 0.914867,
    "so": 30
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "CGY",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "56:53",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-07",
     "opponent": "COL",
@@ -2661,18 +2849,6 @@
     "a": null,
     "p": null,
     "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "STL",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "62:53",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -2774,24 +2950,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 4,
    "a": 7,
    "p": 11,
-   "plusMinus": 5,
+   "plusMinus": 4,
    "pim": 4,
-   "shots": 28,
-   "shootingPctg": 14.3,
+   "shots": 29,
+   "shootingPctg": 13.8,
    "ppPoints": 0,
    "shPoints": 1
   },
   "careerStats": {
-   "gp": 450,
+   "gp": 452,
    "g": 56,
    "a": 107,
    "p": 163
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "17:22",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "17:08",
+    "shots": 0,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -2825,30 +3025,6 @@
     "p": 0,
     "toi": "17:36",
     "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "13:03",
-    "shots": 1,
-    "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "16:16",
-    "shots": 3,
     "plusMinus": 0,
     "pim": 0
    }
@@ -2949,24 +3125,48 @@
    }
   },
   "seasonStats": {
-   "gp": 33,
-   "g": 23,
-   "a": 17,
-   "p": 40,
-   "plusMinus": 7,
-   "pim": 6,
-   "shots": 131,
+   "gp": 35,
+   "g": 25,
+   "a": 19,
+   "p": 44,
+   "plusMinus": 9,
+   "pim": 12,
+   "shots": 142,
    "shootingPctg": 17.6,
    "ppPoints": 10,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 728,
-   "g": 346,
-   "a": 368,
-   "p": 714
+   "gp": 730,
+   "g": 348,
+   "a": 370,
+   "p": 718
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "MIN",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "23:21",
+    "shots": 5,
+    "plusMinus": 0,
+    "pim": 2
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "CHI",
+    "homeAway": "H",
+    "g": 2,
+    "a": 1,
+    "p": 3,
+    "toi": "21:16",
+    "shots": 6,
+    "plusMinus": 2,
+    "pim": 4
+   },
    {
     "date": "2026-12-08",
     "opponent": "PHI",
@@ -3000,30 +3200,6 @@
     "p": 1,
     "toi": "20:50",
     "shots": 2,
-    "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "26:05",
-    "shots": 2,
-    "plusMinus": -2,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "CHI",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "21:15",
-    "shots": 4,
     "plusMinus": 1,
     "pim": 0
    }
@@ -3131,24 +3307,48 @@
    }
   },
   "seasonStats": {
-   "gp": 33,
-   "g": 19,
-   "a": 51,
-   "p": 70,
-   "plusMinus": 33,
-   "pim": 14,
-   "shots": 89,
-   "shootingPctg": 21.3,
-   "ppPoints": 27,
+   "gp": 35,
+   "g": 21,
+   "a": 53,
+   "p": 74,
+   "plusMinus": 35,
+   "pim": 16,
+   "shots": 96,
+   "shootingPctg": 21.9,
+   "ppPoints": 29,
    "shPoints": 2
   },
   "careerStats": {
-   "gp": 827,
-   "g": 428,
-   "a": 862,
-   "p": 1290
+   "gp": 829,
+   "g": 430,
+   "a": 864,
+   "p": 1294
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "OTT",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "23:09",
+    "shots": 2,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "BUF",
+    "homeAway": "R",
+    "g": 2,
+    "a": 1,
+    "p": 3,
+    "toi": "24:27",
+    "shots": 5,
+    "plusMinus": 1,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "MIN",
@@ -3184,30 +3384,6 @@
     "shots": 5,
     "plusMinus": 4,
     "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "BUF",
-    "homeAway": "H",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "25:07",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "SEA",
-    "homeAway": "R",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "26:38",
-    "shots": 2,
-    "plusMinus": 3,
-    "pim": 2
    }
   ],
   "seasonTotals": [
@@ -3348,24 +3524,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 13,
-   "a": 28,
-   "p": 41,
-   "plusMinus": -2,
+   "a": 29,
+   "p": 42,
+   "plusMinus": -5,
    "pim": 2,
-   "shots": 93,
-   "shootingPctg": 14.0,
-   "ppPoints": 19,
+   "shots": 98,
+   "shootingPctg": 13.3,
+   "ppPoints": 20,
    "shPoints": 3
   },
   "careerStats": {
-   "gp": 722,
+   "gp": 724,
    "g": 279,
-   "a": 460,
-   "p": 739
+   "a": 461,
+   "p": 740
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "TOR",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "25:34",
+    "shots": 3,
+    "plusMinus": -2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "OTT",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "21:36",
+    "shots": 2,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "MTL",
@@ -3400,30 +3600,6 @@
     "toi": "20:14",
     "shots": 4,
     "plusMinus": 2,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "LAK",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "25:54",
-    "shots": 4,
-    "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "MTL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 3,
-    "p": 3,
-    "toi": "21:08",
-    "shots": 4,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -3713,24 +3889,48 @@
    }
   },
   "seasonStats": {
-   "gp": 30,
-   "g": 16,
-   "a": 25,
-   "p": 41,
-   "plusMinus": 16,
+   "gp": 32,
+   "g": 17,
+   "a": 27,
+   "p": 44,
+   "plusMinus": 18,
    "pim": 16,
-   "shots": 82,
+   "shots": 87,
    "shootingPctg": 19.5,
    "ppPoints": 15,
-   "shPoints": 3
+   "shPoints": 4
   },
   "careerStats": {
-   "gp": 786,
-   "g": 326,
-   "a": 426,
-   "p": 752
+   "gp": 788,
+   "g": 327,
+   "a": 428,
+   "p": 755
   },
   "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "BOS",
+    "homeAway": "H",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "17:04",
+    "shots": 3,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-11",
+    "opponent": "NYI",
+    "homeAway": "H",
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "toi": "20:21",
+    "shots": 2,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "NYR",
@@ -3764,30 +3964,6 @@
     "p": 0,
     "toi": "24:24",
     "shots": 4,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "NYR",
-    "homeAway": "R",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "19:27",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "OTT",
-    "homeAway": "H",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "20:22",
-    "shots": 6,
     "plusMinus": 0,
     "pim": 0
    }
@@ -3895,24 +4071,48 @@
    }
   },
   "seasonStats": {
-   "gp": 30,
+   "gp": 32,
    "g": 6,
    "a": 32,
    "p": 38,
-   "plusMinus": 2,
-   "pim": 14,
-   "shots": 70,
-   "shootingPctg": 8.6,
+   "plusMinus": -3,
+   "pim": 16,
+   "shots": 74,
+   "shootingPctg": 8.1,
    "ppPoints": 19,
    "shPoints": 1
   },
   "careerStats": {
-   "gp": 768,
+   "gp": 770,
    "g": 251,
    "a": 608,
    "p": 859
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "TOR",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "23:39",
+    "shots": 3,
+    "plusMinus": -2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "OTT",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "19:42",
+    "shots": 1,
+    "plusMinus": -3,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "MTL",
@@ -3945,30 +4145,6 @@
     "a": 1,
     "p": 1,
     "toi": "19:53",
-    "shots": 0,
-    "plusMinus": 2,
-    "pim": 2
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "LAK",
-    "homeAway": "R",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "25:33",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 2
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "MTL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 2,
-    "p": 2,
-    "toi": "20:02",
     "shots": 0,
     "plusMinus": 2,
     "pim": 2
@@ -4070,24 +4246,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 1,
    "a": 7,
    "p": 8,
-   "plusMinus": 1,
+   "plusMinus": 0,
    "pim": 16,
-   "shots": 22,
-   "shootingPctg": 4.5,
+   "shots": 23,
+   "shootingPctg": 4.3,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 401,
+   "gp": 403,
    "g": 21,
    "a": 96,
    "p": 117
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "17:35",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "18:35",
+    "shots": 0,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -4123,30 +4323,6 @@
     "shots": 2,
     "plusMinus": 1,
     "pim": 2
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "18:14",
-    "shots": 0,
-    "plusMinus": -2,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "21:17",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
    }
   ],
   "seasonTotals": [
@@ -4245,24 +4421,36 @@
    }
   },
   "seasonStats": {
-   "gp": 33,
-   "g": 20,
+   "gp": 34,
+   "g": 21,
    "a": 31,
-   "p": 51,
-   "plusMinus": 27,
+   "p": 52,
+   "plusMinus": 25,
    "pim": 8,
-   "shots": 87,
-   "shootingPctg": 23.0,
+   "shots": 90,
+   "shootingPctg": 23.3,
    "ppPoints": 15,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 430,
-   "g": 250,
+   "gp": 431,
+   "g": 251,
    "a": 276,
-   "p": 526
+   "p": 527
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "20:18",
+    "shots": 3,
+    "plusMinus": -2,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "EDM",
@@ -4309,18 +4497,6 @@
     "toi": "19:23",
     "shots": 5,
     "plusMinus": 2,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-29",
-    "opponent": "CHI",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "20:29",
-    "shots": 1,
-    "plusMinus": 1,
     "pim": 0
    }
   ],
@@ -4427,25 +4603,49 @@
    }
   },
   "seasonStats": {
-   "gp": 21,
-   "w": 10,
+   "gp": 23,
+   "w": 12,
    "l": 8,
    "ot": 2,
-   "gaa": 3.173742,
-   "savePct": 0.875486,
+   "gaa": 2.982897,
+   "savePct": 0.881932,
    "so": 3,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 283,
-   "w": 118,
+   "gp": 285,
+   "w": 120,
    "l": 125,
-   "gaa": 3.107678,
-   "savePct": 0.897734,
+   "gaa": 3.092252,
+   "savePct": 0.898055,
    "so": 11
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CHI",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "STL",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "58:51",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-05",
     "opponent": "LAK",
@@ -4478,30 +4678,6 @@
     "a": null,
     "p": null,
     "toi": "63:52",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-27",
-    "opponent": "NSH",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "65:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "MIN",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "59:28",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -4603,24 +4779,48 @@
    }
   },
   "seasonStats": {
-   "gp": 31,
+   "gp": 33,
    "g": 8,
    "a": 32,
    "p": 40,
-   "plusMinus": 3,
-   "pim": 40,
-   "shots": 72,
-   "shootingPctg": 11.1,
+   "plusMinus": 2,
+   "pim": 42,
+   "shots": 76,
+   "shootingPctg": 10.5,
    "ppPoints": 19,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 704,
+   "gp": 706,
    "g": 261,
    "a": 449,
    "p": 710
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "DET",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "6:53",
+    "shots": 0,
+    "plusMinus": -1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "PIT",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "16:22",
+    "shots": 4,
+    "plusMinus": 0,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "BOS",
@@ -4656,30 +4856,6 @@
     "shots": 2,
     "plusMinus": 1,
     "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "NYI",
-    "homeAway": "R",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "18:05",
-    "shots": 2,
-    "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "18:00",
-    "shots": 0,
-    "plusMinus": 0,
-    "pim": 2
    }
   ],
   "seasonTotals": [
@@ -4786,24 +4962,48 @@
    }
   },
   "seasonStats": {
-   "gp": 30,
-   "g": 17,
-   "a": 15,
-   "p": 32,
+   "gp": 32,
+   "g": 19,
+   "a": 16,
+   "p": 35,
    "plusMinus": 9,
    "pim": 12,
-   "shots": 105,
-   "shootingPctg": 16.2,
+   "shots": 111,
+   "shootingPctg": 17.1,
    "ppPoints": 9,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 559,
-   "g": 233,
-   "a": 205,
-   "p": 438
+   "gp": 561,
+   "g": 235,
+   "a": 206,
+   "p": 441
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "toi": "23:22",
+    "shots": 3,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "EDM",
+    "homeAway": "H",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "22:58",
+    "shots": 3,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-06",
     "opponent": "SEA",
@@ -4838,30 +5038,6 @@
     "toi": "20:17",
     "shots": 1,
     "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "EDM",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "21:30",
-    "shots": 3,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-27",
-    "opponent": "PIT",
-    "homeAway": "H",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "18:54",
-    "shots": 1,
-    "plusMinus": -3,
     "pim": 0
    }
   ],
@@ -4961,25 +5137,37 @@
    }
   },
   "seasonStats": {
-   "gp": 24,
-   "w": 17,
+   "gp": 25,
+   "w": 18,
    "l": 5,
    "ot": 1,
-   "gaa": 2.012345,
-   "savePct": 0.913444,
+   "gaa": 2.094265,
+   "savePct": 0.909894,
    "so": 6,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 329,
-   "w": 201,
+   "gp": 330,
+   "w": 202,
    "l": 83,
-   "gaa": 2.498054,
-   "savePct": 0.910194,
+   "gaa": 2.502799,
+   "savePct": 0.909975,
    "so": 22
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "STL",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:47",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-09",
     "opponent": "TOR",
@@ -5024,18 +5212,6 @@
     "a": null,
     "p": null,
     "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "UTA",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "59:58",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -5137,24 +5313,48 @@
    }
   },
   "seasonStats": {
-   "gp": 26,
+   "gp": 28,
    "g": 12,
-   "a": 14,
-   "p": 26,
-   "plusMinus": 4,
+   "a": 18,
+   "p": 30,
+   "plusMinus": 2,
    "pim": 4,
-   "shots": 71,
-   "shootingPctg": 16.9,
-   "ppPoints": 7,
+   "shots": 72,
+   "shootingPctg": 16.7,
+   "ppPoints": 10,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 563,
+   "gp": 565,
    "g": 179,
-   "a": 323,
-   "p": 502
+   "a": 327,
+   "p": 506
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "17:28",
+    "shots": 0,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "19:12",
+    "shots": 1,
+    "plusMinus": -3,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -5187,30 +5387,6 @@
     "a": 1,
     "p": 2,
     "toi": "20:01",
-    "shots": 3,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "22:40",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "20:39",
     "shots": 3,
     "plusMinus": 0,
     "pim": 0
@@ -5292,6 +5468,182 @@
    }
   ]
  },
+ "8480022": {
+  "playerId": 8480022,
+  "firstName": "Michael",
+  "lastName": "DiPietro",
+  "sweaterNumber": 30,
+  "position": "G",
+  "birthDate": "1999-06-09",
+  "birthCity": "Windsor",
+  "birthCountry": "CAN",
+  "heightCm": 185,
+  "weightKg": 94,
+  "shootsCatches": "L",
+  "draft": "2017 R3 #2 VAN",
+  "team": "BOS",
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480022.png",
+  "bio": {
+   "birthCity": "Windsor",
+   "birthCountry": "CAN",
+   "draftDetails": {
+    "year": 2017,
+    "teamAbbrev": "VAN",
+    "round": 3,
+    "pickInRound": 2,
+    "overallPick": 64
+   }
+  },
+  "seasonStats": {
+   "gp": 10,
+   "w": 6,
+   "l": 3,
+   "ot": 0,
+   "gaa": 2.303598,
+   "savePct": 0.92029,
+   "so": 1,
+   "saves": null,
+   "shotsAgainst": null
+  },
+  "careerStats": {
+   "gp": 14,
+   "w": 6,
+   "l": 5,
+   "gaa": 2.809307,
+   "savePct": 0.898773,
+   "so": 1
+  },
+  "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "CAR",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:43",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "TBL",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-11-29",
+    "opponent": "VAN",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "62:47",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-11-17",
+    "opponent": "LAK",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:24",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-11-12",
+    "opponent": "MTL",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "31:46",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   }
+  ],
+  "seasonTotals": [
+   {
+    "season": 20142015,
+    "team": null,
+    "gp": 1,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": 1,
+    "l": 0,
+    "gaa": 2.0,
+    "savePct": 0.905,
+    "so": 0
+   },
+   {
+    "season": 20142015,
+    "team": null,
+    "gp": 21,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 2.12,
+    "savePct": 0.916,
+    "so": null
+   },
+   {
+    "season": 20142015,
+    "team": null,
+    "gp": 21,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": 6,
+    "l": 11,
+    "gaa": 2.12,
+    "savePct": 0.916,
+    "so": 4
+   },
+   {
+    "season": 20142015,
+    "team": null,
+    "gp": 9,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": 4,
+    "l": 4,
+    "gaa": 1.89,
+    "savePct": 0.933,
+    "so": 1
+   },
+   {
+    "season": 20152016,
+    "team": null,
+    "gp": 29,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": 16,
+    "l": 8,
+    "gaa": 2.45,
+    "savePct": 0.912,
+    "so": 2
+   }
+  ],
+  "awards": []
+ },
  "8480023": {
   "playerId": 8480023,
   "firstName": "Robert",
@@ -5319,24 +5671,48 @@
    }
   },
   "seasonStats": {
-   "gp": 31,
+   "gp": 33,
    "g": 6,
-   "a": 29,
-   "p": 35,
-   "plusMinus": 16,
+   "a": 30,
+   "p": 36,
+   "plusMinus": 17,
    "pim": 18,
-   "shots": 42,
-   "shootingPctg": 14.3,
+   "shots": 43,
+   "shootingPctg": 14.0,
    "ppPoints": 7,
    "shPoints": 1
   },
   "careerStats": {
-   "gp": 561,
+   "gp": 563,
    "g": 138,
-   "a": 357,
-   "p": 495
+   "a": 358,
+   "p": 496
   },
   "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "TBL",
+    "homeAway": "H",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "18:46",
+    "shots": 1,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "UTA",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "4:35",
+    "shots": 0,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "COL",
@@ -5371,30 +5747,6 @@
     "toi": "20:26",
     "shots": 3,
     "plusMinus": 2,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "PIT",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "23:44",
-    "shots": 0,
-    "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "WSH",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "19:27",
-    "shots": 1,
-    "plusMinus": -1,
     "pim": 0
    }
   ],
@@ -5501,24 +5853,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 2,
    "a": 5,
    "p": 7,
-   "plusMinus": -2,
-   "pim": 18,
-   "shots": 59,
-   "shootingPctg": 3.4,
+   "plusMinus": -3,
+   "pim": 20,
+   "shots": 61,
+   "shootingPctg": 3.3,
    "ppPoints": 1,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 315,
+   "gp": 317,
    "g": 50,
    "a": 68,
    "p": 118
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "13:33",
+    "shots": 1,
+    "plusMinus": -1,
+    "pim": 2
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "14:20",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -5553,30 +5929,6 @@
     "toi": "14:10",
     "shots": 1,
     "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "8:56",
-    "shots": 0,
-    "plusMinus": 0,
-    "pim": 2
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "14:25",
-    "shots": 2,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -5676,25 +6028,49 @@
    }
   },
   "seasonStats": {
-   "gp": 14,
+   "gp": 16,
    "w": 4,
    "l": 7,
-   "ot": 2,
-   "gaa": 2.398934,
-   "savePct": 0.909366,
+   "ot": 3,
+   "gaa": 2.739566,
+   "savePct": 0.893733,
    "so": 2,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 113,
+   "gp": 115,
    "w": 36,
    "l": 56,
-   "gaa": 3.193207,
-   "savePct": 0.8983,
+   "gaa": 3.226378,
+   "savePct": 0.896668,
    "so": 3
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "FLA",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "44:05",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-11",
+    "opponent": "NYR",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:44",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-09",
     "opponent": "NJD",
@@ -5727,30 +6103,6 @@
     "a": null,
     "p": null,
     "toi": "58:30",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "VAN",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "59:41",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-18",
-    "opponent": "BOS",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "56:59",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -5852,24 +6204,48 @@
    }
   },
   "seasonStats": {
-   "gp": 33,
+   "gp": 35,
    "g": 13,
-   "a": 36,
-   "p": 49,
-   "plusMinus": 30,
-   "pim": 14,
-   "shots": 80,
-   "shootingPctg": 16.2,
-   "ppPoints": 17,
+   "a": 38,
+   "p": 51,
+   "plusMinus": 32,
+   "pim": 16,
+   "shots": 88,
+   "shootingPctg": 14.8,
+   "ppPoints": 18,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 462,
+   "gp": 464,
    "g": 89,
-   "a": 293,
-   "p": 382
+   "a": 295,
+   "p": 384
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "OTT",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "25:45",
+    "shots": 4,
+    "plusMinus": 1,
+    "pim": 2
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "BUF",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "24:10",
+    "shots": 4,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "MIN",
@@ -5905,30 +6281,6 @@
     "shots": 0,
     "plusMinus": 2,
     "pim": 2
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "BUF",
-    "homeAway": "H",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "26:04",
-    "shots": 1,
-    "plusMinus": 1,
-    "pim": 2
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "SEA",
-    "homeAway": "R",
-    "g": 1,
-    "a": 2,
-    "p": 3,
-    "toi": "26:36",
-    "shots": 4,
-    "plusMinus": 2,
-    "pim": 0
    }
   ],
   "seasonTotals": [
@@ -6027,24 +6379,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 1,
    "a": 9,
    "p": 10,
    "plusMinus": -4,
    "pim": 20,
-   "shots": 67,
-   "shootingPctg": 1.5,
+   "shots": 72,
+   "shootingPctg": 1.4,
    "ppPoints": 1,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 500,
+   "gp": 502,
    "g": 63,
    "a": 224,
    "p": 287
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "19:25",
+    "shots": 2,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "19:57",
+    "shots": 3,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -6079,30 +6455,6 @@
     "toi": "20:13",
     "shots": 4,
     "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "19:25",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 2
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "22:15",
-    "shots": 4,
-    "plusMinus": -1,
     "pim": 0
    }
   ],
@@ -6202,25 +6554,49 @@
    }
   },
   "seasonStats": {
-   "gp": 22,
+   "gp": 24,
    "w": 13,
-   "l": 7,
+   "l": 9,
    "ot": 2,
-   "gaa": 2.264778,
-   "savePct": 0.922481,
+   "gaa": 2.468906,
+   "savePct": 0.915835,
    "so": 3,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 137,
+   "gp": 139,
    "w": 72,
-   "l": 42,
-   "gaa": 2.597807,
-   "savePct": 0.911045,
+   "l": 44,
+   "gaa": 2.630668,
+   "savePct": 0.909981,
    "so": 11
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "DAL",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "50:22",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "UTA",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "58:50",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "COL",
@@ -6253,30 +6629,6 @@
     "a": null,
     "p": null,
     "toi": "58:22",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-27",
-    "opponent": "DAL",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "NYI",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "65:00",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -6378,24 +6730,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
-   "g": 12,
+   "gp": 34,
+   "g": 13,
    "a": 10,
-   "p": 22,
-   "plusMinus": -4,
+   "p": 23,
+   "plusMinus": -5,
    "pim": 10,
-   "shots": 92,
-   "shootingPctg": 13.0,
-   "ppPoints": 5,
+   "shots": 94,
+   "shootingPctg": 13.8,
+   "ppPoints": 6,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 400,
-   "g": 181,
+   "gp": 402,
+   "g": 182,
    "a": 148,
-   "p": 329
+   "p": 330
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "16:48",
+    "shots": 1,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "16:33",
+    "shots": 1,
+    "plusMinus": -2,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -6430,30 +6806,6 @@
     "toi": "16:05",
     "shots": 0,
     "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "19:49",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "20:35",
-    "shots": 1,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -6560,24 +6912,36 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
-   "g": 15,
-   "a": 31,
-   "p": 46,
-   "plusMinus": 21,
+   "gp": 33,
+   "g": 16,
+   "a": 32,
+   "p": 48,
+   "plusMinus": 22,
    "pim": 4,
-   "shots": 119,
-   "shootingPctg": 12.6,
-   "ppPoints": 13,
+   "shots": 122,
+   "shootingPctg": 13.1,
+   "ppPoints": 14,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 461,
-   "g": 183,
-   "a": 291,
-   "p": 474
+   "gp": 462,
+   "g": 184,
+   "a": 292,
+   "p": 476
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "BOS",
+    "homeAway": "R",
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "toi": "21:15",
+    "shots": 3,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-09",
     "opponent": "DET",
@@ -6624,18 +6988,6 @@
     "toi": "21:29",
     "shots": 2,
     "plusMinus": 3,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "SJS",
-    "homeAway": "H",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "20:03",
-    "shots": 4,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -6735,24 +7087,60 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 35,
    "g": 2,
-   "a": 30,
-   "p": 32,
+   "a": 34,
+   "p": 36,
    "plusMinus": -9,
-   "pim": 16,
-   "shots": 27,
-   "shootingPctg": 7.4,
-   "ppPoints": 20,
+   "pim": 18,
+   "shots": 30,
+   "shootingPctg": 6.7,
+   "ppPoints": 21,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 262,
+   "gp": 265,
    "g": 28,
-   "a": 122,
-   "p": 150
+   "a": 126,
+   "p": 154
   },
   "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "TOR",
+    "homeAway": "R",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "26:45",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-12",
+    "opponent": "BUF",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "24:43",
+    "shots": 0,
+    "plusMinus": -2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "MTL",
+    "homeAway": "R",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "23:31",
+    "shots": 2,
+    "plusMinus": 2,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "OTT",
@@ -6776,42 +7164,6 @@
     "shots": 1,
     "plusMinus": 1,
     "pim": 2
-   },
-   {
-    "date": "2026-12-04",
-    "opponent": "SEA",
-    "homeAway": "H",
-    "g": 0,
-    "a": 2,
-    "p": 2,
-    "toi": "20:36",
-    "shots": 0,
-    "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "MIN",
-    "homeAway": "H",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "25:48",
-    "shots": 1,
-    "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "LAK",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "28:14",
-    "shots": 0,
-    "plusMinus": -2,
-    "pim": 0
    }
   ],
   "seasonTotals": [
@@ -6910,25 +7262,37 @@
    }
   },
   "seasonStats": {
-   "gp": 18,
-   "w": 15,
+   "gp": 19,
+   "w": 16,
    "l": 2,
    "ot": 1,
-   "gaa": 1.781214,
-   "savePct": 0.913279,
+   "gaa": 1.740022,
+   "savePct": 0.914508,
    "so": 3,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 143,
-   "w": 86,
+   "gp": 144,
+   "w": 87,
    "l": 40,
-   "gaa": 2.368768,
-   "savePct": 0.90548,
+   "gaa": 2.358922,
+   "savePct": 0.905655,
    "so": 14
   },
   "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "BOS",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "NYR",
@@ -6973,18 +7337,6 @@
     "a": null,
     "p": null,
     "toi": "60:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-19",
-    "opponent": "MTL",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:30",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -7093,24 +7445,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 7,
-   "a": 6,
-   "p": 13,
+   "a": 7,
+   "p": 14,
    "plusMinus": -4,
    "pim": 16,
-   "shots": 40,
-   "shootingPctg": 17.5,
+   "shots": 43,
+   "shootingPctg": 16.3,
    "ppPoints": 2,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 370,
+   "gp": 372,
    "g": 77,
-   "a": 87,
-   "p": 164
+   "a": 88,
+   "p": 165
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "15:24",
+    "shots": 2,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "16:44",
+    "shots": 1,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -7146,30 +7522,6 @@
     "shots": 0,
     "plusMinus": 1,
     "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "17:07",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "16:59",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 2
    }
   ],
   "seasonTotals": [
@@ -7275,25 +7627,37 @@
    }
   },
   "seasonStats": {
-   "gp": 18,
+   "gp": 19,
    "w": 7,
-   "l": 10,
+   "l": 11,
    "ot": 1,
-   "gaa": 3.30903,
-   "savePct": 0.873662,
+   "gaa": 3.193377,
+   "savePct": 0.878543,
    "so": 2,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 76,
+   "gp": 77,
    "w": 34,
-   "l": 30,
-   "gaa": 3.144269,
-   "savePct": 0.882713,
+   "l": 31,
+   "gaa": 3.117197,
+   "savePct": 0.883803,
    "so": 4
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "FLA",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "57:32",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-05",
     "opponent": "NJD",
@@ -7338,18 +7702,6 @@
     "a": null,
     "p": null,
     "toi": "58:06",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-22",
-    "opponent": "DAL",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "57:31",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -7451,7 +7803,7 @@
    }
   },
   "seasonStats": {
-   "gp": 23,
+   "gp": 24,
    "g": 2,
    "a": 5,
    "p": 7,
@@ -7463,12 +7815,24 @@
    "shPoints": 1
   },
   "careerStats": {
-   "gp": 231,
+   "gp": 232,
    "g": 20,
    "a": 56,
    "p": 76
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "13:30",
+    "shots": 0,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -7516,18 +7880,6 @@
     "shots": 0,
     "plusMinus": -2,
     "pim": 0
-   },
-   {
-    "date": "2026-11-19",
-    "opponent": "CAR",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "20:40",
-    "shots": 0,
-    "plusMinus": -1,
-    "pim": 7
    }
   ],
   "seasonTotals": [
@@ -7599,181 +7951,6 @@
   ],
   "awards": []
  },
- "8482116": {
-  "playerId": 8482116,
-  "firstName": "Tim",
-  "lastName": "Stützle",
-  "sweaterNumber": 18,
-  "position": "C",
-  "birthDate": "2002-01-15",
-  "birthCity": "Viersen",
-  "birthCountry": "DEU",
-  "heightCm": 183,
-  "weightKg": 85,
-  "shootsCatches": "L",
-  "draft": "2020 R1 #3 OTT",
-  "team": "OTT",
-  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482116.png",
-  "bio": {
-   "birthCity": "Viersen",
-   "birthCountry": "DEU",
-   "draftDetails": {
-    "year": 2020,
-    "teamAbbrev": "OTT",
-    "round": 1,
-    "pickInRound": 3,
-    "overallPick": 3
-   }
-  },
-  "seasonStats": {
-   "gp": 33,
-   "g": 17,
-   "a": 22,
-   "p": 39,
-   "plusMinus": 12,
-   "pim": 14,
-   "shots": 70,
-   "shootingPctg": 24.3,
-   "ppPoints": 8,
-   "shPoints": 2
-  },
-  "careerStats": {
-   "gp": 480,
-   "g": 166,
-   "a": 282,
-   "p": 448
-  },
-  "last5Games": [
-   {
-    "date": "2026-12-08",
-    "opponent": "ANA",
-    "homeAway": "H",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "19:50",
-    "shots": 3,
-    "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-06",
-    "opponent": "MTL",
-    "homeAway": "R",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "19:54",
-    "shots": 0,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-05",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 2,
-    "p": 2,
-    "toi": "18:37",
-    "shots": 2,
-    "plusMinus": 2,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-03",
-    "opponent": "NJD",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "19:00",
-    "shots": 2,
-    "plusMinus": -2,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "NSH",
-    "homeAway": "R",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "18:40",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   }
-  ],
-  "seasonTotals": [
-   {
-    "season": 20142015,
-    "team": null,
-    "gp": 2,
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "w": null,
-    "l": null,
-    "gaa": null,
-    "savePct": null,
-    "so": null
-   },
-   {
-    "season": 20152016,
-    "team": null,
-    "gp": 27,
-    "g": 33,
-    "a": 28,
-    "p": 61,
-    "w": null,
-    "l": null,
-    "gaa": null,
-    "savePct": null,
-    "so": null
-   },
-   {
-    "season": 20152016,
-    "team": null,
-    "gp": 5,
-    "g": 1,
-    "a": 2,
-    "p": 3,
-    "w": null,
-    "l": null,
-    "gaa": null,
-    "savePct": null,
-    "so": null
-   },
-   {
-    "season": 20162017,
-    "team": null,
-    "gp": 32,
-    "g": 37,
-    "a": 46,
-    "p": 83,
-    "w": null,
-    "l": null,
-    "gaa": null,
-    "savePct": null,
-    "so": null
-   },
-   {
-    "season": 20172018,
-    "team": null,
-    "gp": 25,
-    "g": 18,
-    "a": 29,
-    "p": 47,
-    "w": null,
-    "l": null,
-    "gaa": null,
-    "savePct": null,
-    "so": null
-   }
-  ],
-  "awards": []
- },
  "8482221": {
   "playerId": 8482221,
   "firstName": "Devon",
@@ -7801,25 +7978,37 @@
    }
   },
   "seasonStats": {
-   "gp": 19,
-   "w": 15,
+   "gp": 20,
+   "w": 16,
    "l": 4,
    "ot": 0,
-   "gaa": 2.621346,
-   "savePct": 0.90239,
-   "so": 1,
+   "gaa": 2.488904,
+   "savePct": 0.906844,
+   "so": 2,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 58,
-   "w": 32,
+   "gp": 59,
+   "w": 33,
    "l": 21,
-   "gaa": 3.0636,
-   "savePct": 0.896845,
-   "so": 1
+   "gaa": 3.008884,
+   "savePct": 0.898325,
+   "so": 2
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "OTT",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:54",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "MIN",
@@ -7864,18 +8053,6 @@
     "a": null,
     "p": null,
     "toi": "65:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "SEA",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "58:15",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -7977,25 +8154,37 @@
    }
   },
   "seasonStats": {
-   "gp": 12,
-   "w": 4,
+   "gp": 13,
+   "w": 5,
    "l": 6,
    "ot": 2,
-   "gaa": 3.470818,
-   "savePct": 0.861017,
+   "gaa": 3.356025,
+   "savePct": 0.86646,
    "so": 0,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 71,
-   "w": 40,
+   "gp": 72,
+   "w": 41,
    "l": 20,
-   "gaa": 2.89112,
-   "savePct": 0.896982,
+   "gaa": 2.878294,
+   "savePct": 0.897383,
    "so": 1
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-06",
     "opponent": "OTT",
@@ -8040,18 +8229,6 @@
     "a": null,
     "p": null,
     "toi": "60:38",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-14",
-    "opponent": "COL",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "57:19",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -8153,25 +8330,49 @@
    }
   },
   "seasonStats": {
-   "gp": 27,
-   "w": 18,
-   "l": 4,
+   "gp": 29,
+   "w": 19,
+   "l": 5,
    "ot": 5,
-   "gaa": 2.313979,
-   "savePct": 0.911392,
+   "gaa": 2.285472,
+   "savePct": 0.911171,
    "so": 0,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 67,
-   "w": 38,
-   "l": 16,
-   "gaa": 2.551619,
-   "savePct": 0.911182,
+   "gp": 69,
+   "w": 39,
+   "l": 17,
+   "gaa": 2.5335,
+   "savePct": 0.911099,
    "so": 5
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "WPG",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:56",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "39:12",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "EDM",
@@ -8204,30 +8405,6 @@
     "a": null,
     "p": null,
     "toi": "60:47",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-27",
-    "opponent": "COL",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "65:00",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "UTA",
-    "homeAway": "H",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "58:36",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -8329,24 +8506,36 @@
    }
   },
   "seasonStats": {
-   "gp": 26,
-   "g": 7,
+   "gp": 27,
+   "g": 8,
    "a": 3,
-   "p": 10,
+   "p": 11,
    "plusMinus": 1,
    "pim": 6,
-   "shots": 41,
-   "shootingPctg": 17.1,
+   "shots": 43,
+   "shootingPctg": 18.6,
    "ppPoints": 4,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 201,
-   "g": 43,
+   "gp": 202,
+   "g": 44,
    "a": 42,
-   "p": 85
+   "p": 86
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "12:56",
+    "shots": 2,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-11-28",
     "opponent": "VGK",
@@ -8393,18 +8582,6 @@
     "toi": "13:59",
     "shots": 3,
     "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-18",
-    "opponent": "NJD",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "12:34",
-    "shots": 1,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -8504,24 +8681,48 @@
    }
   },
   "seasonStats": {
-   "gp": 25,
-   "g": 4,
-   "a": 2,
-   "p": 6,
-   "plusMinus": 5,
+   "gp": 27,
+   "g": 5,
+   "a": 4,
+   "p": 9,
+   "plusMinus": 8,
    "pim": 8,
-   "shots": 27,
-   "shootingPctg": 14.8,
+   "shots": 30,
+   "shootingPctg": 16.7,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 125,
-   "g": 26,
-   "a": 19,
-   "p": 45
+   "gp": 127,
+   "g": 27,
+   "a": 21,
+   "p": 48
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "13:10",
+    "shots": 2,
+    "plusMinus": 2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "10:11",
+    "shots": 1,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -8556,30 +8757,6 @@
     "toi": "12:05",
     "shots": 3,
     "plusMinus": 2,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "7:16",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "10:42",
-    "shots": 0,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -8673,11 +8850,11 @@
    "draftDetails": {}
   },
   "seasonStats": {
-   "gp": 31,
+   "gp": 33,
    "g": 1,
    "a": 4,
    "p": 5,
-   "plusMinus": 0,
+   "plusMinus": -2,
    "pim": 59,
    "shots": 31,
    "shootingPctg": 3.2,
@@ -8685,12 +8862,36 @@
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 261,
+   "gp": 263,
    "g": 11,
    "a": 27,
    "p": 38
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "15:46",
+    "shots": 0,
+    "plusMinus": -2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "16:50",
+    "shots": 0,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -8723,30 +8924,6 @@
     "a": 0,
     "p": 0,
     "toi": "22:28",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "13:30",
-    "shots": 3,
-    "plusMinus": -1,
-    "pim": 7
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "20:31",
     "shots": 1,
     "plusMinus": 0,
     "pim": 0
@@ -8848,24 +9025,48 @@
    }
   },
   "seasonStats": {
-   "gp": 17,
+   "gp": 19,
    "g": 2,
-   "a": 3,
-   "p": 5,
-   "plusMinus": 1,
+   "a": 4,
+   "p": 6,
+   "plusMinus": 2,
    "pim": 11,
-   "shots": 18,
-   "shootingPctg": 11.1,
+   "shots": 19,
+   "shootingPctg": 10.5,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 45,
+   "gp": 47,
    "g": 3,
-   "a": 4,
-   "p": 7
+   "a": 5,
+   "p": 8
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "14:00",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "10:46",
+    "shots": 0,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -8901,30 +9102,6 @@
     "shots": 4,
     "plusMinus": 1,
     "pim": 2
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "8:41",
-    "shots": 3,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "VGK",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "9:01",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 0
    }
   ],
   "seasonTotals": [
@@ -9023,24 +9200,60 @@
    }
   },
   "seasonStats": {
-   "gp": 31,
-   "g": 25,
-   "a": 12,
-   "p": 37,
-   "plusMinus": -6,
+   "gp": 34,
+   "g": 28,
+   "a": 13,
+   "p": 41,
+   "plusMinus": -4,
    "pim": 8,
-   "shots": 128,
-   "shootingPctg": 19.5,
-   "ppPoints": 20,
+   "shots": 137,
+   "shootingPctg": 20.4,
+   "ppPoints": 21,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 190,
-   "g": 86,
-   "a": 65,
-   "p": 151
+   "gp": 193,
+   "g": 89,
+   "a": 66,
+   "p": 155
   },
   "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "TOR",
+    "homeAway": "R",
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "toi": "19:39",
+    "shots": 3,
+    "plusMinus": 2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-12",
+    "opponent": "BUF",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "18:01",
+    "shots": 3,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "MTL",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "19:37",
+    "shots": 3,
+    "plusMinus": 0,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "OTT",
@@ -9063,42 +9276,6 @@
     "toi": "16:27",
     "shots": 2,
     "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-04",
-    "opponent": "SEA",
-    "homeAway": "H",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "18:01",
-    "shots": 7,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-01",
-    "opponent": "MIN",
-    "homeAway": "H",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "21:44",
-    "shots": 3,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "LAK",
-    "homeAway": "R",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "18:09",
-    "shots": 4,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -9198,24 +9375,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
+   "gp": 34,
    "g": 6,
-   "a": 21,
-   "p": 27,
+   "a": 26,
+   "p": 32,
    "plusMinus": -3,
-   "pim": 18,
-   "shots": 68,
-   "shootingPctg": 8.8,
-   "ppPoints": 8,
+   "pim": 20,
+   "shots": 73,
+   "shootingPctg": 8.2,
+   "ppPoints": 10,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 198,
+   "gp": 200,
    "g": 24,
-   "a": 149,
-   "p": 173
+   "a": 154,
+   "p": 178
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 3,
+    "p": 3,
+    "toi": "20:44",
+    "shots": 1,
+    "plusMinus": 2,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "toi": "27:03",
+    "shots": 4,
+    "plusMinus": -2,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -9249,30 +9450,6 @@
     "p": 1,
     "toi": "23:37",
     "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "26:12",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "28:15",
-    "shots": 4,
     "plusMinus": 0,
     "pim": 0
    }
@@ -9386,24 +9563,48 @@
    }
   },
   "seasonStats": {
-   "gp": 32,
-   "g": 4,
-   "a": 15,
-   "p": 19,
-   "plusMinus": -6,
+   "gp": 34,
+   "g": 6,
+   "a": 16,
+   "p": 22,
+   "plusMinus": -7,
    "pim": 20,
-   "shots": 76,
-   "shootingPctg": 5.3,
-   "ppPoints": 7,
+   "shots": 80,
+   "shootingPctg": 7.5,
+   "ppPoints": 9,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 314,
-   "g": 76,
-   "a": 127,
-   "p": 203
+   "gp": 316,
+   "g": 78,
+   "a": 128,
+   "p": 206
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "16:56",
+    "shots": 2,
+    "plusMinus": 1,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "toi": "18:06",
+    "shots": 2,
+    "plusMinus": -2,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -9438,30 +9639,6 @@
     "toi": "16:31",
     "shots": 1,
     "plusMinus": -1,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "TBL",
-    "homeAway": "H",
-    "g": 1,
-    "a": 0,
-    "p": 1,
-    "toi": "18:07",
-    "shots": 2,
-    "plusMinus": 0,
-    "pim": 2
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "18:47",
-    "shots": 0,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -9561,24 +9738,60 @@
    }
   },
   "seasonStats": {
-   "gp": 28,
-   "g": 18,
-   "a": 8,
-   "p": 26,
-   "plusMinus": 15,
+   "gp": 31,
+   "g": 20,
+   "a": 10,
+   "p": 30,
+   "plusMinus": 14,
    "pim": 6,
-   "shots": 65,
-   "shootingPctg": 27.7,
-   "ppPoints": 7,
+   "shots": 70,
+   "shootingPctg": 28.6,
+   "ppPoints": 8,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 105,
-   "g": 40,
-   "a": 41,
-   "p": 81
+   "gp": 108,
+   "g": 42,
+   "a": 43,
+   "p": 85
   },
   "last5Games": [
+   {
+    "date": "2026-12-13",
+    "opponent": "TBL",
+    "homeAway": "H",
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "toi": "18:11",
+    "shots": 1,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-12",
+    "opponent": "DAL",
+    "homeAway": "R",
+    "g": 1,
+    "a": 2,
+    "p": 3,
+    "toi": "14:43",
+    "shots": 2,
+    "plusMinus": 0,
+    "pim": 0
+   },
+   {
+    "date": "2026-12-10",
+    "opponent": "UTA",
+    "homeAway": "R",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "19:11",
+    "shots": 2,
+    "plusMinus": -1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "COL",
@@ -9602,42 +9815,6 @@
     "shots": 1,
     "plusMinus": 1,
     "pim": 0
-   },
-   {
-    "date": "2026-12-04",
-    "opponent": "CHI",
-    "homeAway": "H",
-    "g": 2,
-    "a": 1,
-    "p": 3,
-    "toi": "18:42",
-    "shots": 5,
-    "plusMinus": 2,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-02",
-    "opponent": "PIT",
-    "homeAway": "H",
-    "g": 0,
-    "a": 1,
-    "p": 1,
-    "toi": "23:03",
-    "shots": 3,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-22",
-    "opponent": "EDM",
-    "homeAway": "H",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "19:16",
-    "shots": 1,
-    "plusMinus": 1,
-    "pim": 2
    }
   ],
   "seasonTotals": [
@@ -9708,6 +9885,183 @@
    }
   ],
   "awards": []
+ },
+ "8483548": {
+  "playerId": 8483548,
+  "firstName": "Brandon",
+  "lastName": "Bussi",
+  "sweaterNumber": 32,
+  "position": "G",
+  "birthDate": "1998-06-25",
+  "birthCity": "Sound Beach",
+  "birthCountry": "USA",
+  "heightCm": 193,
+  "weightKg": 99,
+  "shootsCatches": "R",
+  "draft": null,
+  "team": "CAR",
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8483548.png",
+  "bio": {
+   "birthCity": "Sound Beach",
+   "birthCountry": "USA",
+   "draftDetails": {}
+  },
+  "seasonStats": {
+   "gp": 13,
+   "w": 9,
+   "l": 2,
+   "ot": 2,
+   "gaa": 2.432381,
+   "savePct": 0.904762,
+   "so": 1,
+   "saves": null,
+   "shotsAgainst": null
+  },
+  "careerStats": {
+   "gp": 52,
+   "w": 40,
+   "l": 8,
+   "gaa": 2.457011,
+   "savePct": 0.897436,
+   "so": 3
+  },
+  "last5Games": [
+   {
+    "date": "2026-12-11",
+    "opponent": "NYI",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:56",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-12-05",
+    "opponent": "TOR",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "61:49",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-11-30",
+    "opponent": "NYR",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "59:28",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-11-25",
+    "opponent": "TBL",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
+   {
+    "date": "2026-11-22",
+    "opponent": "NYR",
+    "homeAway": "R",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "60:00",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   }
+  ],
+  "seasonTotals": [
+   {
+    "season": 20112012,
+    "team": null,
+    "gp": 20,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 5.05,
+    "savePct": 0.896,
+    "so": null
+   },
+   {
+    "season": 20122013,
+    "team": null,
+    "gp": 9,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 3.12,
+    "savePct": 0.885,
+    "so": null
+   },
+   {
+    "season": 20132014,
+    "team": null,
+    "gp": 8,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 2.75,
+    "savePct": 0.927,
+    "so": null
+   },
+   {
+    "season": 20142015,
+    "team": null,
+    "gp": 1,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 0.0,
+    "savePct": 1.0,
+    "so": null
+   },
+   {
+    "season": 20142015,
+    "team": null,
+    "gp": 20,
+    "g": null,
+    "a": null,
+    "p": null,
+    "w": null,
+    "l": null,
+    "gaa": 4.83,
+    "savePct": 0.895,
+    "so": null
+   }
+  ],
+  "awards": [
+   {
+    "trophy": "Stanley Cup",
+    "seasons": [
+     20252026
+    ]
+   }
+  ]
  },
  "8483686": {
   "playerId": 8483686,
@@ -9911,25 +10265,37 @@
    }
   },
   "seasonStats": {
-   "gp": 20,
+   "gp": 21,
    "w": 11,
    "l": 6,
-   "ot": 3,
-   "gaa": 2.486703,
-   "savePct": 0.90991,
+   "ot": 4,
+   "gaa": 2.552823,
+   "savePct": 0.906736,
    "so": 2,
    "saves": null,
    "shotsAgainst": null
   },
   "careerStats": {
-   "gp": 37,
+   "gp": 38,
    "w": 20,
    "l": 12,
-   "gaa": 2.462656,
-   "savePct": 0.909272,
+   "gaa": 2.500124,
+   "savePct": 0.907498,
    "so": 3
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": null,
+    "a": null,
+    "p": null,
+    "toi": "62:46",
+    "shots": null,
+    "plusMinus": null,
+    "pim": null
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -9974,18 +10340,6 @@
     "a": null,
     "p": null,
     "toi": "63:52",
-    "shots": null,
-    "plusMinus": null,
-    "pim": null
-   },
-   {
-    "date": "2026-11-25",
-    "opponent": "COL",
-    "homeAway": "R",
-    "g": null,
-    "a": null,
-    "p": null,
-    "toi": "60:00",
     "shots": null,
     "plusMinus": null,
     "pim": null
@@ -10087,24 +10441,36 @@
    }
   },
   "seasonStats": {
-   "gp": 8,
+   "gp": 9,
    "g": 0,
-   "a": 1,
-   "p": 1,
-   "plusMinus": -1,
+   "a": 2,
+   "p": 2,
+   "plusMinus": 0,
    "pim": 2,
-   "shots": 7,
+   "shots": 8,
    "shootingPctg": 0.0,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 10,
+   "gp": 11,
    "g": 0,
-   "a": 2,
-   "p": 2
+   "a": 3,
+   "p": 3
   },
   "last5Games": [
+   {
+    "date": "2026-12-12",
+    "opponent": "CBJ",
+    "homeAway": "R",
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "toi": "17:04",
+    "shots": 1,
+    "plusMinus": 1,
+    "pim": 0
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -10151,18 +10517,6 @@
     "toi": "19:09",
     "shots": 0,
     "plusMinus": 1,
-    "pim": 0
-   },
-   {
-    "date": "2026-11-30",
-    "opponent": "UTA",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "15:09",
-    "shots": 1,
-    "plusMinus": 0,
     "pim": 0
    }
   ],
@@ -10262,24 +10616,36 @@
    }
   },
   "seasonStats": {
-   "gp": 17,
+   "gp": 18,
    "g": 2,
    "a": 2,
    "p": 4,
-   "plusMinus": -1,
-   "pim": 49,
-   "shots": 19,
-   "shootingPctg": 10.5,
+   "plusMinus": 0,
+   "pim": 51,
+   "shots": 22,
+   "shootingPctg": 9.1,
    "ppPoints": 0,
    "shPoints": 0
   },
   "careerStats": {
-   "gp": 22,
+   "gp": 23,
    "g": 2,
    "a": 3,
    "p": 5
   },
   "last5Games": [
+   {
+    "date": "2026-12-10",
+    "opponent": "ANA",
+    "homeAway": "H",
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "toi": "10:16",
+    "shots": 3,
+    "plusMinus": 1,
+    "pim": 2
+   },
    {
     "date": "2026-12-08",
     "opponent": "VGK",
@@ -10327,18 +10693,6 @@
     "shots": 1,
     "plusMinus": 0,
     "pim": 0
-   },
-   {
-    "date": "2026-11-28",
-    "opponent": "VGK",
-    "homeAway": "R",
-    "g": 0,
-    "a": 0,
-    "p": 0,
-    "toi": "8:33",
-    "shots": 1,
-    "plusMinus": 0,
-    "pim": 2
    }
   ],
   "seasonTotals": [
@@ -10437,24 +10791,36 @@
    }
   },
   "seasonStats": {
-   "gp": 33,
+   "gp": 34,
    "g": 15,
-   "a": 30,
-   "p": 45,
-   "plusMinus": -5,
+   "a": 33,
+   "p": 48,
+   "plusMinus": -3,
    "pim": 30,
-   "shots": 126,
-   "shootingPctg": 11.9,
+   "shots": 128,
+   "shootingPctg": 11.7,
    "ppPoints": 18,
    "shPoints": 1
   },
   "careerStats": {
-   "gp": 185,
+   "gp": 186,
    "g": 85,
-   "a": 138,
-   "p": 223
+   "a": 141,
+   "p": 226
   },
   "last5Games": [
+   {
+    "date": "2026-12-11",
+    "opponent": "LAK",
+    "homeAway": "H",
+    "g": 0,
+    "a": 3,
+    "p": 3,
+    "toi": "20:37",
+    "shots": 2,
+    "plusMinus": 2,
+    "pim": 0
+   },
    {
     "date": "2026-12-09",
     "opponent": "LAK",
@@ -10500,18 +10866,6 @@
     "p": 1,
     "toi": "23:12",
     "shots": 3,
-    "plusMinus": 0,
-    "pim": 0
-   },
-   {
-    "date": "2026-12-03",
-    "opponent": "NYR",
-    "homeAway": "R",
-    "g": 1,
-    "a": 1,
-    "p": 2,
-    "toi": "20:07",
-    "shots": 2,
     "plusMinus": 0,
     "pim": 0
    }
