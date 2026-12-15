@@ -1,6 +1,6 @@
 {
  "ligue": "ECHL",
- "date_donnees": "2026-12-14",
+ "date_donnees": "2026-12-15",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-13",
@@ -27,27 +27,6 @@
     "arena": "Wings Event Center"
    },
    {
-    "game_id": "26117",
-    "date": "2026-12-13",
-    "visiteur": {
-     "code": "JAX",
-     "nom": "Jacksonville Icemen",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/echl/logos/50x50/79.png"
-    },
-    "domicile": {
-     "code": "SAV",
-     "nom": "Savannah Ghost Pirates",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/echl/logos/50x50/102.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "3:00 pm (America/New_York)",
-    "heure_he": "3:00pm",
-    "arena": "Enmarket Arena"
-   },
-   {
     "game_id": "25839",
     "date": "2026-12-13",
     "visiteur": {
@@ -69,25 +48,46 @@
     "arena": "CURE Insurance Arena"
    },
    {
-    "game_id": "25836",
+    "game_id": "26117",
     "date": "2026-12-13",
     "visiteur": {
-     "code": "MNE",
-     "nom": "Maine Mariners",
-     "buts": "1",
-     "logo": "https://assets.leaguestat.com/echl/logos/50x50/82.png"
+     "code": "JAX",
+     "nom": "Jacksonville Icemen",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/79.png"
     },
     "domicile": {
-     "code": "NOR",
-     "nom": "Norfolk Admirals",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/echl/logos/50x50/76.png"
+     "code": "SAV",
+     "nom": "Savannah Ghost Pirates",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/102.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "3:00 pm (America/New_York)",
+    "heure_he": "3:00pm",
+    "arena": "Enmarket Arena"
+   },
+   {
+    "game_id": "25840",
+    "date": "2026-12-13",
+    "visiteur": {
+     "code": "GSO",
+     "nom": "Greensboro Gargoyles",
+     "buts": "1",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/108.png"
+    },
+    "domicile": {
+     "code": "WOR",
+     "nom": "Worcester Railers",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/77.png"
     },
     "statut": "FINAL",
     "detail": "Final",
     "heure_locale": "3:05 pm (America/New_York)",
     "heure_he": "3:05pm",
-    "arena": "Norfolk Scope"
+    "arena": "DCU Center"
    },
    {
     "game_id": "25837",
@@ -111,25 +111,25 @@
     "arena": "North Charleston Coliseum"
    },
    {
-    "game_id": "25840",
+    "game_id": "25836",
     "date": "2026-12-13",
     "visiteur": {
-     "code": "GSO",
-     "nom": "Greensboro Gargoyles",
+     "code": "MNE",
+     "nom": "Maine Mariners",
      "buts": "1",
-     "logo": "https://assets.leaguestat.com/echl/logos/50x50/108.png"
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/82.png"
     },
     "domicile": {
-     "code": "WOR",
-     "nom": "Worcester Railers",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/echl/logos/50x50/77.png"
+     "code": "NOR",
+     "nom": "Norfolk Admirals",
+     "buts": "5",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/76.png"
     },
     "statut": "FINAL",
     "detail": "Final",
     "heure_locale": "3:05 pm (America/New_York)",
     "heure_he": "3:05pm",
-    "arena": "DCU Center"
+    "arena": "Norfolk Scope"
    },
    {
     "game_id": "25833",
@@ -197,36 +197,32 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-14",
-  "matchs": []
+  "date": "2026-12-15",
+  "matchs": [
+   {
+    "game_id": "26089",
+    "date": "2026-12-15",
+    "visiteur": {
+     "code": "JAX",
+     "nom": "Jacksonville Icemen",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/79.png"
+    },
+    "domicile": {
+     "code": "ORL",
+     "nom": "Orlando Solar Bears",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/echl/logos/50x50/61.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/New_York)",
+    "heure_he": "7:00pm",
+    "arena": "Kia Center"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-15",
-   "matchs": [
-    {
-     "game_id": "26089",
-     "date": "2026-12-15",
-     "visiteur": {
-      "code": "JAX",
-      "nom": "Jacksonville Icemen",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/echl/logos/50x50/79.png"
-     },
-     "domicile": {
-      "code": "ORL",
-      "nom": "Orlando Solar Bears",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/echl/logos/50x50/61.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/New_York)",
-     "heure_he": "7:00pm",
-     "arena": "Kia Center"
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "matchs": [
@@ -252,27 +248,6 @@
      "arena": "Credit Union of Texas Event Center"
     },
     {
-     "game_id": "25846",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "NOR",
-      "nom": "Norfolk Admirals",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/echl/logos/50x50/76.png"
-     },
-     "domicile": {
-      "code": "TR",
-      "nom": "Trois-Rivières Lions",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/echl/logos/50x50/99.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Colisée Vidéotron"
-    },
-    {
      "game_id": "25847",
      "date": "2026-12-16",
      "visiteur": {
@@ -292,6 +267,27 @@
      "heure_locale": "7:00 pm (America/New_York)",
      "heure_he": "7:00pm",
      "arena": "CURE Insurance Arena"
+    },
+    {
+     "game_id": "25846",
+     "date": "2026-12-16",
+     "visiteur": {
+      "code": "NOR",
+      "nom": "Norfolk Admirals",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/76.png"
+     },
+     "domicile": {
+      "code": "TR",
+      "nom": "Trois-Rivières Lions",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/99.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "Colisée Vidéotron"
     },
     {
      "game_id": "25843",
@@ -381,6 +377,284 @@
      "heure_locale": "7:00 pm (America/New_York)",
      "heure_he": "7:00pm",
      "arena": "Kia Center"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "matchs": [
+    {
+     "game_id": "25859",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "NOR",
+      "nom": "Norfolk Admirals",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/76.png"
+     },
+     "domicile": {
+      "code": "TR",
+      "nom": "Trois-Rivières Lions",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/99.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "Colisée Vidéotron"
+    },
+    {
+     "game_id": "25857",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "ORL",
+      "nom": "Orlando Solar Bears",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/61.png"
+     },
+     "domicile": {
+      "code": "SAV",
+      "nom": "Savannah Ghost Pirates",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/102.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/New_York)",
+     "heure_he": "7:00pm",
+     "arena": "Enmarket Arena"
+    },
+    {
+     "game_id": "25855",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "FW",
+      "nom": "Fort Wayne Komets",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/60.png"
+     },
+     "domicile": {
+      "code": "KAL",
+      "nom": "Kalamazoo Wings",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/50.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/New_York)",
+     "heure_he": "7:00pm",
+     "arena": "Wings Event Center"
+    },
+    {
+     "game_id": "25854",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "SC",
+      "nom": "South Carolina Stingrays",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/18.png"
+     },
+     "domicile": {
+      "code": "GSO",
+      "nom": "Greensboro Gargoyles",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/108.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/New_York)",
+     "heure_he": "7:00pm",
+     "arena": "First Horizon Coliseum"
+    },
+    {
+     "game_id": "25861",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "ADK",
+      "nom": "Adirondack Thunder",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/74.png"
+     },
+     "domicile": {
+      "code": "WOR",
+      "nom": "Worcester Railers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/77.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/New_York)",
+     "heure_he": "7:05pm",
+     "arena": "DCU Center"
+    },
+    {
+     "game_id": "25852",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "WHL",
+      "nom": "Wheeling Nailers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/25.png"
+     },
+     "domicile": {
+      "code": "CIN",
+      "nom": "Cincinnati Cyclones",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/5.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/New_York)",
+     "heure_he": "7:05pm",
+     "arena": "Heritage Bank Center"
+    },
+    {
+     "game_id": "25850",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "GVL",
+      "nom": "Greenville Swamp Rabbits",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/52.png"
+     },
+     "domicile": {
+      "code": "ATL",
+      "nom": "Atlanta Gladiators",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/10.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:10 pm (America/New_York)",
+     "heure_he": "7:10pm",
+     "arena": "Gas South Arena"
+    },
+    {
+     "game_id": "25853",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "JAX",
+      "nom": "Jacksonville Icemen",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/79.png"
+     },
+     "domicile": {
+      "code": "FLA",
+      "nom": "Florida Everblades",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:30 pm (America/New_York)",
+     "heure_he": "7:30pm",
+     "arena": "Hertz Arena"
+    },
+    {
+     "game_id": "25851",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "TOL",
+      "nom": "Toledo Walleye",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/21.png"
+     },
+     "domicile": {
+      "code": "BLM",
+      "nom": "Bloomington Bison",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/107.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Chicago)",
+     "heure_he": "8:00pm",
+     "arena": "Grossinger Motors Arena"
+    },
+    {
+     "game_id": "25856",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "IDH",
+      "nom": "Idaho Steelheads",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/11.png"
+     },
+     "domicile": {
+      "code": "KC",
+      "nom": "Kansas City Mavericks",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/68.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/Chicago)",
+     "heure_he": "8:05pm",
+     "arena": "Cable Dahmer Arena"
+    },
+    {
+     "game_id": "25860",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "NM",
+      "nom": "New Mexico Goatheads",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/114.png"
+     },
+     "domicile": {
+      "code": "TUL",
+      "nom": "Tulsa Oilers",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/71.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:05 pm (America/Chicago)",
+     "heure_he": "8:05pm",
+     "arena": "BOK Center"
+    },
+    {
+     "game_id": "25849",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "RC",
+      "nom": "Rapid City Rush",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/70.png"
+     },
+     "domicile": {
+      "code": "ALN",
+      "nom": "Allen Americans",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/66.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:10 pm (America/Chicago)",
+     "heure_he": "8:10pm",
+     "arena": "Credit Union of Texas Event Center"
+    },
+    {
+     "game_id": "25858",
+     "date": "2026-12-18",
+     "visiteur": {
+      "code": "WIC",
+      "nom": "Wichita Thunder",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/72.png"
+     },
+     "domicile": {
+      "code": "TAH",
+      "nom": "Tahoe Knight Monsters",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/echl/logos/50x50/106.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Los_Angeles)",
+     "heure_he": "10:00pm",
+     "arena": "Tahoe Blue Event Center"
     }
    ]
   }
@@ -854,8 +1128,8 @@
    "logo": "https://assets.leaguestat.com/echl/logos/50x50/21.png",
    "pj": "24",
    "b": "21",
-   "p": "12",
-   "pts": "33",
+   "p": "13",
+   "pts": "34",
    "pun": "25"
   },
   {

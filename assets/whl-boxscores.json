@@ -1,6 +1,6 @@
 {
  "ligue": "WHL",
- "date_donnees": "2026-12-14",
+ "date_donnees": "2026-12-15",
  "source": "HockeyTech/LeagueStat",
  "boxscores": {
   "1023425": {
@@ -73,7 +73,7 @@
     "tickets_url_fr": "",
     "imported_id": "",
     "created": "2026-06-30 13:00:24",
-    "last_modified": "2026-12-13 14:55:07",
+    "last_modified": "2026-12-14 08:36:42",
     "htv_game_id": "",
     "flo_core_event_id": "",
     "flo_live_event_id": "",
@@ -762,7 +762,7 @@
       "time_start": "0:00",
       "period_end": "3rd",
       "time_end": "20:00",
-      "saves": "24",
+      "saves": "25",
       "secs": "3600",
       "seconds": "3600",
       "goals_against": "0",
@@ -775,7 +775,7 @@
       "shootout_goals_against": "0",
       "shootout_saves": "0",
       "secs_mmss": "60:00",
-      "shots_against": 24
+      "shots_against": 25
      }
     ],
     "home": [
@@ -922,8 +922,8 @@
       "hits": "0",
       "icings": null,
       "offsides": null,
-      "shots": "0",
-      "shots_on": "0",
+      "shots": "1",
+      "shots_on": "1",
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goal": 0,
@@ -1356,9 +1356,9 @@
       "rookie": "0",
       "seconds": 3600,
       "time": "60:00",
-      "shots_against": 24,
+      "shots_against": 25,
       "goals_against": 0,
-      "saves": 24,
+      "saves": 25,
       "goals": 0,
       "assists": 0,
       "pim": 0,
@@ -1920,7 +1920,7 @@
     },
     "home": {
      "1": 4,
-     "2": 15,
+     "2": 16,
      "3": 6
     }
    },
@@ -1975,7 +1975,7 @@
    },
    "totalShots": {
     "visitor": 18,
-    "home": 25
+    "home": 26
    },
    "totalShotsOn": {
     "visitor": 0,
@@ -4238,7 +4238,7 @@
     "tickets_url_fr": "",
     "imported_id": "",
     "created": "2026-06-30 13:00:24",
-    "last_modified": "2026-12-13 17:40:21",
+    "last_modified": "2026-12-14 13:04:43",
     "htv_game_id": "",
     "flo_core_event_id": "",
     "flo_live_event_id": "",
@@ -4883,12 +4883,12 @@
       "last_name": "Capos"
      },
      "assist2_player": {
-      "player_id": null,
-      "jersey_number": null,
-      "team_id": null,
-      "team_code": null,
-      "first_name": null,
-      "last_name": null
+      "player_id": "30265",
+      "jersey_number": "6",
+      "team_id": "222",
+      "team_code": "WEN",
+      "first_name": "Zane",
+      "last_name": "Torre"
      },
      "plus": [
       {
@@ -5207,14 +5207,20 @@
       "last_name": "Chorney"
      },
      "assist2_player": {
-      "player_id": "29137",
-      "jersey_number": "7",
+      "player_id": "30143",
+      "jersey_number": "6",
       "team_id": "223",
       "team_code": "VAN",
-      "first_name": "Kaleb",
-      "last_name": "Hartmann"
+      "first_name": "Lance",
+      "last_name": "McCloskey"
      },
      "plus": [
+      {
+       "player_id": "30143",
+       "jersey_number": "6",
+       "first_name": "Lance",
+       "last_name": "McCloskey"
+      },
       {
        "player_id": "30134",
        "jersey_number": "13",
@@ -5238,12 +5244,6 @@
        "jersey_number": "22",
        "first_name": "Joe",
        "last_name": "Iginla"
-      },
-      {
-       "player_id": "30137",
-       "jersey_number": "23",
-       "first_name": "Crosby",
-       "last_name": "Mateychuk"
       }
      ],
      "minus": [
@@ -5619,8 +5619,8 @@
       "status": "",
       "rookie": "0",
       "goals": 0,
-      "assists": 1,
-      "plusminus": 0,
+      "assists": 2,
+      "plusminus": "+1",
       "pim": 0,
       "faceoff_wins": "0",
       "faceoff_attempts": "0",
@@ -5645,7 +5645,7 @@
       "status": "",
       "rookie": "0",
       "goals": 0,
-      "assists": 1,
+      "assists": 0,
       "plusminus": "+1",
       "pim": 0,
       "faceoff_wins": "0",
@@ -5906,7 +5906,7 @@
       "rookie": "1",
       "goals": 0,
       "assists": 0,
-      "plusminus": "+2",
+      "plusminus": "+1",
       "pim": 0,
       "faceoff_wins": "0",
       "faceoff_attempts": "0",
@@ -6109,7 +6109,7 @@
       "status": "",
       "rookie": "0",
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "plusminus": "+1",
       "pim": 0,
       "faceoff_wins": "0",
@@ -6600,11 +6600,11 @@
     "home": 7
    },
    "assistCount": {
-    "visitor": 3,
+    "visitor": 4,
     "home": 12
    },
    "pointsCount": {
-    "visitor": 5,
+    "visitor": 6,
     "home": 19
    },
    "pimTotal": {

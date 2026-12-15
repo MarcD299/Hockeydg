@@ -1,6 +1,6 @@
 {
  "ligue": "USHL",
- "date_donnees": "2026-12-14",
+ "date_donnees": "2026-12-15",
  "source": "HockeyTech/LeagueStat",
  "boxscores": {
   "13671": {
@@ -71,7 +71,7 @@
     "visiting_audio_url_fr": "",
     "tickets_url": "https://www.ticketmaster.com/youngstown-phantoms-tickets/artist/1373960",
     "tickets_url_fr": "",
-    "last_modified": "2026-12-13 23:41:09",
+    "last_modified": "2026-12-14 23:45:50",
     "imported_id": "",
     "created": "2026-06-23 11:38:52",
     "htv_game_id": "1152916",
@@ -612,20 +612,20 @@
       "last_name": "Hall"
      },
      "assist1_player": {
-      "player_id": "11437",
-      "jersey_number": "20",
-      "team_id": "24",
-      "team_code": "YNG",
-      "first_name": "Matej",
-      "last_name": "Mikes"
-     },
-     "assist2_player": {
       "player_id": "11084",
       "jersey_number": "3",
       "team_id": "24",
       "team_code": "YNG",
       "first_name": "Mitchell",
       "last_name": "Mars"
+     },
+     "assist2_player": {
+      "player_id": "11437",
+      "jersey_number": "20",
+      "team_id": "24",
+      "team_code": "YNG",
+      "first_name": "Matej",
+      "last_name": "Mikes"
      },
      "plus": [
       {
@@ -769,16 +769,16 @@
      ],
      "minus": [
       {
-       "player_id": "10651",
-       "jersey_number": "9",
-       "first_name": "Trevor",
-       "last_name": "Theuer"
-      },
-      {
        "player_id": "10955",
        "jersey_number": "10",
        "first_name": "Caden",
        "last_name": "Dabrowski"
+      },
+      {
+       "player_id": "10527",
+       "jersey_number": "16",
+       "first_name": "Melvin",
+       "last_name": "Ekman"
       },
       {
        "player_id": "10668",
@@ -1995,7 +1995,7 @@
       "rookie": "1",
       "goals": 0,
       "assists": 0,
-      "plusminus": 0,
+      "plusminus": "+1",
       "pim": 0,
       "faceoff_wins": "0",
       "faceoff_attempts": "0",
@@ -2125,7 +2125,7 @@
       "rookie": "0",
       "goals": 0,
       "assists": 0,
-      "plusminus": 0,
+      "plusminus": -1,
       "pim": 0,
       "faceoff_wins": "0",
       "faceoff_attempts": "0",
