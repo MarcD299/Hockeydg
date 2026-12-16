@@ -1,6 +1,6 @@
 {
  "ligue": "LHJMQ",
- "date_donnees": "2026-12-15",
+ "date_donnees": "2026-12-16",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-13",
@@ -134,99 +134,95 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-15",
-  "matchs": []
+  "date": "2026-12-16",
+  "matchs": [
+   {
+    "game_id": "32762",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "SNB",
+     "nom": "Saint John, Sea Dogs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
+    },
+    "domicile": {
+     "code": "Cha",
+     "nom": "Charlottetown, Islanders",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/7.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "11:00 am (America/Halifax)",
+    "heure_he": "10:00am",
+    "arena": "Eastlink Centre"
+   },
+   {
+    "game_id": "32728",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "NFL",
+     "nom": "Terre-Neuve, Régiment",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
+    },
+    "domicile": {
+     "code": "Cap",
+     "nom": "Cape Breton, Eagles",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Halifax)",
+    "heure_he": "6:00pm",
+    "arena": "Centre 200"
+   },
+   {
+    "game_id": "32699",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "Gat",
+     "nom": "Gatineau, Olympiques",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
+    },
+    "domicile": {
+     "code": "BLB",
+     "nom": "Blainville-Boisbriand, Armada",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Centre Excellence Sports Rousseau"
+   },
+   {
+    "game_id": "32793",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "Que",
+     "nom": "Québec, Remparts",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
+    },
+    "domicile": {
+     "code": "Chi",
+     "nom": "Chicoutimi, Saguenéens",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Centre Georges-Vézina"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-16",
-   "matchs": [
-    {
-     "game_id": "32762",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "SNB",
-      "nom": "Saint John, Sea Dogs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
-     },
-     "domicile": {
-      "code": "Cha",
-      "nom": "Charlottetown, Islanders",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/7.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "11:00 am (America/Halifax)",
-     "heure_he": "10:00am",
-     "arena": "Eastlink Centre"
-    },
-    {
-     "game_id": "32728",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "NFL",
-      "nom": "Terre-Neuve, Régiment",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
-     },
-     "domicile": {
-      "code": "Cap",
-      "nom": "Cape Breton, Eagles",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "Centre 200"
-    },
-    {
-     "game_id": "32699",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "Gat",
-      "nom": "Gatineau, Olympiques",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
-     },
-     "domicile": {
-      "code": "BLB",
-      "nom": "Blainville-Boisbriand, Armada",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Excellence Sports Rousseau"
-    },
-    {
-     "game_id": "32793",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "Que",
-      "nom": "Québec, Remparts",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
-     },
-     "domicile": {
-      "code": "Chi",
-      "nom": "Chicoutimi, Saguenéens",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Georges-Vézina"
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "matchs": [

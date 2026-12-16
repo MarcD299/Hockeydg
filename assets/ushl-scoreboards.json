@@ -1,55 +1,8 @@
 {
  "ligue": "USHL",
- "date_donnees": "2026-12-15",
+ "date_donnees": "2026-12-16",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-13",
-  "matchs": [
-   {
-    "game_id": "13671",
-    "date": "2026-12-13",
-    "visiteur": {
-     "code": "DBQ",
-     "nom": "Dubuque Fighting Saints",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/13.png"
-    },
-    "domicile": {
-     "code": "YNG",
-     "nom": "Youngstown Phantoms",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/24.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "4:00 pm (America/New_York)",
-    "heure_he": "4:00pm",
-    "arena": "Covelli Centre"
-   },
-   {
-    "game_id": "13680",
-    "date": "2026-12-13",
-    "visiteur": {
-     "code": "LIN",
-     "nom": "Lincoln Stars",
-     "buts": "1",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/16.png"
-    },
-    "domicile": {
-     "code": "SC",
-     "nom": "Sioux City Musketeers",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/8.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "5:05 pm (America/Chicago)",
-    "heure_he": "6:05pm",
-    "arena": "Tyson Events Center"
-   }
-  ]
- },
- "aujourdhui": {
   "date": "2026-12-15",
   "matchs": [
    {
@@ -58,50 +11,50 @@
     "visiteur": {
      "code": "CR",
      "nom": "Cedar Rapids RoughRiders",
-     "buts": "0",
+     "buts": "5",
      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png"
     },
     "domicile": {
      "code": "DSM",
      "nom": "Des Moines Buccaneers",
-     "buts": "0",
+     "buts": "2",
      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:05 pm (America/Chicago)",
     "heure_he": "8:05pm",
     "arena": "MidAmerican Energy Company RecPlex"
    }
   ]
  },
+ "aujourdhui": {
+  "date": "2026-12-16",
+  "matchs": [
+   {
+    "game_id": "13682",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "MKG",
+     "nom": "Muskegon Lumberjacks",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/18.png"
+    },
+    "domicile": {
+     "code": "NTDP",
+     "nom": "USA Hockey NTDP",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ushl/logos/50x50/21.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "10:30 am (America/New_York)",
+    "heure_he": "10:30am",
+    "arena": "USA Hockey Arena"
+   }
+  ]
+ },
  "prochains": [
-  {
-   "date": "2026-12-16",
-   "matchs": [
-    {
-     "game_id": "13682",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "MKG",
-      "nom": "Muskegon Lumberjacks",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/18.png"
-     },
-     "domicile": {
-      "code": "NTDP",
-      "nom": "USA Hockey NTDP",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/21.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "10:30 am (America/New_York)",
-     "heure_he": "10:30am",
-     "arena": "USA Hockey Arena"
-    }
-   ]
-  },
   {
    "date": "2026-12-18",
    "matchs": [
@@ -456,16 +409,16 @@
     {
      "nom": "Cedar Rapids RoughRiders",
      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
-     "pj": "27",
-     "v": "18",
+     "pj": "28",
+     "v": "19",
      "d": "8",
      "dp": "1",
-     "bp": "98",
-     "bc": "78",
-     "pts": "37",
-     "an_pct": "21.8",
-     "dn_pct": "87.4",
-     "sequence": "1W"
+     "bp": "103",
+     "bc": "80",
+     "pts": "39",
+     "an_pct": "22.0",
+     "dn_pct": "86.9",
+     "sequence": "2W"
     },
     {
      "nom": "Fargo Force",
@@ -582,16 +535,16 @@
     {
      "nom": "Des Moines Buccaneers",
      "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png",
-     "pj": "28",
+     "pj": "29",
      "v": "13",
-     "d": "14",
+     "d": "15",
      "dp": "1",
-     "bp": "82",
-     "bc": "89",
+     "bp": "84",
+     "bc": "94",
      "pts": "27",
-     "an_pct": "17.0",
-     "dn_pct": "81.5",
-     "sequence": "1W"
+     "an_pct": "17.2",
+     "dn_pct": "81.2",
+     "sequence": "1L"
     },
     {
      "nom": "Chicago Steel",
@@ -695,11 +648,21 @@
    "joueur": "Riley Zupfer",
    "equipe": "Des Moines Buccaneers",
    "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png",
-   "pj": "26",
-   "b": "12",
+   "pj": "27",
+   "b": "13",
    "p": "25",
-   "pts": "37",
+   "pts": "38",
    "pun": "26"
+  },
+  {
+   "joueur": "Henry Lechner",
+   "equipe": "Cedar Rapids RoughRiders",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
+   "pj": "28",
+   "b": "16",
+   "p": "21",
+   "pts": "37",
+   "pun": "8"
   },
   {
    "joueur": "Olle Darth",
@@ -712,23 +675,13 @@
    "pun": "10"
   },
   {
-   "joueur": "Henry Lechner",
-   "equipe": "Cedar Rapids RoughRiders",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
-   "pj": "27",
-   "b": "15",
-   "p": "20",
-   "pts": "35",
-   "pun": "8"
-  },
-  {
    "joueur": "David Bosco",
    "equipe": "Cedar Rapids RoughRiders",
    "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
-   "pj": "27",
+   "pj": "28",
    "b": "13",
-   "p": "20",
-   "pts": "33",
+   "p": "22",
+   "pts": "35",
    "pun": "41"
   },
   {
@@ -740,6 +693,16 @@
    "p": "23",
    "pts": "33",
    "pun": "14"
+  },
+  {
+   "joueur": "Carter Ernst",
+   "equipe": "Cedar Rapids RoughRiders",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
+   "pj": "28",
+   "b": "10",
+   "p": "23",
+   "pts": "33",
+   "pun": "4"
   },
   {
    "joueur": "Caden Dabrowski",
@@ -770,16 +733,6 @@
    "p": "17",
    "pts": "31",
    "pun": "6"
-  },
-  {
-   "joueur": "Carter Ernst",
-   "equipe": "Cedar Rapids RoughRiders",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
-   "pj": "27",
-   "b": "8",
-   "p": "23",
-   "pts": "31",
-   "pun": "4"
   }
  ],
  "meneurs_gardiens": [
@@ -840,7 +793,7 @@
    "pj": "14",
    "v": "9",
    "moy": "2.76",
-   "pct": "0.905",
+   "pct": "0.906",
    "blanch": "2"
   },
   {
@@ -854,14 +807,14 @@
    "blanch": "1"
   },
   {
-   "gardien": "Jon Kavcic",
-   "equipe": "Des Moines Buccaneers",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png",
-   "pj": "18",
-   "v": "6",
-   "moy": "2.83",
-   "pct": "0.908",
-   "blanch": "0"
+   "gardien": "Ethan Phillips",
+   "equipe": "Cedar Rapids RoughRiders",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
+   "pj": "13",
+   "v": "8",
+   "moy": "2.85",
+   "pct": "0.894",
+   "blanch": "1"
   },
   {
    "gardien": "Joseph Skidmore",
@@ -874,14 +827,14 @@
    "blanch": "2"
   },
   {
-   "gardien": "Ethan Phillips",
-   "equipe": "Cedar Rapids RoughRiders",
-   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/10.png",
-   "pj": "12",
-   "v": "7",
-   "moy": "2.92",
-   "pct": "0.893",
-   "blanch": "1"
+   "gardien": "Jon Kavcic",
+   "equipe": "Des Moines Buccaneers",
+   "logo": "https://assets.leaguestat.com/ushl/logos/50x50/12.png",
+   "pj": "19",
+   "v": "6",
+   "moy": "2.89",
+   "pct": "0.904",
+   "blanch": "0"
   }
  ],
  "saison_commencee": true

@@ -1,6 +1,6 @@
 {
  "ligue": "OHL",
- "date_donnees": "2026-12-15",
+ "date_donnees": "2026-12-16",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-13",
@@ -155,78 +155,74 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-15",
-  "matchs": []
+  "date": "2026-12-16",
+  "matchs": [
+   {
+    "game_id": "29314",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "FLNT",
+     "nom": "Flint Firebirds",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
+    },
+    "domicile": {
+     "code": "OS",
+     "nom": "Owen Sound Attack",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Harry Lumley Bayshore Community Centre"
+   },
+   {
+    "game_id": "29315",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "SAG",
+     "nom": "Saginaw Spirit",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png"
+    },
+    "domicile": {
+     "code": "SAR",
+     "nom": "Sarnia Sting",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/15.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
+    "arena": "Progressive Auto Sales Arena"
+   },
+   {
+    "game_id": "29316",
+    "date": "2026-12-16",
+    "visiteur": {
+     "code": "GUE",
+     "nom": "Guelph Storm",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
+    },
+    "domicile": {
+     "code": "SBY",
+     "nom": "Sudbury Wolves",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
+    "arena": "Sudbury Community Arena"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-16",
-   "matchs": [
-    {
-     "game_id": "29314",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "FLNT",
-      "nom": "Flint Firebirds",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/13.png"
-     },
-     "domicile": {
-      "code": "OS",
-      "nom": "Owen Sound Attack",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Harry Lumley Bayshore Community Centre"
-    },
-    {
-     "game_id": "29315",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "SAG",
-      "nom": "Saginaw Spirit",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png"
-     },
-     "domicile": {
-      "code": "SAR",
-      "nom": "Sarnia Sting",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/15.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Toronto)",
-     "heure_he": "7:05pm",
-     "arena": "Progressive Auto Sales Arena"
-    },
-    {
-     "game_id": "29316",
-     "date": "2026-12-16",
-     "visiteur": {
-      "code": "GUE",
-      "nom": "Guelph Storm",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
-     },
-     "domicile": {
-      "code": "SBY",
-      "nom": "Sudbury Wolves",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/12.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Toronto)",
-     "heure_he": "7:05pm",
-     "arena": "Sudbury Community Arena"
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "matchs": [
