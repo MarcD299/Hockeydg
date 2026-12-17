@@ -1,34 +1,8 @@
 {
  "ligue": "PWHL",
- "date_donnees": "2026-12-16",
+ "date_donnees": "2026-12-17",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-15",
-  "matchs": [
-   {
-    "game_id": "382",
-    "date": "2026-12-15",
-    "visiteur": {
-     "code": "SJ",
-     "nom": "Sea Lions de San Jose",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
-    },
-    "domicile": {
-     "code": "OTT",
-     "nom": "Charge d’Ottawa",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/5.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final FU",
-    "heure_locale": "7:00 pm (America/Toronto)",
-    "heure_he": "7:00pm",
-    "arena": "Centre Canadian Tire | Ottawa"
-   }
-  ]
- },
- "aujourdhui": {
   "date": "2026-12-16",
   "matchs": [
    {
@@ -37,71 +11,71 @@
     "visiteur": {
      "code": "MTL",
      "nom": "Victoire de Montréal",
-     "buts": "0",
+     "buts": "2",
      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png"
     },
     "domicile": {
      "code": "BOS",
      "nom": "Fleet de Boston",
-     "buts": "0",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:00 pm (America/Toronto)",
     "heure_he": "7:00pm",
     "arena": "Agganis Arena | Boston"
    }
   ]
  },
- "prochains": [
-  {
-   "date": "2026-12-17",
-   "matchs": [
-    {
-     "game_id": "384",
-     "date": "2026-12-17",
-     "visiteur": {
-      "code": "SJ",
-      "nom": "Sea Lions de San Jose",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
-     },
-     "domicile": {
-      "code": "HAM",
-      "nom": "Havoc de Hamilton",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/11.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "TD Coliseum | Hamilton"
+ "aujourdhui": {
+  "date": "2026-12-17",
+  "matchs": [
+   {
+    "game_id": "384",
+    "date": "2026-12-17",
+    "visiteur": {
+     "code": "SJ",
+     "nom": "Sea Lions de San Jose",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
     },
-    {
-     "game_id": "385",
-     "date": "2026-12-17",
-     "visiteur": {
-      "code": "VAN",
-      "nom": "Goldeneyes de Vancouver",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/9.png"
-     },
-     "domicile": {
-      "code": "MIN",
-      "nom": "Frost du Minnesota",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/2.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Grand Casino Arena | St. Paul"
-    }
-   ]
-  },
+    "domicile": {
+     "code": "HAM",
+     "nom": "Havoc de Hamilton",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/11.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "TD Coliseum | Hamilton"
+   },
+   {
+    "game_id": "385",
+    "date": "2026-12-17",
+    "visiteur": {
+     "code": "VAN",
+     "nom": "Goldeneyes de Vancouver",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/9.png"
+    },
+    "domicile": {
+     "code": "MIN",
+     "nom": "Frost du Minnesota",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/2.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Grand Casino Arena | St. Paul"
+   }
+  ]
+ },
+ "prochains": [
   {
    "date": "2026-12-19",
    "matchs": [
@@ -146,6 +120,74 @@
      "heure_locale": "7:00 pm (America/Toronto)",
      "heure_he": "7:00pm",
      "arena": "Prudential Center | Newark"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "matchs": [
+    {
+     "game_id": "388",
+     "date": "2026-12-20",
+     "visiteur": {
+      "code": "MTL",
+      "nom": "Victoire de Montréal",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png"
+     },
+     "domicile": {
+      "code": "MIN",
+      "nom": "Frost du Minnesota",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/2.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Grand Casino Arena | St. Paul"
+    },
+    {
+     "game_id": "544",
+     "date": "2026-12-20",
+     "visiteur": {
+      "code": "SJ",
+      "nom": "Sea Lions de San Jose",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/13.png"
+     },
+     "domicile": {
+      "code": "TOR",
+      "nom": "Sceptres de Toronto",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/6.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Toronto)",
+     "heure_he": "4:00pm",
+     "arena": "Coca-Cola Coliseum | Toronto"
+    },
+    {
+     "game_id": "376",
+     "date": "2026-12-20",
+     "visiteur": {
+      "code": "VGS",
+      "nom": "Vanguards de Vegas",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/12.png"
+     },
+     "domicile": {
+      "code": "SEA",
+      "nom": "Torrent de Seattle",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/New_York)",
+     "heure_he": "7:00pm",
+     "arena": "Climate Pledge Arena | Seattle"
     }
    ]
   }
@@ -244,18 +286,32 @@
    "groupe": "Association de l'Est",
    "equipes": [
     {
+     "nom": "Fleet de Boston",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png",
+     "pj": "4",
+     "v": "3",
+     "d": "1",
+     "dp": "0",
+     "bp": "10",
+     "bc": "8",
+     "pts": "8",
+     "an_pct": "33.3",
+     "dn_pct": "87.5",
+     "sequence": "3W"
+    },
+    {
      "nom": "Victoire de Montréal",
      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png",
-     "pj": "2",
+     "pj": "3",
      "v": "2",
-     "d": "0",
+     "d": "1",
      "dp": "0",
-     "bp": "5",
-     "bc": "0",
+     "bp": "7",
+     "bc": "3",
      "pts": "6",
-     "an_pct": "33.3",
-     "dn_pct": "100.0",
-     "sequence": "2W"
+     "an_pct": "25.0",
+     "dn_pct": "77.8",
+     "sequence": "1L"
     },
     {
      "nom": "Sceptres de Toronto",
@@ -270,20 +326,6 @@
      "an_pct": "25.0",
      "dn_pct": "100.0",
      "sequence": "1L"
-    },
-    {
-     "nom": "Fleet de Boston",
-     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png",
-     "pj": "3",
-     "v": "2",
-     "d": "1",
-     "dp": "0",
-     "bp": "7",
-     "bc": "6",
-     "pts": "5",
-     "an_pct": "30.0",
-     "dn_pct": "83.3",
-     "sequence": "2W"
     },
     {
      "nom": "Charge d’Ottawa",
@@ -372,6 +414,16 @@
    "pun": "0"
   },
   {
+   "joueur": "Abby Newhook",
+   "equipe": "Fleet de Boston",
+   "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png",
+   "pj": "4",
+   "b": "2",
+   "p": "3",
+   "pts": "5",
+   "pun": "2"
+  },
+  {
    "joueur": "Alex Carpenter",
    "equipe": "Torrent de Seattle",
    "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png",
@@ -402,12 +454,12 @@
    "pun": "2"
   },
   {
-   "joueur": "Abby Newhook",
+   "joueur": "Susanna Tapani",
    "equipe": "Fleet de Boston",
    "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png",
-   "pj": "3",
-   "b": "1",
-   "p": "3",
+   "pj": "4",
+   "b": "2",
+   "p": "2",
    "pts": "4",
    "pun": "0"
   },
@@ -420,29 +472,9 @@
    "p": "4",
    "pts": "4",
    "pun": "0"
-  },
-  {
-   "joueur": "Elisa Holopainen",
-   "equipe": "Sirens de New York",
-   "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/4.png",
-   "pj": "2",
-   "b": "3",
-   "p": "0",
-   "pts": "3",
-   "pun": "0"
   }
  ],
  "meneurs_gardiens": [
-  {
-   "gardien": "Ann-Renée Desbiens",
-   "equipe": "Victoire de Montréal",
-   "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png",
-   "pj": "2",
-   "v": "2",
-   "moy": "0.00",
-   "pct": "1.000",
-   "blanch": "2"
-  },
   {
    "gardien": "Kristen Campbell",
    "equipe": "Goldeneyes de Vancouver",
@@ -452,6 +484,16 @@
    "moy": "1.00",
    "pct": "0.970",
    "blanch": "1"
+  },
+  {
+   "gardien": "Ann-Renée Desbiens",
+   "equipe": "Victoire de Montréal",
+   "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/3.png",
+   "pj": "3",
+   "v": "2",
+   "moy": "1.01",
+   "pct": "0.966",
+   "blanch": "2"
   },
   {
    "gardien": "Saskia Maurer",
@@ -474,16 +516,6 @@
    "blanch": "0"
   },
   {
-   "gardien": "Aerin Frankel",
-   "equipe": "Fleet de Boston",
-   "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png",
-   "pj": "3",
-   "v": "2",
-   "moy": "1.63",
-   "pct": "0.934",
-   "blanch": "0"
-  },
-  {
    "gardien": "Hannah Murphy",
    "equipe": "Torrent de Seattle",
    "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png",
@@ -491,6 +523,16 @@
    "v": "2",
    "moy": "1.69",
    "pct": "0.935",
+   "blanch": "0"
+  },
+  {
+   "gardien": "Aerin Frankel",
+   "equipe": "Fleet de Boston",
+   "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png",
+   "pj": "4",
+   "v": "3",
+   "moy": "1.72",
+   "pct": "0.930",
    "blanch": "0"
   },
   {
