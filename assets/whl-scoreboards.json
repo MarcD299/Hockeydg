@@ -1,56 +1,30 @@
 {
  "ligue": "WHL",
- "date_donnees": "2026-12-18",
+ "date_donnees": "2026-12-19",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-17",
-  "matchs": [
-   {
-    "game_id": "1023437",
-    "date": "2026-12-17",
-    "visiteur": {
-     "code": "VAN",
-     "nom": "Vancouver Giants",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
-    },
-    "domicile": {
-     "code": "VIC",
-     "nom": "Victoria Royals",
-     "buts": "8",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:05 pm (America/Vancouver)",
-    "heure_he": "9:05pm",
-    "arena": "Save-On-Foods Memorial Centre - Victoria, BC"
-   }
-  ]
- },
- "aujourdhui": {
   "date": "2026-12-18",
   "matchs": [
    {
-    "game_id": "1023445",
+    "game_id": "1023443",
     "date": "2026-12-18",
     "visiteur": {
-     "code": "BDN",
-     "nom": "Brandon Wheat Kings",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/201.png"
+     "code": "SC",
+     "nom": "Swift Current Broncos",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/216.png"
     },
     "domicile": {
-     "code": "SAS",
-     "nom": "Saskatoon Blades",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png"
+     "code": "PA",
+     "nom": "Prince Albert Raiders",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final OT",
     "heure_locale": "7:00 pm (America/Regina)",
     "heure_he": "8:00pm",
-    "arena": "SaskTel Centre - Saskatoon, SK"
+    "arena": "Art Hauser Centre - Prince Albert, SK"
    },
    {
     "game_id": "1023444",
@@ -58,62 +32,41 @@
     "visiteur": {
      "code": "MJ",
      "nom": "Moose Jaw Warriors",
-     "buts": "0",
+     "buts": "6",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/207.png"
     },
     "domicile": {
      "code": "REG",
      "nom": "Regina Pats",
-     "buts": "0",
+     "buts": "7",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final OT",
     "heure_locale": "7:00 pm (America/Regina)",
     "heure_he": "8:00pm",
     "arena": "Brandt Centre - Regina, SK"
    },
    {
-    "game_id": "1023443",
+    "game_id": "1023445",
     "date": "2026-12-18",
     "visiteur": {
-     "code": "SC",
-     "nom": "Swift Current Broncos",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/216.png"
+     "code": "BDN",
+     "nom": "Brandon Wheat Kings",
+     "buts": "1",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/201.png"
     },
     "domicile": {
-     "code": "PA",
-     "nom": "Prince Albert Raiders",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png"
+     "code": "SAS",
+     "nom": "Saskatoon Blades",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:00 pm (America/Regina)",
     "heure_he": "8:00pm",
-    "arena": "Art Hauser Centre - Prince Albert, SK"
-   },
-   {
-    "game_id": "1023440",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "KAM",
-     "nom": "Kamloops Blazers",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png"
-    },
-    "domicile": {
-     "code": "LET",
-     "nom": "Lethbridge Hurricanes",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png"
-    },
-    "statut": "À VENIR",
-    "detail": "",
-    "heure_locale": "7:00 pm (America/Edmonton)",
-    "heure_he": "8:00pm",
-    "arena": "VisitLethbridge.com Arena - Lethbridge, AB"
+    "arena": "SaskTel Centre - Saskatoon, SK"
    },
    {
     "game_id": "1023438",
@@ -121,62 +74,41 @@
     "visiteur": {
      "code": "RD",
      "nom": "Red Deer Rebels",
-     "buts": "0",
+     "buts": "4",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png"
     },
     "domicile": {
      "code": "EDM",
      "nom": "Edmonton Oil Kings",
-     "buts": "0",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:00 pm (America/Edmonton)",
     "heure_he": "8:00pm",
     "arena": "Rogers Place - Edmonton, AB"
    },
    {
-    "game_id": "1023442",
+    "game_id": "1023440",
     "date": "2026-12-18",
     "visiteur": {
-     "code": "TC",
-     "nom": "Tri-City Americans",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+     "code": "KAM",
+     "nom": "Kamloops Blazers",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png"
     },
     "domicile": {
-     "code": "POR",
-     "nom": "Portland Winterhawks",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png"
+     "code": "LET",
+     "nom": "Lethbridge Hurricanes",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
-    "heure_locale": "7:00 pm (America/Los_Angeles)",
-    "heure_he": "10:00pm",
-    "arena": "Veterans Memorial Coliseum - Portland, OR"
-   },
-   {
-    "game_id": "1023447",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "VIC",
-     "nom": "Victoria Royals",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
-    },
-    "domicile": {
-     "code": "VAN",
-     "nom": "Vancouver Giants",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
-    },
-    "statut": "À VENIR",
-    "detail": "",
-    "heure_locale": "7:00 pm (America/Vancouver)",
-    "heure_he": "9:00pm",
-    "arena": "Langley Events Centre - Langley, BC"
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Edmonton)",
+    "heure_he": "8:00pm",
+    "arena": "VisitLethbridge.com Arena - Lethbridge, AB"
    },
    {
     "game_id": "1023448",
@@ -184,41 +116,62 @@
     "visiteur": {
      "code": "SPO",
      "nom": "Spokane Chiefs",
-     "buts": "0",
+     "buts": "5",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png"
     },
     "domicile": {
      "code": "WEN",
      "nom": "Wenatchee Wild",
-     "buts": "0",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:00 pm (America/Los_Angeles)",
     "heure_he": "10:00pm",
     "arena": "Town Toyota Center - Wenatchee, WA"
    },
    {
-    "game_id": "1023439",
+    "game_id": "1023447",
     "date": "2026-12-18",
     "visiteur": {
-     "code": "PG",
-     "nom": "Prince George Cougars",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
+     "code": "VIC",
+     "nom": "Victoria Royals",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
     },
     "domicile": {
-     "code": "EVT",
-     "nom": "Everett Silvertips",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
+     "code": "VAN",
+     "nom": "Vancouver Giants",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
-    "heure_locale": "7:05 pm (America/Los_Angeles)",
-    "heure_he": "10:05pm",
-    "arena": "Angel of the Winds Arena - Everett, WA"
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Vancouver)",
+    "heure_he": "9:00pm",
+    "arena": "Langley Events Centre - Langley, BC"
+   },
+   {
+    "game_id": "1023442",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "TC",
+     "nom": "Tri-City Americans",
+     "buts": "1",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+    },
+    "domicile": {
+     "code": "POR",
+     "nom": "Portland Winterhawks",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Los_Angeles)",
+    "heure_he": "10:00pm",
+    "arena": "Veterans Memorial Coliseum - Portland, OR"
    },
    {
     "game_id": "1023446",
@@ -226,20 +179,41 @@
     "visiteur": {
      "code": "CGY",
      "nom": "Calgary Hitmen",
-     "buts": "0",
+     "buts": "5",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png"
     },
     "domicile": {
      "code": "SEA",
      "nom": "Seattle Thunderbirds",
-     "buts": "0",
+     "buts": "4",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final",
     "heure_locale": "7:05 pm (America/Los_Angeles)",
     "heure_he": "10:05pm",
     "arena": "accesso ShoWare Center - Kent, WA"
+   },
+   {
+    "game_id": "1023439",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "PG",
+     "nom": "Prince George Cougars",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
+    },
+    "domicile": {
+     "code": "EVT",
+     "nom": "Everett Silvertips",
+     "buts": "6",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:05 pm (America/Los_Angeles)",
+    "heure_he": "10:05pm",
+    "arena": "Angel of the Winds Arena - Everett, WA"
    },
    {
     "game_id": "1023441",
@@ -247,113 +221,113 @@
     "visiteur": {
      "code": "KEL",
      "nom": "Kelowna Rockets",
-     "buts": "0",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
     },
     "domicile": {
      "code": "PEN",
      "nom": "Penticton Vees",
-     "buts": "0",
+     "buts": "4",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
+    "statut": "FINAL",
+    "detail": "Final SO",
     "heure_locale": "7:05 pm (America/Vancouver)",
     "heure_he": "9:05pm",
     "arena": "South Okanagan Events Centre - Penticton, BC"
    }
   ]
  },
+ "aujourdhui": {
+  "date": "2026-12-19",
+  "matchs": [
+   {
+    "game_id": "1023451",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "EDM",
+     "nom": "Edmonton Oil Kings",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
+    },
+    "domicile": {
+     "code": "RD",
+     "nom": "Red Deer Rebels",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "1:00 pm (America/Edmonton)",
+    "heure_he": "2:00pm",
+    "arena": "Marchant Crane Centrium - Red Deer, AB"
+   },
+   {
+    "game_id": "1023450",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "REG",
+     "nom": "Regina Pats",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
+    },
+    "domicile": {
+     "code": "MJ",
+     "nom": "Moose Jaw Warriors",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/207.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "6:00 pm (America/Regina)",
+    "heure_he": "7:00pm",
+    "arena": "Temple Gardens Centre - Moose Jaw, SK"
+   },
+   {
+    "game_id": "1023449",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "WEN",
+     "nom": "Wenatchee Wild",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png"
+    },
+    "domicile": {
+     "code": "KEL",
+     "nom": "Kelowna Rockets",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "6:05 pm (America/Vancouver)",
+    "heure_he": "8:05pm",
+    "arena": "Prospera Place - Kelowna, BC"
+   },
+   {
+    "game_id": "1023452",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "TC",
+     "nom": "Tri-City Americans",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
+    },
+    "domicile": {
+     "code": "SPO",
+     "nom": "Spokane Chiefs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "6:05 pm (America/Los_Angeles)",
+    "heure_he": "9:05pm",
+    "arena": "Numerica Veterans Arena - Spokane, WA"
+   }
+  ]
+ },
  "prochains": [
-  {
-   "date": "2026-12-19",
-   "matchs": [
-    {
-     "game_id": "1023451",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "EDM",
-      "nom": "Edmonton Oil Kings",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
-     },
-     "domicile": {
-      "code": "RD",
-      "nom": "Red Deer Rebels",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "1:00 pm (America/Edmonton)",
-     "heure_he": "2:00pm",
-     "arena": "Marchant Crane Centrium - Red Deer, AB"
-    },
-    {
-     "game_id": "1023450",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "REG",
-      "nom": "Regina Pats",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png"
-     },
-     "domicile": {
-      "code": "MJ",
-      "nom": "Moose Jaw Warriors",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/207.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:00 pm (America/Regina)",
-     "heure_he": "7:00pm",
-     "arena": "Temple Gardens Centre - Moose Jaw, SK"
-    },
-    {
-     "game_id": "1023452",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "TC",
-      "nom": "Tri-City Americans",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png"
-     },
-     "domicile": {
-      "code": "SPO",
-      "nom": "Spokane Chiefs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:05 pm (America/Los_Angeles)",
-     "heure_he": "9:05pm",
-     "arena": "Numerica Veterans Arena - Spokane, WA"
-    },
-    {
-     "game_id": "1023449",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "WEN",
-      "nom": "Wenatchee Wild",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png"
-     },
-     "domicile": {
-      "code": "KEL",
-      "nom": "Kelowna Rockets",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:05 pm (America/Vancouver)",
-     "heure_he": "8:05pm",
-     "arena": "Prospera Place - Kelowna, BC"
-    }
-   ]
-  },
   {
    "date": "2026-12-27",
    "matchs": [
@@ -505,27 +479,6 @@
      "arena": "Langley Events Centre - Langley, BC"
     },
     {
-     "game_id": "1023455",
-     "date": "2026-12-27",
-     "visiteur": {
-      "code": "EDM",
-      "nom": "Edmonton Oil Kings",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
-     },
-     "domicile": {
-      "code": "EVT",
-      "nom": "Everett Silvertips",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "4:05 pm (America/Los_Angeles)",
-     "heure_he": "7:05pm",
-     "arena": "Angel of the Winds Arena - Everett, WA"
-    },
-    {
      "game_id": "1023456",
      "date": "2026-12-27",
      "visiteur": {
@@ -545,6 +498,27 @@
      "heure_locale": "4:05 pm (America/Vancouver)",
      "heure_he": "6:05pm",
      "arena": "Prospera Place - Kelowna, BC"
+    },
+    {
+     "game_id": "1023463",
+     "date": "2026-12-27",
+     "visiteur": {
+      "code": "PG",
+      "nom": "Prince George Cougars",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png"
+     },
+     "domicile": {
+      "code": "VIC",
+      "nom": "Victoria Royals",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:05 pm (America/Vancouver)",
+     "heure_he": "6:05pm",
+     "arena": "Save-On-Foods Memorial Centre - Victoria, BC"
     },
     {
      "game_id": "1023460",
@@ -568,8 +542,34 @@
      "arena": "accesso ShoWare Center - Kent, WA"
     },
     {
-     "game_id": "1023463",
+     "game_id": "1023455",
      "date": "2026-12-27",
+     "visiteur": {
+      "code": "EDM",
+      "nom": "Edmonton Oil Kings",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png"
+     },
+     "domicile": {
+      "code": "EVT",
+      "nom": "Everett Silvertips",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:05 pm (America/Los_Angeles)",
+     "heure_he": "7:05pm",
+     "arena": "Angel of the Winds Arena - Everett, WA"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "matchs": [
+    {
+     "game_id": "1023464",
+     "date": "2026-12-28",
      "visiteur": {
       "code": "PG",
       "nom": "Prince George Cougars",
@@ -584,8 +584,8 @@
      },
      "statut": "À VENIR",
      "detail": "",
-     "heure_locale": "4:05 pm (America/Vancouver)",
-     "heure_he": "6:05pm",
+     "heure_locale": "7:05 pm (America/Vancouver)",
+     "heure_he": "9:05pm",
      "arena": "Save-On-Foods Memorial Centre - Victoria, BC"
     }
    ]
@@ -610,144 +610,144 @@
      "sequence": "10W"
     },
     {
-     "nom": "Brandon Wheat Kings",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/201.png",
+     "nom": "Prince Albert Raiders",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png",
      "pj": "33",
-     "v": "18",
-     "d": "9",
-     "dp": "6",
-     "bp": "105",
-     "bc": "104",
-     "pts": "42",
-     "an_pct": "18.7",
-     "dn_pct": "79.4",
-     "sequence": "1L"
+     "v": "20",
+     "d": "10",
+     "dp": "3",
+     "bp": "117",
+     "bc": "94",
+     "pts": "43",
+     "an_pct": "27.7",
+     "dn_pct": "77.1",
+     "sequence": "6W"
     },
     {
      "nom": "Red Deer Rebels",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png",
-     "pj": "32",
-     "v": "19",
+     "pj": "33",
+     "v": "20",
      "d": "8",
      "dp": "5",
-     "bp": "121",
-     "bc": "100",
-     "pts": "43",
-     "an_pct": "20.2",
-     "dn_pct": "80.9",
-     "sequence": "4L"
-    },
-    {
-     "nom": "Prince Albert Raiders",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png",
-     "pj": "32",
-     "v": "19",
-     "d": "10",
-     "dp": "3",
-     "bp": "113",
-     "bc": "91",
-     "pts": "41",
-     "an_pct": "28.4",
-     "dn_pct": "76.2",
-     "sequence": "5W"
+     "bp": "125",
+     "bc": "103",
+     "pts": "45",
+     "an_pct": "19.7",
+     "dn_pct": "80.0",
+     "sequence": "1W"
     },
     {
      "nom": "Saskatoon Blades",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png",
-     "pj": "31",
-     "v": "17",
+     "pj": "32",
+     "v": "18",
      "d": "7",
      "dp": "7",
-     "bp": "125",
-     "bc": "103",
-     "pts": "41",
-     "an_pct": "23.3",
-     "dn_pct": "77.4",
-     "sequence": "2W"
+     "bp": "129",
+     "bc": "104",
+     "pts": "43",
+     "an_pct": "23.1",
+     "dn_pct": "78.3",
+     "sequence": "3W"
+    },
+    {
+     "nom": "Brandon Wheat Kings",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/201.png",
+     "pj": "34",
+     "v": "18",
+     "d": "10",
+     "dp": "6",
+     "bp": "106",
+     "bc": "108",
+     "pts": "42",
+     "an_pct": "18.0",
+     "dn_pct": "79.6",
+     "sequence": "2L"
     },
     {
      "nom": "Calgary Hitmen",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png",
-     "pj": "33",
-     "v": "18",
+     "pj": "34",
+     "v": "19",
      "d": "13",
      "dp": "2",
-     "bp": "130",
-     "bc": "114",
-     "pts": "38",
-     "an_pct": "23.7",
-     "dn_pct": "83.5",
-     "sequence": "1L"
-    },
-    {
-     "nom": "Edmonton Oil Kings",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png",
-     "pj": "30",
-     "v": "15",
-     "d": "10",
-     "dp": "5",
-     "bp": "106",
-     "bc": "108",
-     "pts": "35",
-     "an_pct": "28.7",
-     "dn_pct": "74.6",
-     "sequence": "3W"
+     "bp": "135",
+     "bc": "118",
+     "pts": "40",
+     "an_pct": "24.4",
+     "dn_pct": "83.0",
+     "sequence": "1W"
     },
     {
      "nom": "Regina Pats",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/212.png",
-     "pj": "30",
-     "v": "15",
+     "pj": "31",
+     "v": "16",
      "d": "12",
      "dp": "3",
-     "bp": "106",
-     "bc": "98",
-     "pts": "33",
-     "an_pct": "22.7",
-     "dn_pct": "82.3",
+     "bp": "113",
+     "bc": "104",
+     "pts": "35",
+     "an_pct": "23.1",
+     "dn_pct": "81.2",
+     "sequence": "1W"
+    },
+    {
+     "nom": "Edmonton Oil Kings",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/228.png",
+     "pj": "31",
+     "v": "15",
+     "d": "11",
+     "dp": "5",
+     "bp": "109",
+     "bc": "112",
+     "pts": "35",
+     "an_pct": "29.4",
+     "dn_pct": "75.2",
      "sequence": "1L"
     },
     {
      "nom": "Lethbridge Hurricanes",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/205.png",
-     "pj": "32",
-     "v": "13",
+     "pj": "33",
+     "v": "14",
      "d": "15",
      "dp": "4",
-     "bp": "95",
-     "bc": "127",
-     "pts": "30",
+     "bp": "98",
+     "bc": "129",
+     "pts": "32",
      "an_pct": "24.7",
      "dn_pct": "72.7",
-     "sequence": "1W"
+     "sequence": "2W"
     },
     {
      "nom": "Swift Current Broncos",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/216.png",
-     "pj": "32",
+     "pj": "33",
      "v": "13",
      "d": "19",
-     "dp": "0",
-     "bp": "88",
-     "bc": "120",
-     "pts": "26",
-     "an_pct": "14.4",
-     "dn_pct": "73.3",
-     "sequence": "11L"
+     "dp": "1",
+     "bp": "91",
+     "bc": "124",
+     "pts": "27",
+     "an_pct": "13.9",
+     "dn_pct": "73.9",
+     "sequence": "12L"
     },
     {
      "nom": "Moose Jaw Warriors",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/207.png",
-     "pj": "30",
+     "pj": "31",
      "v": "11",
      "d": "18",
-     "dp": "1",
-     "bp": "86",
-     "bc": "129",
-     "pts": "23",
-     "an_pct": "15.0",
-     "dn_pct": "68.8",
-     "sequence": "3L"
+     "dp": "2",
+     "bp": "92",
+     "bc": "136",
+     "pts": "24",
+     "an_pct": "16.4",
+     "dn_pct": "68.4",
+     "sequence": "4L"
     }
    ]
   },
@@ -757,170 +757,170 @@
     {
      "nom": "Spokane Chiefs",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
-     "pj": "29",
-     "v": "21",
+     "pj": "30",
+     "v": "22",
      "d": "5",
      "dp": "3",
-     "bp": "100",
-     "bc": "70",
-     "pts": "45",
-     "an_pct": "20.2",
-     "dn_pct": "77.7",
-     "sequence": "5W"
+     "bp": "105",
+     "bc": "73",
+     "pts": "47",
+     "an_pct": "19.7",
+     "dn_pct": "78.3",
+     "sequence": "6W"
     },
     {
      "nom": "Victoria Royals",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/227.png",
-     "pj": "31",
-     "v": "20",
+     "pj": "32",
+     "v": "21",
      "d": "9",
      "dp": "2",
-     "bp": "127",
-     "bc": "102",
-     "pts": "42",
-     "an_pct": "24.7",
-     "dn_pct": "77.3",
-     "sequence": "2W"
+     "bp": "130",
+     "bc": "104",
+     "pts": "44",
+     "an_pct": "24.5",
+     "dn_pct": "77.0",
+     "sequence": "3W"
     },
     {
      "nom": "Vancouver Giants",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png",
-     "pj": "31",
+     "pj": "32",
      "v": "19",
-     "d": "8",
+     "d": "9",
      "dp": "4",
-     "bp": "126",
-     "bc": "91",
+     "bp": "128",
+     "bc": "94",
      "pts": "42",
-     "an_pct": "22.9",
-     "dn_pct": "83.5",
-     "sequence": "1L"
+     "an_pct": "23.1",
+     "dn_pct": "83.3",
+     "sequence": "2L"
     },
     {
      "nom": "Kamloops Blazers",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/203.png",
-     "pj": "31",
+     "pj": "32",
      "v": "18",
-     "d": "9",
+     "d": "10",
      "dp": "4",
-     "bp": "106",
-     "bc": "92",
+     "bp": "108",
+     "bc": "95",
      "pts": "40",
      "an_pct": "26.4",
      "dn_pct": "77.2",
-     "sequence": "1L"
+     "sequence": "2L"
     },
     {
      "nom": "Penticton Vees",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png",
-     "pj": "33",
-     "v": "17",
+     "pj": "34",
+     "v": "18",
      "d": "13",
      "dp": "3",
-     "bp": "101",
-     "bc": "98",
-     "pts": "37",
-     "an_pct": "15.4",
-     "dn_pct": "80.5",
-     "sequence": "1L"
+     "bp": "105",
+     "bc": "101",
+     "pts": "39",
+     "an_pct": "15.9",
+     "dn_pct": "80.9",
+     "sequence": "1W"
     },
     {
      "nom": "Kelowna Rockets",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/204.png",
-     "pj": "28",
+     "pj": "29",
      "v": "13",
      "d": "7",
-     "dp": "8",
-     "bp": "91",
-     "bc": "85",
-     "pts": "34",
-     "an_pct": "25.7",
-     "dn_pct": "75.8",
-     "sequence": "1W"
-    },
-    {
-     "nom": "Seattle Thunderbirds",
-     "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png",
-     "pj": "30",
-     "v": "14",
-     "d": "12",
-     "dp": "4",
-     "bp": "89",
-     "bc": "97",
-     "pts": "32",
-     "an_pct": "20.5",
-     "dn_pct": "77.3",
-     "sequence": "1W"
+     "dp": "9",
+     "bp": "94",
+     "bc": "89",
+     "pts": "35",
+     "an_pct": "25.0",
+     "dn_pct": "75.6",
+     "sequence": "1L"
     },
     {
      "nom": "Everett Silvertips",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png",
-     "pj": "32",
-     "v": "13",
+     "pj": "33",
+     "v": "14",
      "d": "13",
      "dp": "6",
-     "bp": "77",
-     "bc": "94",
+     "bp": "83",
+     "bc": "96",
+     "pts": "34",
+     "an_pct": "18.9",
+     "dn_pct": "79.0",
+     "sequence": "2W"
+    },
+    {
+     "nom": "Seattle Thunderbirds",
+     "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png",
+     "pj": "31",
+     "v": "14",
+     "d": "13",
+     "dp": "4",
+     "bp": "93",
+     "bc": "102",
      "pts": "32",
-     "an_pct": "18.2",
-     "dn_pct": "79.5",
-     "sequence": "1W"
+     "an_pct": "20.8",
+     "dn_pct": "76.6",
+     "sequence": "1L"
     },
     {
      "nom": "Portland Winterhawks",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png",
-     "pj": "30",
-     "v": "12",
+     "pj": "31",
+     "v": "13",
      "d": "15",
      "dp": "3",
-     "bp": "82",
-     "bc": "96",
-     "pts": "27",
-     "an_pct": "17.4",
-     "dn_pct": "86.3",
-     "sequence": "2L"
+     "bp": "84",
+     "bc": "97",
+     "pts": "29",
+     "an_pct": "17.6",
+     "dn_pct": "86.5",
+     "sequence": "1W"
     },
     {
      "nom": "Tri-City Americans",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/217.png",
-     "pj": "30",
+     "pj": "31",
      "v": "12",
-     "d": "15",
+     "d": "16",
      "dp": "3",
-     "bp": "78",
-     "bc": "88",
+     "bp": "79",
+     "bc": "90",
      "pts": "27",
-     "an_pct": "17.5",
-     "dn_pct": "83.8",
-     "sequence": "1W"
+     "an_pct": "17.2",
+     "dn_pct": "83.5",
+     "sequence": "1L"
     },
     {
      "nom": "Prince George Cougars",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/210.png",
-     "pj": "31",
+     "pj": "32",
      "v": "8",
-     "d": "17",
+     "d": "18",
      "dp": "6",
-     "bp": "73",
-     "bc": "120",
+     "bp": "75",
+     "bc": "126",
      "pts": "22",
-     "an_pct": "17.0",
-     "dn_pct": "70.8",
-     "sequence": "3L"
+     "an_pct": "17.7",
+     "dn_pct": "70.0",
+     "sequence": "4L"
     },
     {
      "nom": "Wenatchee Wild",
      "logo": "https://assets.leaguestat.com/whl/logos/50x50/222.png",
-     "pj": "31",
+     "pj": "32",
      "v": "9",
-     "d": "21",
+     "d": "22",
      "dp": "1",
-     "bp": "65",
-     "bc": "108",
+     "bp": "68",
+     "bc": "113",
      "pts": "19",
-     "an_pct": "18.3",
-     "dn_pct": "80.2",
-     "sequence": "8L"
+     "an_pct": "17.8",
+     "dn_pct": "80.8",
+     "sequence": "9L"
     }
    ]
   }
@@ -930,11 +930,21 @@
    "joueur": "Poul Andersen",
    "equipe": "Red Deer Rebels",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png",
-   "pj": "32",
+   "pj": "33",
    "b": "27",
-   "p": "25",
-   "pts": "52",
+   "p": "27",
+   "pts": "54",
    "pun": "10"
+  },
+  {
+   "joueur": "Kazden Mathies",
+   "equipe": "Saskatoon Blades",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png",
+   "pj": "32",
+   "b": "24",
+   "p": "26",
+   "pts": "50",
+   "pun": "12"
   },
   {
    "joueur": "Markus Ruck",
@@ -947,16 +957,6 @@
    "pun": "18"
   },
   {
-   "joueur": "Kazden Mathies",
-   "equipe": "Saskatoon Blades",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/213.png",
-   "pj": "31",
-   "b": "23",
-   "p": "26",
-   "pts": "49",
-   "pun": "12"
-  },
-  {
    "joueur": "Beckett Hamilton",
    "equipe": "Red Deer Rebels",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/211.png",
@@ -965,6 +965,16 @@
    "p": "25",
    "pts": "47",
    "pun": "13"
+  },
+  {
+   "joueur": "Gavin Katz",
+   "equipe": "Penticton Vees",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png",
+   "pj": "34",
+   "b": "20",
+   "p": "25",
+   "pts": "45",
+   "pun": "8"
   },
   {
    "joueur": "Luke Cozens",
@@ -977,14 +987,14 @@
    "pun": "10"
   },
   {
-   "joueur": "Gavin Katz",
-   "equipe": "Penticton Vees",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/277.png",
-   "pj": "33",
-   "b": "19",
-   "p": "25",
+   "joueur": "Chase Harrington",
+   "equipe": "Spokane Chiefs",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
+   "pj": "27",
+   "b": "12",
+   "p": "32",
    "pts": "44",
-   "pun": "8"
+   "pun": "66"
   },
   {
    "joueur": "Mathis Preston",
@@ -997,14 +1007,14 @@
    "pun": "16"
   },
   {
-   "joueur": "Chase Harrington",
-   "equipe": "Spokane Chiefs",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
-   "pj": "26",
+   "joueur": "Charlie Kresl",
+   "equipe": "Calgary Hitmen",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png",
+   "pj": "30",
    "b": "12",
    "p": "31",
    "pts": "43",
-   "pun": "62"
+   "pun": "19"
   },
   {
    "joueur": "David Lewandowski",
@@ -1015,16 +1025,6 @@
    "p": "31",
    "pts": "42",
    "pun": "29"
-  },
-  {
-   "joueur": "Charlie Kresl",
-   "equipe": "Calgary Hitmen",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/202.png",
-   "pj": "29",
-   "b": "12",
-   "p": "29",
-   "pts": "41",
-   "pun": "17"
   }
  ],
  "meneurs_gardiens": [
@@ -1032,40 +1032,30 @@
    "gardien": "Carter Esler",
    "equipe": "Spokane Chiefs",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/215.png",
-   "pj": "20",
-   "v": "15",
-   "moy": "2.22",
-   "pct": "0.917",
+   "pj": "21",
+   "v": "16",
+   "moy": "2.26",
+   "pct": "0.915",
+   "blanch": "0"
+  },
+  {
+   "gardien": "Jayden Kraus",
+   "equipe": "Everett Silvertips",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png",
+   "pj": "15",
+   "v": "6",
+   "moy": "2.43",
+   "pct": "0.918",
    "blanch": "0"
   },
   {
    "gardien": "Steele Bass",
    "equipe": "Prince Albert Raiders",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/209.png",
-   "pj": "13",
-   "v": "9",
-   "moy": "2.45",
-   "pct": "0.912",
-   "blanch": "2"
-  },
-  {
-   "gardien": "Jayden Kraus",
-   "equipe": "Everett Silvertips",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/226.png",
    "pj": "14",
-   "v": "5",
-   "moy": "2.46",
-   "pct": "0.918",
-   "blanch": "0"
-  },
-  {
-   "gardien": "Grayson Malinoski",
-   "equipe": "Seattle Thunderbirds",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png",
-   "pj": "19",
    "v": "10",
    "moy": "2.48",
-   "pct": "0.920",
+   "pct": "0.911",
    "blanch": "2"
   },
   {
@@ -1077,6 +1067,16 @@
    "moy": "2.52",
    "pct": "0.898",
    "blanch": "0"
+  },
+  {
+   "gardien": "Cruz Chase",
+   "equipe": "Portland Winterhawks",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png",
+   "pj": "15",
+   "v": "7",
+   "moy": "2.52",
+   "pct": "0.916",
+   "blanch": "1"
   },
   {
    "gardien": "Xavier Wendt",
@@ -1099,14 +1099,14 @@
    "blanch": "0"
   },
   {
-   "gardien": "Cruz Chase",
-   "equipe": "Portland Winterhawks",
-   "logo": "https://assets.leaguestat.com/whl/logos/50x50/208.png",
-   "pj": "14",
-   "v": "6",
-   "moy": "2.64",
-   "pct": "0.913",
-   "blanch": "1"
+   "gardien": "Grayson Malinoski",
+   "equipe": "Seattle Thunderbirds",
+   "logo": "https://assets.leaguestat.com/whl/logos/50x50/214.png",
+   "pj": "20",
+   "v": "10",
+   "moy": "2.65",
+   "pct": "0.916",
+   "blanch": "2"
   },
   {
    "gardien": "Nathan Salisbury",
@@ -1122,9 +1122,9 @@
    "gardien": "Burke Hood",
    "equipe": "Vancouver Giants",
    "logo": "https://assets.leaguestat.com/whl/logos/50x50/223.png",
-   "pj": "22",
+   "pj": "23",
    "v": "12",
-   "moy": "2.68",
+   "moy": "2.69",
    "pct": "0.919",
    "blanch": "0"
   }

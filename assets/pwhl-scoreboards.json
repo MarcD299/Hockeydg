@@ -1,6 +1,6 @@
 {
  "ligue": "PWHL",
- "date_donnees": "2026-12-18",
+ "date_donnees": "2026-12-19",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-17",
@@ -50,57 +50,53 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-18",
-  "matchs": []
+  "date": "2026-12-19",
+  "matchs": [
+   {
+    "game_id": "386",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "VAN",
+     "nom": "Goldeneyes de Vancouver",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/9.png"
+    },
+    "domicile": {
+     "code": "DET",
+     "nom": "Clutch de Detroit",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/10.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "2:00 pm (America/Toronto)",
+    "heure_he": "2:00pm",
+    "arena": "Little Caesars Arena | Detroit"
+   },
+   {
+    "game_id": "387",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "OTT",
+     "nom": "Charge d’Ottawa",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/5.png"
+    },
+    "domicile": {
+     "code": "NY",
+     "nom": "Sirens de New York",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/4.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Prudential Center | Newark"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-19",
-   "matchs": [
-    {
-     "game_id": "386",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "VAN",
-      "nom": "Goldeneyes de Vancouver",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/9.png"
-     },
-     "domicile": {
-      "code": "DET",
-      "nom": "Clutch de Detroit",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/10.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "2:00 pm (America/Toronto)",
-     "heure_he": "2:00pm",
-     "arena": "Little Caesars Arena | Detroit"
-    },
-    {
-     "game_id": "387",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "OTT",
-      "nom": "Charge d’Ottawa",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/5.png"
-     },
-     "domicile": {
-      "code": "NY",
-      "nom": "Sirens de New York",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/4.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Prudential Center | Newark"
-    }
-   ]
-  },
   {
    "date": "2026-12-20",
    "matchs": [
@@ -213,6 +209,53 @@
      "heure_locale": "9:30 pm (America/Toronto)",
      "heure_he": "9:30pm",
      "arena": "Pacific Coliseum | Vancouver"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "matchs": [
+    {
+     "game_id": "391",
+     "date": "2026-12-23",
+     "visiteur": {
+      "code": "DET",
+      "nom": "Clutch de Detroit",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/10.png"
+     },
+     "domicile": {
+      "code": "OTT",
+      "nom": "Charge d’Ottawa",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/5.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "Centre Canadian Tire | Ottawa"
+    },
+    {
+     "game_id": "392",
+     "date": "2026-12-23",
+     "visiteur": {
+      "code": "BOS",
+      "nom": "Fleet de Boston",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/1.png"
+     },
+     "domicile": {
+      "code": "SEA",
+      "nom": "Torrent de Seattle",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/pwhl/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "10:00 pm (America/Toronto)",
+     "heure_he": "10:00pm",
+     "arena": "Climate Pledge Arena | Seattle"
     }
    ]
   }

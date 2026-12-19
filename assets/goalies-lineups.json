@@ -1,8 +1,8 @@
 {
- "collected_at": "2026-12-18T05:26:11.181213-05:00",
+ "collected_at": "2026-12-19T05:26:21.573525-05:00",
  "dates": [
-  "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "sources": {
   "goalies": "Daily Faceoff — https://www.dailyfaceoff.com/starting-goalies/",
@@ -11,398 +11,6 @@
   "puckpedia_note": "PuckPedia designe comme source fiable mais protegee par Cloudflare (challenge interactif) : collecte automatisee impossible, verification manuelle via navigateur uniquement."
  },
  "games": [
-  {
-   "date": "2026-12-18",
-   "time": "13:00",
-   "date_gmt": "2026-12-18T18:00:00.000Z",
-   "home": {
-    "abbr": "OTT",
-    "name": "Ottawa Senators",
-    "slug": "ottawa-senators",
-    "goalie": {
-     "name": "Linus Ullmark",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 17,
-      "losses": 3,
-      "otl": 1,
-      "shutouts": 1,
-      "save_pct": "0.931",
-      "gaa": "1.66"
-     }
-    }
-   },
-   "away": {
-    "abbr": "CHI",
-    "name": "Chicago Blackhawks",
-    "slug": "chicago-blackhawks",
-    "goalie": {
-     "name": "Spencer Knight",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 10,
-      "losses": 14,
-      "otl": 1,
-      "shutouts": 0,
-      "save_pct": "0.884",
-      "gaa": "3.54"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "date_gmt": "2026-12-19T00:00:00.000Z",
-   "home": {
-    "abbr": "PIT",
-    "name": "Pittsburgh Penguins",
-    "slug": "pittsburgh-penguins",
-    "goalie": {
-     "name": "Arturs Silovs",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 8,
-      "losses": 11,
-      "otl": 1,
-      "shutouts": 2,
-      "save_pct": "0.88",
-      "gaa": "3.13"
-     }
-    }
-   },
-   "away": {
-    "abbr": "SEA",
-    "name": "Seattle Kraken",
-    "slug": "seattle-kraken",
-    "goalie": {
-     "name": "Joey Daccord",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 6,
-      "losses": 8,
-      "otl": 1,
-      "shutouts": 0,
-      "save_pct": "0.874",
-      "gaa": "3.88"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "date_gmt": "2026-12-19T00:00:00.000Z",
-   "home": {
-    "abbr": "PHI",
-    "name": "Philadelphia Flyers",
-    "slug": "philadelphia-flyers",
-    "goalie": {
-     "name": "Joseph Woll",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 8,
-      "losses": 11,
-      "otl": 2,
-      "shutouts": 1,
-      "save_pct": "0.894",
-      "gaa": "2.96"
-     }
-    }
-   },
-   "away": {
-    "abbr": "DET",
-    "name": "Detroit Red Wings",
-    "slug": "detroit-red-wings",
-    "goalie": {
-     "name": "Daniil Tarasov",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 4,
-      "losses": 7,
-      "otl": 3,
-      "shutouts": 2,
-      "save_pct": "0.894",
-      "gaa": "2.74"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "date_gmt": "2026-12-19T00:00:00.000Z",
-   "home": {
-    "abbr": "NYR",
-    "name": "New York Rangers",
-    "slug": "new-york-rangers",
-    "goalie": {
-     "name": "Joonas Korpisalo",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 6,
-      "losses": 3,
-      "otl": 1,
-      "shutouts": 1,
-      "save_pct": "0.893",
-      "gaa": "3.29"
-     }
-    }
-   },
-   "away": {
-    "abbr": "NSH",
-    "name": "Nashville Predators",
-    "slug": "nashville-predators",
-    "goalie": {
-     "name": "Justus Annunen",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 5,
-      "losses": 2,
-      "otl": 1,
-      "shutouts": 0,
-      "save_pct": "0.868",
-      "gaa": "3.89"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:30",
-   "date_gmt": "2026-12-19T00:30:00.000Z",
-   "home": {
-    "abbr": "BUF",
-    "name": "Buffalo Sabres",
-    "slug": "buffalo-sabres",
-    "goalie": {
-     "name": "Colten Ellis",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 5,
-      "losses": 4,
-      "otl": 1,
-      "shutouts": 1,
-      "save_pct": "0.875",
-      "gaa": "3.23"
-     }
-    }
-   },
-   "away": {
-    "abbr": "MTL",
-    "name": "Montreal Canadiens",
-    "slug": "montreal-canadiens",
-    "goalie": {
-     "name": "Jakub Dobes",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 6,
-      "losses": 6,
-      "otl": 2,
-      "shutouts": 0,
-      "save_pct": "0.872",
-      "gaa": "3.18"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "20:00",
-   "date_gmt": "2026-12-19T01:00:00.000Z",
-   "home": {
-    "abbr": "MIN",
-    "name": "Minnesota Wild",
-    "slug": "minnesota-wild",
-    "goalie": {
-     "name": "Filip Gustavsson",
-     "status": "projete",
-     "status_source": "Likely",
-     "details": "Gustavsson will start vs. Anaheim on Friday.",
-     "source_name": "Michael Russo",
-     "source_url": "https://x.com/RussoHockey/status/2133618913506136406?a=c6cgGVqGPUSskH9b1lM&s=20",
-     "updated_at": "2026-12-17T17:46:43.277Z",
-     "stats": {
-      "wins": 2,
-      "losses": 1,
-      "otl": 0,
-      "shutouts": 0,
-      "save_pct": "0.865",
-      "gaa": "3.02"
-     }
-    }
-   },
-   "away": {
-    "abbr": "ANA",
-    "name": "Anaheim Ducks",
-    "slug": "anaheim-ducks",
-    "goalie": {
-     "name": "Ville Husso",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 6,
-      "losses": 5,
-      "otl": 1,
-      "shutouts": 0,
-      "save_pct": "0.867",
-      "gaa": "3.25"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "21:00",
-   "date_gmt": "2026-12-19T02:00:00.000Z",
-   "home": {
-    "abbr": "COL",
-    "name": "Colorado Avalanche",
-    "slug": "colorado-avalanche",
-    "goalie": {
-     "name": "Scott Wedgewood",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 5,
-      "losses": 3,
-      "otl": 3,
-      "shutouts": 2,
-      "save_pct": "0.892",
-      "gaa": "2.92"
-     }
-    }
-   },
-   "away": {
-    "abbr": "CAR",
-    "name": "Carolina Hurricanes",
-    "slug": "carolina-hurricanes",
-    "goalie": {
-     "name": "Pyotr Kochetkov",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 17,
-      "losses": 2,
-      "otl": 1,
-      "shutouts": 3,
-      "save_pct": "0.913",
-      "gaa": "1.75"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time": "22:00",
-   "date_gmt": "2026-12-19T03:00:00.000Z",
-   "home": {
-    "abbr": "VGK",
-    "name": "Vegas Golden Knights",
-    "slug": "vegas-golden-knights",
-    "goalie": {
-     "name": "Carter Hart",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 9,
-      "losses": 6,
-      "otl": 3,
-      "shutouts": 0,
-      "save_pct": "0.883",
-      "gaa": "2.87"
-     }
-    }
-   },
-   "away": {
-    "abbr": "NYI",
-    "name": "New York Islanders",
-    "slug": "new-york-islanders",
-    "goalie": {
-     "name": "Ilya Sorokin",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 13,
-      "losses": 8,
-      "otl": 3,
-      "shutouts": 1,
-      "save_pct": "0.917",
-      "gaa": "2.43"
-     }
-    }
-   }
-  },
   {
    "date": "2026-12-19",
    "time": "12:00",
@@ -434,20 +42,20 @@
     "name": "Boston Bruins",
     "slug": "boston-bruins",
     "goalie": {
-     "name": "Jeremy Swayman",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
+     "name": "Michael DiPietro",
+     "status": "confirme",
+     "status_source": "Confirmed",
+     "details": "DiPietro will start in New Jersey on Saturday.",
+     "source_name": "Jack Studley",
+     "source_url": "https://x.com/jackstudley13/status/2133975810423877806?a=RnlWfC4XFvPvmrMkjdk&s=20",
+     "updated_at": "2026-12-18T17:26:57.206Z",
      "stats": {
-      "wins": 13,
-      "losses": 11,
-      "otl": 1,
+      "wins": 6,
+      "losses": 3,
+      "otl": 0,
       "shutouts": 1,
-      "save_pct": "0.885",
-      "gaa": "3.2"
+      "save_pct": "0.923",
+      "gaa": "2.2"
      }
     }
    }
@@ -510,19 +118,19 @@
     "name": "Edmonton Oilers",
     "slug": "edmonton-oilers",
     "goalie": {
-     "name": "Devon Levi",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
+     "name": "Tristan Jarry",
+     "status": "confirme",
+     "status_source": "Confirmed",
+     "details": "Jarry will start vs. Utah on Saturday.",
+     "source_name": "Jack Michaels",
+     "source_url": "https://x.com/EdmontonJack/status/2133991453777080741?a=IlEutdzcfPiOgVlwNP0&s=20",
+     "updated_at": "2026-12-18T18:27:26.592Z",
      "stats": {
-      "wins": 17,
-      "losses": 5,
-      "otl": 0,
+      "wins": 7,
+      "losses": 2,
+      "otl": 4,
       "shutouts": 2,
-      "save_pct": "0.903",
+      "save_pct": "0.908",
       "gaa": "2.49"
      }
     }
@@ -546,104 +154,6 @@
       "shutouts": 4,
       "save_pct": "0.887",
       "gaa": "2.82"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:00",
-   "date_gmt": "2026-12-20T00:00:00.000Z",
-   "home": {
-    "abbr": "WPG",
-    "name": "Winnipeg Jets",
-    "slug": "winnipeg-jets",
-    "goalie": {
-     "name": "Stuart Skinner",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 10,
-      "losses": 7,
-      "otl": 5,
-      "shutouts": 0,
-      "save_pct": "0.891",
-      "gaa": "3.12"
-     }
-    }
-   },
-   "away": {
-    "abbr": "DAL",
-    "name": "Dallas Stars",
-    "slug": "dallas-stars",
-    "goalie": {
-     "name": "Jake Oettinger",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 18,
-      "losses": 6,
-      "otl": 1,
-      "shutouts": 6,
-      "save_pct": "0.908",
-      "gaa": "2.13"
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:00",
-   "date_gmt": "2026-12-20T00:00:00.000Z",
-   "home": {
-    "abbr": "CBJ",
-    "name": "Columbus Blue Jackets",
-    "slug": "columbus-blue-jackets",
-    "goalie": {
-     "name": "Cam Talbot",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 10,
-      "losses": 6,
-      "otl": 1,
-      "shutouts": 0,
-      "save_pct": "0.897",
-      "gaa": "2.76"
-     }
-    }
-   },
-   "away": {
-    "abbr": "LAK",
-    "name": "Los Angeles Kings",
-    "slug": "los-angeles-kings",
-    "goalie": {
-     "name": "Darcy Kuemper",
-     "status": "non_confirme",
-     "status_source": null,
-     "details": "",
-     "source_name": null,
-     "source_url": null,
-     "updated_at": null,
-     "stats": {
-      "wins": 11,
-      "losses": 8,
-      "otl": 1,
-      "shutouts": 1,
-      "save_pct": "0.888",
-      "gaa": "3.17"
      }
     }
    }
@@ -702,11 +212,11 @@
    "time": "19:00",
    "date_gmt": "2026-12-20T00:00:00.000Z",
    "home": {
-    "abbr": "TOR",
-    "name": "Toronto Maple Leafs",
-    "slug": "toronto-maple-leafs",
+    "abbr": "CBJ",
+    "name": "Columbus Blue Jackets",
+    "slug": "columbus-blue-jackets",
     "goalie": {
-     "name": "Anthony Stolarz",
+     "name": "Cam Talbot",
      "status": "non_confirme",
      "status_source": null,
      "details": "",
@@ -714,21 +224,21 @@
      "source_url": null,
      "updated_at": null,
      "stats": {
-      "wins": 9,
+      "wins": 10,
       "losses": 6,
-      "otl": 3,
+      "otl": 1,
       "shutouts": 0,
-      "save_pct": "0.909",
-      "gaa": "2.66"
+      "save_pct": "0.897",
+      "gaa": "2.76"
      }
     }
    },
    "away": {
-    "abbr": "TBL",
-    "name": "Tampa Bay Lightning",
-    "slug": "tampa-bay-lightning",
+    "abbr": "LAK",
+    "name": "Los Angeles Kings",
+    "slug": "los-angeles-kings",
     "goalie": {
-     "name": "Dennis Hildeby",
+     "name": "Anton Forsberg",
      "status": "non_confirme",
      "status_source": null,
      "details": "",
@@ -736,12 +246,12 @@
      "source_url": null,
      "updated_at": null,
      "stats": {
-      "wins": 6,
-      "losses": 3,
+      "wins": 3,
+      "losses": 8,
       "otl": 1,
       "shutouts": 0,
-      "save_pct": "0.87",
-      "gaa": "3.18"
+      "save_pct": "0.906",
+      "gaa": "2.49"
      }
     }
    }
@@ -787,9 +297,107 @@
      "stats": {
       "wins": 6,
       "losses": 6,
-      "otl": 2,
+      "otl": 3,
       "shutouts": 0,
-      "save_pct": "0.872",
+      "save_pct": "0.873",
+      "gaa": "3.24"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:00",
+   "date_gmt": "2026-12-20T00:00:00.000Z",
+   "home": {
+    "abbr": "WPG",
+    "name": "Winnipeg Jets",
+    "slug": "winnipeg-jets",
+    "goalie": {
+     "name": "Stuart Skinner",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 10,
+      "losses": 7,
+      "otl": 5,
+      "shutouts": 0,
+      "save_pct": "0.891",
+      "gaa": "3.12"
+     }
+    }
+   },
+   "away": {
+    "abbr": "DAL",
+    "name": "Dallas Stars",
+    "slug": "dallas-stars",
+    "goalie": {
+     "name": "Jake Oettinger",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 18,
+      "losses": 6,
+      "otl": 1,
+      "shutouts": 6,
+      "save_pct": "0.908",
+      "gaa": "2.13"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:00",
+   "date_gmt": "2026-12-20T00:00:00.000Z",
+   "home": {
+    "abbr": "TOR",
+    "name": "Toronto Maple Leafs",
+    "slug": "toronto-maple-leafs",
+    "goalie": {
+     "name": "Anthony Stolarz",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 9,
+      "losses": 6,
+      "otl": 3,
+      "shutouts": 0,
+      "save_pct": "0.909",
+      "gaa": "2.66"
+     }
+    }
+   },
+   "away": {
+    "abbr": "TBL",
+    "name": "Tampa Bay Lightning",
+    "slug": "tampa-bay-lightning",
+    "goalie": {
+     "name": "Dennis Hildeby",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 6,
+      "losses": 3,
+      "otl": 1,
+      "shutouts": 0,
+      "save_pct": "0.87",
       "gaa": "3.18"
      }
     }
@@ -843,6 +451,447 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "08:00",
+   "date_gmt": "2026-12-20T13:00:00.000Z",
+   "home": {
+    "abbr": "CHI",
+    "name": "Chicago Blackhawks",
+    "slug": "chicago-blackhawks",
+    "goalie": {
+     "name": "Spencer Knight",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 10,
+      "losses": 14,
+      "otl": 1,
+      "shutouts": 0,
+      "save_pct": "0.884",
+      "gaa": "3.54"
+     }
+    }
+   },
+   "away": {
+    "abbr": "OTT",
+    "name": "Ottawa Senators",
+    "slug": "ottawa-senators",
+    "goalie": {
+     "name": "Linus Ullmark",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 17,
+      "losses": 4,
+      "otl": 1,
+      "shutouts": 1,
+      "save_pct": "0.928",
+      "gaa": "1.77"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "13:00",
+   "date_gmt": "2026-12-20T18:00:00.000Z",
+   "home": {
+    "abbr": "BOS",
+    "name": "Boston Bruins",
+    "slug": "boston-bruins",
+    "goalie": {
+     "name": "Jeremy Swayman",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 13,
+      "losses": 11,
+      "otl": 1,
+      "shutouts": 1,
+      "save_pct": "0.885",
+      "gaa": "3.2"
+     }
+    }
+   },
+   "away": {
+    "abbr": "PHI",
+    "name": "Philadelphia Flyers",
+    "slug": "philadelphia-flyers",
+    "goalie": {
+     "name": "Joseph Woll",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 9,
+      "losses": 11,
+      "otl": 2,
+      "shutouts": 1,
+      "save_pct": "0.896",
+      "gaa": "2.92"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:00",
+   "date_gmt": "2026-12-20T22:00:00.000Z",
+   "home": {
+    "abbr": "DET",
+    "name": "Detroit Red Wings",
+    "slug": "detroit-red-wings",
+    "goalie": {
+     "name": "John Gibson",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 5,
+      "losses": 11,
+      "otl": 1,
+      "shutouts": 1,
+      "save_pct": "0.856",
+      "gaa": "3.49"
+     }
+    }
+   },
+   "away": {
+    "abbr": "TBL",
+    "name": "Tampa Bay Lightning",
+    "slug": "tampa-bay-lightning",
+    "goalie": {
+     "name": "Dennis Hildeby",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 6,
+      "losses": 3,
+      "otl": 1,
+      "shutouts": 0,
+      "save_pct": "0.87",
+      "gaa": "3.18"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:00",
+   "date_gmt": "2026-12-20T22:00:00.000Z",
+   "home": {
+    "abbr": "WPG",
+    "name": "Winnipeg Jets",
+    "slug": "winnipeg-jets",
+    "goalie": {
+     "name": "Stuart Skinner",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 10,
+      "losses": 7,
+      "otl": 5,
+      "shutouts": 0,
+      "save_pct": "0.891",
+      "gaa": "3.12"
+     }
+    }
+   },
+   "away": {
+    "abbr": "DAL",
+    "name": "Dallas Stars",
+    "slug": "dallas-stars",
+    "goalie": {
+     "name": "Jake Oettinger",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 18,
+      "losses": 6,
+      "otl": 1,
+      "shutouts": 6,
+      "save_pct": "0.908",
+      "gaa": "2.13"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "date_gmt": "2026-12-20T23:00:00.000Z",
+   "home": {
+    "abbr": "BUF",
+    "name": "Buffalo Sabres",
+    "slug": "buffalo-sabres",
+    "goalie": {
+     "name": "Colten Ellis",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 6,
+      "losses": 4,
+      "otl": 1,
+      "shutouts": 1,
+      "save_pct": "0.876",
+      "gaa": "3.21"
+     }
+    }
+   },
+   "away": {
+    "abbr": "LAK",
+    "name": "Los Angeles Kings",
+    "slug": "los-angeles-kings",
+    "goalie": {
+     "name": "Anton Forsberg",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 3,
+      "losses": 8,
+      "otl": 1,
+      "shutouts": 0,
+      "save_pct": "0.906",
+      "gaa": "2.49"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "date_gmt": "2026-12-21T00:00:00.000Z",
+   "home": {
+    "abbr": "EDM",
+    "name": "Edmonton Oilers",
+    "slug": "edmonton-oilers",
+    "goalie": {
+     "name": "Devon Levi",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 17,
+      "losses": 5,
+      "otl": 0,
+      "shutouts": 2,
+      "save_pct": "0.903",
+      "gaa": "2.49"
+     }
+    }
+   },
+   "away": {
+    "abbr": "ANA",
+    "name": "Anaheim Ducks",
+    "slug": "anaheim-ducks",
+    "goalie": {
+     "name": "Ville Husso",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 6,
+      "losses": 6,
+      "otl": 1,
+      "shutouts": 0,
+      "save_pct": "0.868",
+      "gaa": "3.24"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "date_gmt": "2026-12-21T00:00:00.000Z",
+   "home": {
+    "abbr": "NYI",
+    "name": "New York Islanders",
+    "slug": "new-york-islanders",
+    "goalie": {
+     "name": "Ilya Sorokin",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 14,
+      "losses": 8,
+      "otl": 3,
+      "shutouts": 1,
+      "save_pct": "0.919",
+      "gaa": "2.41"
+     }
+    }
+   },
+   "away": {
+    "abbr": "NYR",
+    "name": "New York Rangers",
+    "slug": "new-york-rangers",
+    "goalie": {
+     "name": "Joonas Korpisalo",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 6,
+      "losses": 4,
+      "otl": 1,
+      "shutouts": 1,
+      "save_pct": "0.888",
+      "gaa": "3.36"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "date_gmt": "2026-12-21T00:00:00.000Z",
+   "home": {
+    "abbr": "NJD",
+    "name": "New Jersey Devils",
+    "slug": "new-jersey-devils",
+    "goalie": {
+     "name": "Connor Hellebuyck",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 16,
+      "losses": 2,
+      "otl": 0,
+      "shutouts": 1,
+      "save_pct": "0.913",
+      "gaa": "2.24"
+     }
+    }
+   },
+   "away": {
+    "abbr": "NSH",
+    "name": "Nashville Predators",
+    "slug": "nashville-predators",
+    "goalie": {
+     "name": "Justus Annunen",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 5,
+      "losses": 2,
+      "otl": 1,
+      "shutouts": 0,
+      "save_pct": "0.868",
+      "gaa": "3.89"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "20:00",
+   "date_gmt": "2026-12-21T01:00:00.000Z",
+   "home": {
+    "abbr": "COL",
+    "name": "Colorado Avalanche",
+    "slug": "colorado-avalanche",
+    "goalie": {
+     "name": "Scott Wedgewood",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 5,
+      "losses": 3,
+      "otl": 4,
+      "shutouts": 2,
+      "save_pct": "0.891",
+      "gaa": "3.0"
+     }
+    }
+   },
+   "away": {
+    "abbr": "SEA",
+    "name": "Seattle Kraken",
+    "slug": "seattle-kraken",
+    "goalie": {
+     "name": "Joey Daccord",
+     "status": "non_confirme",
+     "status_source": null,
+     "details": "",
+     "source_name": null,
+     "source_url": null,
+     "updated_at": null,
+     "stats": {
+      "wins": 6,
+      "losses": 8,
+      "otl": 2,
+      "shutouts": 0,
+      "save_pct": "0.874",
+      "gaa": "3.95"
+     }
+    }
+   }
   }
  ],
  "lineups": {
@@ -850,8 +899,8 @@
    "team": "Anaheim Ducks",
    "abbr": "ANA",
    "slug": "anaheim-ducks",
-   "source": "Last Game (2026-12-16)",
-   "source_updated_at": "2026-12-17T15:11:17.676Z",
+   "source": "Zach Cavanagh",
+   "source_updated_at": "2026-12-18T20:16:13.944Z",
    "forwards": [
     [
      {
@@ -913,13 +962,13 @@
     ],
     [
      {
-      "name": "Jeff Malott",
+      "name": "Nico Myatovic",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Malott (lower-body) has been placed on IR.",
-      "news_at": "2026-12-17T16:10:10.141-05:00"
+      "latest_news": "Myatovic is expected to draw back into the lineup vs. Minnesota on Friday.",
+      "news_at": "2026-12-18T14:55:06.059-05:00"
      },
      {
       "name": "Ryan Poehling",
@@ -1118,13 +1167,13 @@
       "news_at": "2026-11-19T20:48:26.552-05:00"
      },
      {
-      "name": "Tristan Luneau",
+      "name": "Nico Myatovic",
       "position": "sk5",
       "position_name": "Skater 5",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Luneau is listed as active for Thursday's game in New Jersey.",
-      "news_at": "2026-10-22T18:42:27.248-04:00"
+      "latest_news": "Myatovic is expected to draw back into the lineup vs. Minnesota on Friday.",
+      "news_at": "2026-12-18T14:55:06.059-05:00"
      }
     ]
    ],
@@ -1223,6 +1272,12 @@
      "injury_status": "out",
      "details": "Terry is out week-to-week with a lower-body injury.",
      "news_at": "2026-12-10T14:00:49.685-05:00"
+    },
+    {
+     "name": "Jeff Malott",
+     "injury_status": "ir",
+     "details": "Malott is considered week-to-week with a lower-body injury.",
+     "news_at": "2026-12-18T14:18:27.515-05:00"
     }
    ],
    "game_time_decisions": []
@@ -1231,47 +1286,18 @@
    "team": "Boston Bruins",
    "abbr": "BOS",
    "slug": "boston-bruins",
-   "source": "Scott McLaughlin",
-   "source_updated_at": "2026-12-17T16:13:37.039Z",
+   "source": "Jack Studley",
+   "source_updated_at": "2026-12-18T19:03:28.266Z",
    "forwards": [
     [
      {
-      "name": "Casey Mittelstadt",
+      "name": "Marat Khusnutdinov",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Mittelstadt (lower-body) will return vs. Detroit on Saturday.",
-      "news_at": "2026-12-05T11:56:16.712-05:00"
-     },
-     {
-      "name": "Pavel Zacha",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Zacha (upper-body) will play in Dallas on Tuesday.",
-      "news_at": "2026-10-20T12:50:57.029-04:00"
-     },
-     {
-      "name": "David Pastrnak",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": true,
-      "latest_news": "Pastrnak (lower-body) is on the ice for warmups and is expected to play Thursday.",
-      "news_at": "2026-12-17T18:34:12.109-05:00"
-     }
-    ],
-    [
-     {
-      "name": "JJ Peterka",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "The Bruins have acquired JJ Peterka from the Mammoth for the No.23 overall pick in 2026 and a 2028 first-round pick.",
-      "news_at": "2026-06-26T19:23:18.991-04:00"
+      "latest_news": "3-year, $11,850,000 contract with the Boston Bruins. Contract breakdown to be confirmed. Expires 2030 (UFA).",
+      "news_at": "2026-10-21T19:59:00.000-04:00"
      },
      {
       "name": "Fraser Minten",
@@ -1283,42 +1309,71 @@
       "news_at": "2026-09-08T19:59:00.000-04:00"
      },
      {
-      "name": "Marat Khusnutdinov",
+      "name": "David Pastrnak",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "3-year, $11,850,000 contract with the Boston Bruins. Contract breakdown to be confirmed. Expires 2030 (UFA).",
-      "news_at": "2026-10-21T19:59:00.000-04:00"
+      "latest_news": "Pastrnak (lower-body) is on the ice for warmups and is expected to play Thursday.",
+      "news_at": "2026-12-17T18:34:12.109-05:00"
      }
     ],
     [
      {
-      "name": "James Hagens",
+      "name": "Morgan Geekie",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Hagens (back) will return to the lineup on Sunday.",
-      "news_at": "2026-11-29T15:04:21.938-05:00"
+      "latest_news": "Geekie (personal) returned to Boston’s morning skate Tuesday and will rejoin their lineup vs. Detroit.",
+      "news_at": "2026-01-13T10:27:45.808-05:00"
      },
      {
-      "name": "Matthew Poitras",
+      "name": "Pavel Zacha",
       "position": "c",
       "position_name": "Center",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Poitras will draw back into the Bruins lineup on Wednesday.",
-      "news_at": "2026-11-18T19:10:45.426-05:00"
+      "latest_news": "Zacha (upper-body) will play in Dallas on Tuesday.",
+      "news_at": "2026-10-20T12:50:57.029-04:00"
      },
      {
-      "name": "Morgan Geekie",
+      "name": "James Hagens",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Geekie (personal) returned to Boston’s morning skate Tuesday and will rejoin their lineup vs. Detroit.",
-      "news_at": "2026-01-13T10:27:45.808-05:00"
+      "latest_news": "Hagens (back) will return to the lineup on Sunday.",
+      "news_at": "2026-11-29T15:04:21.938-05:00"
+     }
+    ],
+    [
+     {
+      "name": "Casey Mittelstadt",
+      "position": "lw",
+      "position_name": "Left Wing",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Mittelstadt (lower-body) will return vs. Detroit on Saturday.",
+      "news_at": "2026-12-05T11:56:16.712-05:00"
+     },
+     {
+      "name": "Ivan Ivan",
+      "position": "c",
+      "position_name": "Center",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Ivan has been recalled from Providence (AHL).",
+      "news_at": "2026-12-07T10:33:55.543-05:00"
+     },
+     {
+      "name": "JJ Peterka",
+      "position": "rw",
+      "position_name": "Right Wing",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "The Bruins have acquired JJ Peterka from the Mammoth for the No.23 overall pick in 2026 and a 2028 first-round pick.",
+      "news_at": "2026-06-26T19:23:18.991-04:00"
      }
     ],
     [
@@ -1332,13 +1387,13 @@
       "news_at": "2026-12-12T12:00:34.514-05:00"
      },
      {
-      "name": "Sean Kuraly",
+      "name": "Matthew Poitras",
       "position": "c",
       "position_name": "Center",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Kuraly is expected to draw back into the lineup vs. Los Angeles on Tuesday.",
-      "news_at": "2026-11-16T12:33:54.403-05:00"
+      "latest_news": "Poitras will draw back into the Bruins lineup on Wednesday.",
+      "news_at": "2026-11-18T19:10:45.426-05:00"
      },
      {
       "name": "Mark Kastelic",
@@ -1367,29 +1422,9 @@
       "position": "rd",
       "position_name": "Right Defense",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "McAvoy has served all six games of his suspension and will make his season debut vs. San Jose on Tuesday.",
-      "news_at": "2026-10-12T16:11:27.746-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Mason Lohrei",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Lohrei will draw back into the lineup vs. Los Angeles on Tuesday.",
-      "news_at": "2026-11-17T11:19:36.286-05:00"
-     },
-     {
-      "name": "Will Borgen",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Borgen (illness) will return to the lineup on Saturday.",
-      "news_at": "2026-12-12T12:01:32.107-05:00"
+      "game_time_decision": true,
+      "latest_news": "McAvoy (undisclosed) will be a game-time decision in New Jersey on Saturday.",
+      "news_at": "2026-12-18T12:27:20.937-05:00"
      }
     ],
     [
@@ -1410,6 +1445,26 @@
       "game_time_decision": false,
       "latest_news": "Clifton will draw into the Bruins lineup on Saturday.",
       "news_at": "2026-11-14T10:37:19.772-05:00"
+     }
+    ],
+    [
+     {
+      "name": "Jordan Harris",
+      "position": "ld",
+      "position_name": "Left Defense",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Harris has been recalled from Providence (AHL).",
+      "news_at": "2026-12-12T17:27:36.499-05:00"
+     },
+     {
+      "name": "Mason Lohrei",
+      "position": "rd",
+      "position_name": "Right Defense",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Lohrei will draw back into the lineup vs. Los Angeles on Tuesday.",
+      "news_at": "2026-11-17T11:19:36.286-05:00"
      }
     ]
    ],
@@ -1447,7 +1502,7 @@
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
-      "game_time_decision": true,
+      "game_time_decision": false,
       "latest_news": "Pastrnak (lower-body) is on the ice for warmups and is expected to play Thursday.",
       "news_at": "2026-12-17T18:34:12.109-05:00"
      },
@@ -1456,9 +1511,9 @@
       "position": "sk5",
       "position_name": "Skater 5",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "McAvoy has served all six games of his suspension and will make his season debut vs. San Jose on Tuesday.",
-      "news_at": "2026-10-12T16:11:27.746-04:00"
+      "game_time_decision": true,
+      "latest_news": "McAvoy (undisclosed) will be a game-time decision in New Jersey on Saturday.",
+      "news_at": "2026-12-18T12:27:20.937-05:00"
      }
     ],
     [
@@ -1512,60 +1567,22 @@
    "penaltykill": [
     [
      {
-      "name": "Tanner Jeannot",
+      "name": "Pavel Zacha",
       "position": "sk1",
       "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jeannot (illness) will return to the lineup on Saturday.",
-      "news_at": "2026-12-12T12:00:34.514-05:00"
-     },
-     {
-      "name": "Pavel Zacha",
-      "position": "sk2",
-      "position_name": "Skater 2",
       "injury_status": null,
       "game_time_decision": false,
       "latest_news": "Zacha (upper-body) will play in Dallas on Tuesday.",
       "news_at": "2026-10-20T12:50:57.029-04:00"
      },
      {
-      "name": "Will Borgen",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Borgen (illness) will return to the lineup on Saturday.",
-      "news_at": "2026-12-12T12:01:32.107-05:00"
-     },
-     {
-      "name": "Charlie McAvoy",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "McAvoy has served all six games of his suspension and will make his season debut vs. San Jose on Tuesday.",
-      "news_at": "2026-10-12T16:11:27.746-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Sean Kuraly",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Kuraly is expected to draw back into the lineup vs. Los Angeles on Tuesday.",
-      "news_at": "2026-11-16T12:33:54.403-05:00"
-     },
-     {
-      "name": "Mark Kastelic",
+      "name": "Tanner Jeannot",
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Kastelic (upper-body) is out for the remainder of the 2024-25 season.",
-      "news_at": "2025-04-10T11:16:31.740-04:00"
+      "latest_news": "Jeannot (illness) will return to the lineup on Saturday.",
+      "news_at": "2026-12-12T12:00:34.514-05:00"
      },
      {
       "name": "Jonathan Aspirot",
@@ -1575,6 +1592,44 @@
       "game_time_decision": false,
       "latest_news": "Aspirot will be a healthy scratch vs. Pittsburgh on Thursday.",
       "news_at": "2026-11-05T17:55:21.507-05:00"
+     },
+     {
+      "name": "Charlie McAvoy",
+      "position": "sk4",
+      "position_name": "Skater 4",
+      "injury_status": null,
+      "game_time_decision": true,
+      "latest_news": "McAvoy (undisclosed) will be a game-time decision in New Jersey on Saturday.",
+      "news_at": "2026-12-18T12:27:20.937-05:00"
+     }
+    ],
+    [
+     {
+      "name": "Mark Kastelic",
+      "position": "sk1",
+      "position_name": "Skater 1",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Kastelic (upper-body) is out for the remainder of the 2024-25 season.",
+      "news_at": "2025-04-10T11:16:31.740-04:00"
+     },
+     {
+      "name": "Marat Khusnutdinov",
+      "position": "sk2",
+      "position_name": "Skater 2",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "3-year, $11,850,000 contract with the Boston Bruins. Contract breakdown to be confirmed. Expires 2030 (UFA).",
+      "news_at": "2026-10-21T19:59:00.000-04:00"
+     },
+     {
+      "name": "Jordan Harris",
+      "position": "sk3",
+      "position_name": "Skater 3",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Harris has been recalled from Providence (AHL).",
+      "news_at": "2026-12-12T17:27:36.499-05:00"
      },
      {
       "name": "Connor Clifton",
@@ -1600,12 +1655,6 @@
      "news_at": "2026-12-01T14:36:46.280-05:00"
     },
     {
-     "name": "David Pastrnak",
-     "injury_status": "ir",
-     "details": "Pastrnak (lower-body) is on the ice for warmups and is expected to play Thursday.",
-     "news_at": "2026-12-17T18:34:12.109-05:00"
-    },
-    {
      "name": "Nikita Zadorov",
      "injury_status": "ir",
      "details": "Zadorov (right forearm fracture) underwent surgery and will be re-evaluated in two months.",
@@ -1616,10 +1665,16 @@
      "injury_status": "dtd",
      "details": "Lindholm (undisclosed) is out week-to-week.",
      "news_at": "2026-12-15T11:23:30.511-05:00"
+    },
+    {
+     "name": "Will Borgen",
+     "injury_status": "dtd",
+     "details": "Borgen (undisclosed) is out vs. New Jersey on Saturday.",
+     "news_at": "2026-12-18T12:27:47.633-05:00"
     }
    ],
    "game_time_decisions": [
-    "David Pastrnak"
+    "Charlie McAvoy"
    ]
   },
   "buffalo-sabres": {
@@ -1627,7 +1682,7 @@
    "abbr": "BUF",
    "slug": "buffalo-sabres",
    "source": "Paul Hamilton",
-   "source_updated_at": "2026-12-17T16:36:42.717Z",
+   "source_updated_at": "2026-12-19T04:55:53.355Z",
    "forwards": [
     [
      {
@@ -1664,9 +1719,9 @@
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Zucker (sports hernia) will make his season debut vs. Philadelphia on Wednesday.",
-      "news_at": "2026-10-21T10:54:19.732-04:00"
+      "game_time_decision": true,
+      "latest_news": "Zucker (upper-body) left Friday’s game vs. Montreal and did not return.",
+      "news_at": "2026-12-18T23:58:13.035-05:00"
      },
      {
       "name": "Jiri Kulich",
@@ -1694,8 +1749,8 @@
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Krebs (personal) missed Buffalo's practice on Thursday.",
-      "news_at": "2026-12-17T13:55:45.508-05:00"
+      "latest_news": "Krebs (personal) returned to morning skate on Friday and is expected to suit up vs. Montreal.",
+      "news_at": "2026-12-18T10:33:31.017-05:00"
      },
      {
       "name": "Josh Norris",
@@ -1803,8 +1858,8 @@
       "position_name": "Right Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Crevier will be back in the Sabres lineup on Sunday.",
-      "news_at": "2026-11-22T16:42:35.407-05:00"
+      "latest_news": "Crevier will be a healthy scratch on Friday.",
+      "news_at": "2026-12-18T19:16:53.320-05:00"
      }
     ]
    ],
@@ -1862,9 +1917,9 @@
       "position": "sk1",
       "position_name": "Skater 1",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Zucker (sports hernia) will make his season debut vs. Philadelphia on Wednesday.",
-      "news_at": "2026-10-21T10:54:19.732-04:00"
+      "game_time_decision": true,
+      "latest_news": "Zucker (upper-body) left Friday’s game vs. Montreal and did not return.",
+      "news_at": "2026-12-18T23:58:13.035-05:00"
      },
      {
       "name": "Konsta Helenius",
@@ -2001,20 +2056,28 @@
      "news_at": "2026-12-04T20:33:34.574-05:00"
     },
     {
+     "name": "Jason Zucker",
+     "injury_status": "dtd",
+     "details": "Zucker (upper-body) left Friday’s game vs. Montreal and did not return.",
+     "news_at": "2026-12-18T23:58:13.035-05:00"
+    },
+    {
      "name": "Noah Ostlund",
      "injury_status": "dtd",
      "details": "Ostlund (undisclosed) is expected to miss at least a month.",
      "news_at": "2026-11-28T11:44:37.488-05:00"
     }
    ],
-   "game_time_decisions": []
+   "game_time_decisions": [
+    "Jason Zucker"
+   ]
   },
   "calgary-flames": {
    "team": "Calgary Flames",
    "abbr": "CGY",
    "slug": "calgary-flames",
-   "source": "Derek Wills",
-   "source_updated_at": "2026-12-17T17:21:30.025Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T16:30:51.234Z",
    "forwards": [
     [
      {
@@ -2190,8 +2253,8 @@
       "position_name": "Right Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Parekh will draw back into Calgary's lineup on Long Island on Saturday.",
-      "news_at": "2026-03-14T19:04:37.346-04:00"
+      "latest_news": "Parekh is out vs. Florida on Saturday with an upper-body injury.",
+      "news_at": "2026-12-18T14:07:25.638-05:00"
      }
     ]
    ],
@@ -2239,8 +2302,8 @@
       "position_name": "Skater 5",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Parekh will draw back into Calgary's lineup on Long Island on Saturday.",
-      "news_at": "2026-03-14T19:04:37.346-04:00"
+      "latest_news": "Parekh is out vs. Florida on Saturday with an upper-body injury.",
+      "news_at": "2026-12-18T14:07:25.638-05:00"
      }
     ],
     [
@@ -2396,380 +2459,12 @@
    ],
    "game_time_decisions": []
   },
-  "carolina-hurricanes": {
-   "team": "Carolina Hurricanes",
-   "abbr": "CAR",
-   "slug": "carolina-hurricanes",
-   "source": "Walt Ruff",
-   "source_updated_at": "2026-12-17T21:05:14.594Z",
-   "forwards": [
-    [
-     {
-      "name": "William Carrier",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Carrier (undisclosed) will play vs. the Islanders on Friday.",
-      "news_at": "2026-12-11T11:20:31.863-05:00"
-     },
-     {
-      "name": "Sebastian Aho",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Aho (rest) is not expected to play on Monday.",
-      "news_at": "2026-04-13T12:02:51.242-04:00"
-     },
-     {
-      "name": "Andrei Svechnikov",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Svechnikov (lower-body) will return vs. New York on Tuesday.",
-      "news_at": "2026-12-08T16:48:14.688-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Taylor Hall",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Hall (undisclosed) will be a game-time decision vs. Columbus on Thursday.",
-      "news_at": "2026-12-03T11:22:19.410-05:00"
-     },
-     {
-      "name": "Logan Stankoven",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stankoven (lower-body) will return vs. Columbus on Thursday.",
-      "news_at": "2026-12-03T11:34:59.539-05:00"
-     },
-     {
-      "name": "Jackson Blake",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Blake (rest) is expected to be back in the Hurricanes' lineup on Monday.",
-      "news_at": "2026-04-13T11:58:44.534-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Nikolaj Ehlers",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Ehlers (lower-body) will return to the Hurricanes' lineup on Sunday.",
-      "news_at": "2026-12-13T11:19:19.283-05:00"
-     },
-     {
-      "name": "Jordan Staal",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Staal (calf) has been activated from IR and will play Saturday vs. Seattle.",
-      "news_at": "2026-11-14T09:09:16.572-05:00"
-     },
-     {
-      "name": "Seth Jarvis",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jarvis (shoulder) will make his season debut on Thursday.",
-      "news_at": "2026-10-22T20:38:15.163-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Eric Robinson",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Robinson is expected to draw back into the lineup in Columbus on Tuesday.",
-      "news_at": "2026-12-15T12:49:41.530-05:00"
-     },
-     {
-      "name": "Mark Jankowski",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jankowski (lower-body) is on the ice for warmups and will play Tuesday vs. Boston.",
-      "news_at": "2026-10-27T19:34:32.158-04:00"
-     },
-     {
-      "name": "Jordan Martinook",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Martinook will draw back into the Hurricanes lineup on Saturday.",
-      "news_at": "2026-04-11T16:58:38.960-04:00"
-     }
-    ]
-   ],
-   "defense": [
-    [
-     {
-      "name": "Jaccob Slavin",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Slavin (rest) is not expected to play on Monday.",
-      "news_at": "2026-04-13T12:03:39.232-04:00"
-     },
-     {
-      "name": "Jalen Chatfield",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Chatfield (lower-body) is expected to be back in the Hurricanes' lineup on Monday.",
-      "news_at": "2026-04-13T11:59:52.418-04:00"
-     }
-    ],
-    [
-     {
-      "name": "K'Andre Miller",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Miller (illness) will return vs. Ottawa on Saturday.",
-      "news_at": "2026-11-28T11:15:23.269-05:00"
-     },
-     {
-      "name": "Sean Walker",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Walker (rest) will not play on Long Island on Tuesday.",
-      "news_at": "2026-04-14T18:39:57.832-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Shayne Gostisbehere",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Gostisbehere (rest) is not expected to play on Monday.",
-      "news_at": "2026-04-13T12:03:51.887-04:00"
-     },
-     {
-      "name": "Alexander Nikishin",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Nikishin will be back in the Hurricanes lineup on Saturday.",
-      "news_at": "2026-11-14T11:02:00.756-05:00"
-     }
-    ]
-   ],
-   "powerplay": [
-    [
-     {
-      "name": "Andrei Svechnikov",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Svechnikov (lower-body) will return vs. New York on Tuesday.",
-      "news_at": "2026-12-08T16:48:14.688-05:00"
-     },
-     {
-      "name": "Sebastian Aho",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Aho (rest) is not expected to play on Monday.",
-      "news_at": "2026-04-13T12:02:51.242-04:00"
-     },
-     {
-      "name": "Jackson Blake",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Blake (rest) is expected to be back in the Hurricanes' lineup on Monday.",
-      "news_at": "2026-04-13T11:58:44.534-04:00"
-     },
-     {
-      "name": "Nikolaj Ehlers",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Ehlers (lower-body) will return to the Hurricanes' lineup on Sunday.",
-      "news_at": "2026-12-13T11:19:19.283-05:00"
-     },
-     {
-      "name": "Shayne Gostisbehere",
-      "position": "sk5",
-      "position_name": "Skater 5",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Gostisbehere (rest) is not expected to play on Monday.",
-      "news_at": "2026-04-13T12:03:51.887-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Taylor Hall",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Hall (undisclosed) will be a game-time decision vs. Columbus on Thursday.",
-      "news_at": "2026-12-03T11:22:19.410-05:00"
-     },
-     {
-      "name": "Mark Jankowski",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jankowski (lower-body) is on the ice for warmups and will play Tuesday vs. Boston.",
-      "news_at": "2026-10-27T19:34:32.158-04:00"
-     },
-     {
-      "name": "Seth Jarvis",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jarvis (shoulder) will make his season debut on Thursday.",
-      "news_at": "2026-10-22T20:38:15.163-04:00"
-     },
-     {
-      "name": "Alexander Nikishin",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Nikishin will be back in the Hurricanes lineup on Saturday.",
-      "news_at": "2026-11-14T11:02:00.756-05:00"
-     },
-     {
-      "name": "Logan Stankoven",
-      "position": "sk5",
-      "position_name": "Skater 5",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stankoven (lower-body) will return vs. Columbus on Thursday.",
-      "news_at": "2026-12-03T11:34:59.539-05:00"
-     }
-    ]
-   ],
-   "penaltykill": [
-    [
-     {
-      "name": "Jordan Staal",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Staal (calf) has been activated from IR and will play Saturday vs. Seattle.",
-      "news_at": "2026-11-14T09:09:16.572-05:00"
-     },
-     {
-      "name": "Jordan Martinook",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Martinook will draw back into the Hurricanes lineup on Saturday.",
-      "news_at": "2026-04-11T16:58:38.960-04:00"
-     },
-     {
-      "name": "Jaccob Slavin",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Slavin (rest) is not expected to play on Monday.",
-      "news_at": "2026-04-13T12:03:39.232-04:00"
-     },
-     {
-      "name": "Jalen Chatfield",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Chatfield (lower-body) is expected to be back in the Hurricanes' lineup on Monday.",
-      "news_at": "2026-04-13T11:59:52.418-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Mark Jankowski",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jankowski (lower-body) is on the ice for warmups and will play Tuesday vs. Boston.",
-      "news_at": "2026-10-27T19:34:32.158-04:00"
-     },
-     {
-      "name": "Seth Jarvis",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Jarvis (shoulder) will make his season debut on Thursday.",
-      "news_at": "2026-10-22T20:38:15.163-04:00"
-     },
-     {
-      "name": "K'Andre Miller",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Miller (illness) will return vs. Ottawa on Saturday.",
-      "news_at": "2026-11-28T11:15:23.269-05:00"
-     },
-     {
-      "name": "Sean Walker",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Walker (rest) will not play on Long Island on Tuesday.",
-      "news_at": "2026-04-14T18:39:57.832-04:00"
-     }
-    ]
-   ],
-   "goalies": [
-    "Pyotr Kochetkov",
-    "Brandon Bussi"
-   ],
-   "scratches": [],
-   "injured_reserve": [],
-   "game_time_decisions": []
-  },
   "chicago-blackhawks": {
    "team": "Chicago Blackhawks",
    "abbr": "CHI",
    "slug": "chicago-blackhawks",
-   "source": "Ben Pope",
-   "source_updated_at": "2026-12-16T15:41:15.128Z",
+   "source": "Scott Powers",
+   "source_updated_at": "2026-12-18T17:39:07.412Z",
    "forwards": [
     [
      {
@@ -2849,13 +2544,13 @@
       "news_at": "2026-12-10T11:47:20.532-05:00"
      },
      {
-      "name": "Dillon Boucher",
+      "name": "Teuvo Teravainen",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Boucher will draw back into the lineup in Winnipeg on Thursday.",
-      "news_at": "2026-12-10T11:43:32.023-05:00"
+      "latest_news": "Teravainen will be back in the Blackhawks lineup on Saturday.",
+      "news_at": "2026-11-14T15:13:57.323-05:00"
      }
     ],
     [
@@ -2911,13 +2606,13 @@
     ],
     [
      {
-      "name": "Bowen Byram",
+      "name": "Wyatt Kaiser",
       "position": "ld",
       "position_name": "Left Defense",
       "injury_status": null,
-      "game_time_decision": true,
-      "latest_news": "Byram (upper-body) has a high chance to return vs. Ottawa in Germany on Friday.",
-      "news_at": "2026-12-16T10:08:41.829-05:00"
+      "game_time_decision": false,
+      "latest_news": "Kaiser (suspension) will return to the lineup on Sunday.",
+      "news_at": "2026-11-29T12:34:32.192-05:00"
      },
      {
       "name": "Ian Cole",
@@ -2931,13 +2626,13 @@
     ],
     [
      {
-      "name": "Wyatt Kaiser",
+      "name": "Ethan Del Mastro",
       "position": "ld",
       "position_name": "Left Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Kaiser (suspension) will return to the lineup on Sunday.",
-      "news_at": "2026-11-29T12:34:32.192-05:00"
+      "latest_news": "Del Mastro is expected to draw into the lineup on Sunday.",
+      "news_at": "2026-12-06T10:55:31.229-05:00"
      },
      {
       "name": "Artyom Levshunov",
@@ -2980,13 +2675,13 @@
       "news_at": "2026-05-21T19:59:00.000-04:00"
      },
      {
-      "name": "Bowen Byram",
+      "name": "Sam Rinzel",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
-      "game_time_decision": true,
-      "latest_news": "Byram (upper-body) has a high chance to return vs. Ottawa in Germany on Friday.",
-      "news_at": "2026-12-16T10:08:41.829-05:00"
+      "game_time_decision": false,
+      "latest_news": "Rinzel will draw back into Chicago's lineup vs. St. Louis on Tuesday.",
+      "news_at": "2026-10-06T11:46:42.383-04:00"
      },
      {
       "name": "Anton Frondell",
@@ -3027,22 +2722,22 @@
       "news_at": "2026-12-10T11:47:20.532-05:00"
      },
      {
-      "name": "Sam Rinzel",
+      "name": "Artyom Levshunov",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Rinzel will draw back into Chicago's lineup vs. St. Louis on Tuesday.",
-      "news_at": "2026-10-06T11:46:42.383-04:00"
+      "latest_news": "Levshunov is expected to draw back into the lineup on Saturday.",
+      "news_at": "2026-12-12T10:50:06.222-05:00"
      },
      {
-      "name": "Artyom Levshunov",
+      "name": "Teuvo Teravainen",
       "position": "sk5",
       "position_name": "Skater 5",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Levshunov is expected to draw back into the lineup on Saturday.",
-      "news_at": "2026-12-12T10:50:06.222-05:00"
+      "latest_news": "Teravainen will be back in the Blackhawks lineup on Saturday.",
+      "news_at": "2026-11-14T15:13:57.323-05:00"
      }
     ]
    ],
@@ -3105,22 +2800,22 @@
       "news_at": "2026-11-29T12:33:33.977-05:00"
      },
      {
-      "name": "Ian Cole",
+      "name": "Ethan Del Mastro",
       "position": "sk3",
       "position_name": "Skater 3",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "1-year, $4,000,000 contract with the Chicago Blackhawks. $150K at 20,30,40,50 GP\r\n$100K at 60GP\r\n50K at 70GP. Expires 2027 (UFA).",
-      "news_at": "2026-07-01T19:59:00.000-04:00"
+      "latest_news": "Del Mastro is expected to draw into the lineup on Sunday.",
+      "news_at": "2026-12-06T10:55:31.229-05:00"
      },
      {
-      "name": "Artyom Levshunov",
+      "name": "Ian Cole",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Levshunov is expected to draw back into the lineup on Saturday.",
-      "news_at": "2026-12-12T10:50:06.222-05:00"
+      "latest_news": "1-year, $4,000,000 contract with the Chicago Blackhawks. $150K at 20,30,40,50 GP\r\n$100K at 60GP\r\n50K at 70GP. Expires 2027 (UFA).",
+      "news_at": "2026-07-01T19:59:00.000-04:00"
      }
     ]
    ],
@@ -3133,8 +2828,8 @@
     {
      "name": "Bowen Byram",
      "injury_status": "ir",
-     "details": "Byram (upper-body) has a high chance to return vs. Ottawa in Germany on Friday.",
-     "news_at": "2026-12-16T10:08:41.829-05:00"
+     "details": "Byram (upper-body) will not play on Friday, the Blackhawks are hopeful he will play Sunday.",
+     "news_at": "2026-12-18T07:46:14.855-05:00"
     },
     {
      "name": "Connor Bedard",
@@ -3145,20 +2840,18 @@
     {
      "name": "Patrick Kane",
      "injury_status": "out",
-     "details": "Kane (lower body) will remain out on Saturday.",
-     "news_at": "2026-12-12T11:43:29.936-05:00"
+     "details": "Kane (lower-body) will remain out on Friday, the Blackhawks are hopeful he'll play on Sunday.",
+     "news_at": "2026-12-18T07:47:04.756-05:00"
     }
    ],
-   "game_time_decisions": [
-    "Bowen Byram"
-   ]
+   "game_time_decisions": []
   },
   "colorado-avalanche": {
    "team": "Colorado Avalanche",
    "abbr": "COL",
    "slug": "colorado-avalanche",
-   "source": "Last Game (2026-12-16)",
-   "source_updated_at": "2026-12-17T15:07:54.615Z",
+   "source": "Evan Rawal",
+   "source_updated_at": "2026-12-19T01:44:10.598Z",
    "forwards": [
     [
      {
@@ -3238,24 +2931,24 @@
       "news_at": "2026-12-10T14:22:14.841-05:00"
      },
      {
-      "name": "Parker Kelly",
+      "name": "Fabian Lysell",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Kelly (illness) will play on Tuesday vs. Vancouver after missing Colorado's practice on Monday.",
-      "news_at": "2025-12-02T13:21:09.295-05:00"
+      "latest_news": "Lysell is expected to make his Avalanche debut on Friday vs. Carolina.",
+      "news_at": "2026-12-18T14:43:02.364-05:00"
      }
     ],
     [
      {
-      "name": "Matthew DiMarsico",
+      "name": "Zachary L'Heureux",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "DiMarsico has been assigned to the Colorado Eagles (AHL).",
-      "news_at": "2026-12-17T13:44:00.656-05:00"
+      "latest_news": "L'Heureux (upper-body) will return vs. Utah on Monday.",
+      "news_at": "2026-12-14T13:19:16.251-05:00"
      },
      {
       "name": "Nicolas Roy",
@@ -3267,13 +2960,13 @@
       "news_at": "2026-10-28T13:25:55.129-04:00"
      },
      {
-      "name": "Zachary L'Heureux",
+      "name": "Parker Kelly",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "L'Heureux (upper-body) will return vs. Utah on Monday.",
-      "news_at": "2026-12-14T13:19:16.251-05:00"
+      "latest_news": "Kelly (illness) will play on Tuesday vs. Vancouver after missing Colorado's practice on Monday.",
+      "news_at": "2025-12-02T13:21:09.295-05:00"
      }
     ]
    ],
@@ -3320,13 +3013,13 @@
     ],
     [
      {
-      "name": "Noah Juulsen",
+      "name": "Mike Reilly",
       "position": "ld",
       "position_name": "Left Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Juulsen will be back in the Avalanche lineup on Wednesday.",
-      "news_at": "2026-12-16T20:55:16.152-05:00"
+      "latest_news": "Reilly is expected to draw back into the lineup vs. Carolina on Friday.",
+      "news_at": "2026-12-18T14:44:09.256-05:00"
      },
      {
       "name": "Brent Burns",
@@ -3351,40 +3044,40 @@
       "news_at": "2026-04-16T21:37:12.125-04:00"
      },
      {
-      "name": "Nazem Kadri",
+      "name": "Nicolas Roy",
       "position": "sk2",
       "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Kadri (finger) is expected to be ready for Game 1 vs. Los Angeles.",
-      "news_at": "2026-04-17T10:04:29.544-04:00"
-     },
-     {
-      "name": "Nicolas Roy",
-      "position": "sk3",
-      "position_name": "Skater 3",
       "injury_status": null,
       "game_time_decision": false,
       "latest_news": "Roy (lower-body) will return vs. New Jersey on Wednesday.",
       "news_at": "2026-10-28T13:25:55.129-04:00"
      },
      {
-      "name": "Cale Makar",
+      "name": "Nazem Kadri",
+      "position": "sk3",
+      "position_name": "Skater 3",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Kadri (finger) is expected to be ready for Game 1 vs. Los Angeles.",
+      "news_at": "2026-04-17T10:04:29.544-04:00"
+     },
+     {
+      "name": "Martin Necas",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Makar (lower-body) will return vs. Montreal on Wednesday.",
-      "news_at": "2026-11-25T13:05:13.119-05:00"
+      "latest_news": "Necas (lower-body) will return in New York on Saturday.",
+      "news_at": "2026-12-05T16:53:59.021-05:00"
      },
      {
-      "name": "Martin Necas",
+      "name": "Cale Makar",
       "position": "sk5",
       "position_name": "Skater 5",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Necas (lower-body) will return in New York on Saturday.",
-      "news_at": "2026-12-05T16:53:59.021-05:00"
+      "latest_news": "Makar (lower-body) will return vs. Montreal on Wednesday.",
+      "news_at": "2026-11-25T13:05:13.119-05:00"
      }
     ],
     [
@@ -3522,8 +3215,8 @@
     {
      "name": "Josh Manson",
      "injury_status": "ir",
-     "details": "Manson (ankle) has been placed on LTIR.",
-     "news_at": "2026-11-09T17:40:43.352-05:00"
+     "details": "Manson (ankle) was a full participant in Friday's morning skate.",
+     "news_at": "2026-12-18T12:51:12.407-05:00"
     },
     {
      "name": "Nathan MacKinnon",
@@ -3534,8 +3227,8 @@
     {
      "name": "Mackenzie Blackwood",
      "injury_status": "out",
-     "details": "Blackwood (lower-body) is expected to miss at least a week.",
-     "news_at": "2026-12-05T16:55:07.060-05:00"
+     "details": "Blackwood (ankle) is considered week-to-week.",
+     "news_at": "2026-12-18T13:41:06.500-05:00"
     },
     {
      "name": "Logan O'Connor",
@@ -3550,8 +3243,8 @@
    "team": "Columbus Blue Jackets",
    "abbr": "CBJ",
    "slug": "columbus-blue-jackets",
-   "source": "Mark Scheig",
-   "source_updated_at": "2026-12-17T23:45:39.696Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T21:10:05.278Z",
    "forwards": [
     [
      {
@@ -3925,8 +3618,8 @@
    "team": "Dallas Stars",
    "abbr": "DAL",
    "slug": "dallas-stars",
-   "source": "Mike Heika",
-   "source_updated_at": "2026-12-17T19:20:28.125Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T21:10:49.914Z",
    "forwards": [
     [
      {
@@ -4166,13 +3859,13 @@
       "news_at": "2026-07-03T19:59:00.000-04:00"
      },
      {
-      "name": "Sam Steel",
+      "name": "Justin Hryckowian",
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Steel (personal) is expected to draw back into the lineup vs. San Jose on Saturday.",
-      "news_at": "2026-11-07T11:39:21.607-05:00"
+      "latest_news": "Hryckowian (maintenance) missed practice on Monday.",
+      "news_at": "2026-11-30T13:28:59.826-05:00"
      },
      {
       "name": "Tyler Seguin",
@@ -4318,8 +4011,8 @@
    "team": "Detroit Red Wings",
    "abbr": "DET",
    "slug": "detroit-red-wings",
-   "source": "Last Game (2026-12-15)",
-   "source_updated_at": "2026-12-16T16:22:28.242Z",
+   "source": "@DetroitRedWings",
+   "source_updated_at": "2026-12-18T23:59:13.509Z",
    "forwards": [
     [
      {
@@ -4381,35 +4074,6 @@
     ],
     [
      {
-      "name": "Marco Kasper",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Kasper (upper-body) has been activated from IR and will return in St. Louis.",
-      "news_at": "2026-11-10T12:13:20.641-05:00"
-     },
-     {
-      "name": "Nate Danielson",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Danielson will draw back into the lineup in Boston on Saturday.",
-      "news_at": "2026-12-05T12:32:47.211-05:00"
-     },
-     {
-      "name": "Carter Mazur",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Mazur will enter the lineup on Saturday.",
-      "news_at": "2026-12-12T18:44:35.718-05:00"
-     }
-    ],
-    [
-     {
       "name": "J.T. Compher",
       "position": "lw",
       "position_name": "Left Wing",
@@ -4435,6 +4099,35 @@
       "game_time_decision": false,
       "latest_news": "Detroit has acquired Keegan Kolesar from Vegas for a 2027 7th round pick and a 2029 3rd round pick.",
       "news_at": "2026-07-01T17:19:01.295-04:00"
+     }
+    ],
+    [
+     {
+      "name": "Michael Rasmussen",
+      "position": "lw",
+      "position_name": "Left Wing",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Rasmussen (lower-body) will be back in the Red WIngs lineup on Friday.",
+      "news_at": "2026-12-18T19:01:03.290-05:00"
+     },
+     {
+      "name": "Marco Kasper",
+      "position": "c",
+      "position_name": "Center",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Kasper (upper-body) has been activated from IR and will return in St. Louis.",
+      "news_at": "2026-11-10T12:13:20.641-05:00"
+     },
+     {
+      "name": "Carter Mazur",
+      "position": "rw",
+      "position_name": "Right Wing",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Mazur will enter the lineup on Saturday.",
+      "news_at": "2026-12-12T18:44:35.718-05:00"
      }
     ]
    ],
@@ -4490,13 +4183,13 @@
       "news_at": "2026-10-01T12:14:41.791-04:00"
      },
      {
-      "name": "William Wallinder",
+      "name": "Anton Johansson",
       "position": "rd",
       "position_name": "Right Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Wallinder will be back in the Red Wings lineup on Tuesday.",
-      "news_at": "2026-12-15T19:24:19.201-05:00"
+      "latest_news": "Johansson will draw back into the Red Wings lineup on Friday.",
+      "news_at": "2026-12-18T19:00:36.201-05:00"
      }
     ]
    ],
@@ -4512,13 +4205,13 @@
       "news_at": "2026-07-01T19:59:00.000-04:00"
      },
      {
-      "name": "Emmitt Finnie",
+      "name": "Andrew Copp",
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "3-year, $2,665,001 contract with the Detroit Red Wings. Expires 2027 (RFA).",
-      "news_at": "2024-03-27T19:59:00.000-04:00"
+      "latest_news": "Copp (lower-body) took full part in warmups and is expected to return to the lineup on Thursday.",
+      "news_at": "2026-03-19T18:43:29.231-04:00"
      },
      {
       "name": "Lucas Raymond",
@@ -4550,13 +4243,13 @@
     ],
     [
      {
-      "name": "Marco Kasper",
+      "name": "Emmitt Finnie",
       "position": "sk1",
       "position_name": "Skater 1",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Kasper (upper-body) has been activated from IR and will return in St. Louis.",
-      "news_at": "2026-11-10T12:13:20.641-05:00"
+      "latest_news": "3-year, $2,665,001 contract with the Detroit Red Wings. Expires 2027 (RFA).",
+      "news_at": "2024-03-27T19:59:00.000-04:00"
      },
      {
       "name": "J.T. Compher",
@@ -4568,13 +4261,13 @@
       "news_at": "2026-10-22T14:43:43.816-04:00"
      },
      {
-      "name": "Andrew Copp",
+      "name": "Marco Kasper",
       "position": "sk3",
       "position_name": "Skater 3",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Copp (lower-body) took full part in warmups and is expected to return to the lineup on Thursday.",
-      "news_at": "2026-03-19T18:43:29.231-04:00"
+      "latest_news": "Kasper (upper-body) has been activated from IR and will return in St. Louis.",
+      "news_at": "2026-11-10T12:13:20.641-05:00"
      },
      {
       "name": "Kirby Dach",
@@ -4675,8 +4368,8 @@
     ]
    ],
    "goalies": [
-    "Daniil Tarasov",
-    "Michal Postava"
+    "John Gibson",
+    "Daniil Tarasov"
    ],
    "scratches": [],
    "injured_reserve": [
@@ -4685,18 +4378,6 @@
      "injury_status": "out",
      "details": "Appleton (undisclosed) will be out vs. Calgary on Tuesday.",
      "news_at": "2026-12-01T11:15:37.611-05:00"
-    },
-    {
-     "name": "Michael Rasmussen",
-     "injury_status": "out",
-     "details": "Rasmussen (lower-body) is out vs. Boston on Saturday and considered day-to-day.",
-     "news_at": "2026-12-04T12:23:14.259-05:00"
-    },
-    {
-     "name": "John Gibson",
-     "injury_status": "dtd",
-     "details": "Gibson is day-to-day with an undisclosed injury.",
-     "news_at": "2026-12-15T17:20:56.356-05:00"
     }
    ],
    "game_time_decisions": []
@@ -4705,8 +4386,8 @@
    "team": "Edmonton Oilers",
    "abbr": "EDM",
    "slug": "edmonton-oilers",
-   "source": "Bob Stauffer",
-   "source_updated_at": "2026-12-16T17:17:10.444Z",
+   "source": "DFO Projections",
+   "source_updated_at": "2026-12-18T18:30:31.134Z",
    "forwards": [
     [
      {
@@ -4797,13 +4478,13 @@
     ],
     [
      {
-      "name": "Max Jones",
+      "name": "Justin Brazeau",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Jones is expected to draw into the lineup on Saturday.",
-      "news_at": "2026-12-12T11:30:00.664-05:00"
+      "latest_news": "Brazeau is expected to make his Oilers' debut vs. Utah on Saturday.",
+      "news_at": "2026-12-18T13:29:45.208-05:00"
      },
      {
       "name": "Owen Michaels",
@@ -4819,7 +4500,7 @@
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
-      "game_time_decision": true,
+      "game_time_decision": false,
       "latest_news": "Savoie will make his season debut vs. Dallas on Thursday.",
       "news_at": "2026-12-17T13:13:54.783-05:00"
      }
@@ -4873,8 +4554,8 @@
       "position_name": "Left Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Mukhamadullin will draw back into the lineup in Seattle on Saturday.",
-      "news_at": "2026-11-28T21:43:57.359-05:00"
+      "latest_news": "Mukhamadullin (undisclosed) is considered day-to-day.",
+      "news_at": "2026-12-18T13:28:09.738-05:00"
      },
      {
       "name": "Jake Walman",
@@ -4890,13 +4571,13 @@
    "powerplay": [
     [
      {
-      "name": "Kasperi Kapanen",
+      "name": "Justin Brazeau",
       "position": "sk1",
       "position_name": "Skater 1",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "1-year, $2,600,000 contract with the Edmonton Oilers. Expires 2027 (UFA).",
-      "news_at": "2026-07-01T19:59:00.000-04:00"
+      "latest_news": "Brazeau is expected to make his Oilers' debut vs. Utah on Saturday.",
+      "news_at": "2026-12-18T13:29:45.208-05:00"
      },
      {
       "name": "Ryan Nugent-Hopkins",
@@ -4955,22 +4636,22 @@
       "news_at": "2026-12-01T19:32:56.567-05:00"
      },
      {
-      "name": "Matthew Savoie",
+      "name": "Kasperi Kapanen",
       "position": "sk3",
       "position_name": "Skater 3",
       "injury_status": null,
-      "game_time_decision": true,
-      "latest_news": "Savoie will make his season debut vs. Dallas on Thursday.",
-      "news_at": "2026-12-17T13:13:54.783-05:00"
+      "game_time_decision": false,
+      "latest_news": "1-year, $2,600,000 contract with the Edmonton Oilers. Expires 2027 (UFA).",
+      "news_at": "2026-07-01T19:59:00.000-04:00"
      },
      {
-      "name": "Owen Michaels",
+      "name": "Matthew Savoie",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "The Oilers signed Owen Michaels to a two-year, two-way contract.",
-      "news_at": "2026-07-07T23:01:31.776-04:00"
+      "latest_news": "Savoie will make his season debut vs. Dallas on Thursday.",
+      "news_at": "2026-12-17T13:13:54.783-05:00"
      },
      {
       "name": "Ryan Shea",
@@ -5092,9 +4773,7 @@
      "news_at": "2026-11-28T20:37:06.765-05:00"
     }
    ],
-   "game_time_decisions": [
-    "Matthew Savoie"
-   ]
+   "game_time_decisions": []
   },
   "florida-panthers": {
    "team": "Florida Panthers",
@@ -5471,8 +5150,8 @@
     {
      "name": "Matthew Tkachuk",
      "injury_status": "dtd",
-     "details": "Tkachuk will miss Florida's next two games with an upper-body injury.",
-     "news_at": "2026-12-14T12:27:06.585-05:00"
+     "details": "Tkachuk (upper-body) skated on Friday and has a chance to return vs. Calgary on Saturday.",
+     "news_at": "2026-12-18T12:36:16.994-05:00"
     }
    ],
    "game_time_decisions": []
@@ -5481,8 +5160,8 @@
    "team": "Los Angeles Kings",
    "abbr": "LAK",
    "slug": "los-angeles-kings",
-   "source": "Zach Dooley",
-   "source_updated_at": "2026-12-17T18:38:47.137Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T18:31:44.386Z",
    "forwards": [
     [
      {
@@ -5722,18 +5401,27 @@
       "news_at": "2026-11-12T13:56:24.392-05:00"
      },
      {
-      "name": "Alex Turcotte",
+      "name": "Erik Haula",
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Turcotte is expected to enter the lineup on Thursday.",
-      "news_at": "2026-12-17T12:00:05.347-05:00"
+      "latest_news": "2-year, $7,200,000 contract with the Los Angeles Kings. Y 1: NTC, Yr 2: 10 team no trade list. Expires 2028 (UFA).",
+      "news_at": "2026-07-01T19:59:00.000-04:00"
+     },
+     {
+      "name": "Joel Armia",
+      "position": "sk3",
+      "position_name": "Skater 3",
+      "injury_status": null,
+      "game_time_decision": false,
+      "latest_news": "Armia will be a healthy scratch in Game Four.",
+      "news_at": "2026-04-26T16:21:31.292-04:00"
      },
      {
       "name": "Mats Zuccarello",
-      "position": "sk3",
-      "position_name": "Skater 3",
+      "position": "sk4",
+      "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
       "latest_news": "Zuccarello (upper-body) will return vs. Nashville on Tuesday.",
@@ -5741,21 +5429,12 @@
      },
      {
       "name": "Erik Gustafsson",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Gustafsson (hand) is expected to return to the lineup on Saturday.",
-      "news_at": "2026-12-12T20:13:50.264-05:00"
-     },
-     {
-      "name": "Drew Doughty",
       "position": "sk5",
       "position_name": "Skater 5",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Doughty (lower-body) is expected to play vs. the Islanders on Thursday.",
-      "news_at": "2026-11-12T14:50:42.479-05:00"
+      "latest_news": "Gustafsson (hand) is expected to return to the lineup on Saturday.",
+      "news_at": "2026-12-12T20:13:50.264-05:00"
      }
     ]
    ],
@@ -5838,11 +5517,18 @@
     ]
    ],
    "goalies": [
-    "Darcy Kuemper",
-    "Anton Forsberg"
+    "Anton Forsberg",
+    "Carter George"
    ],
    "scratches": [],
-   "injured_reserve": [],
+   "injured_reserve": [
+    {
+     "name": "Darcy Kuemper",
+     "injury_status": "dtd",
+     "details": "Kuemper (lower-body) has been placed on IR.",
+     "news_at": "2026-12-18T14:01:11.456-05:00"
+    }
+   ],
    "game_time_decisions": []
   },
   "minnesota-wild": {
@@ -6407,8 +6093,8 @@
       "position_name": "Right Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Engstrom will draw back into the lineup vs. Edmonton on Monday.",
-      "news_at": "2026-12-14T11:16:50.620-05:00"
+      "latest_news": "Engstrom will be a healthy scratch in Buffalo on Friday.",
+      "news_at": "2026-12-18T11:57:57.953-05:00"
      }
     ]
    ],
@@ -6768,8 +6454,8 @@
       "position_name": "Right Defense",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Perbix (upper-body) will return to the Predators lineup on Tuesday.",
-      "news_at": "2025-12-09T21:25:59.968-05:00"
+      "latest_news": "Perbix is a healthy scratch for Friday's game in New York.",
+      "news_at": "2026-12-18T19:14:43.640-05:00"
      }
     ],
     [
@@ -6924,8 +6610,8 @@
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Perbix (upper-body) will return to the Predators lineup on Tuesday.",
-      "news_at": "2025-12-09T21:25:59.968-05:00"
+      "latest_news": "Perbix is a healthy scratch for Friday's game in New York.",
+      "news_at": "2026-12-18T19:14:43.640-05:00"
      }
     ],
     [
@@ -6979,8 +6665,8 @@
    "team": "New Jersey Devils",
    "abbr": "NJD",
    "slug": "new-jersey-devils",
-   "source": "Amanda Stein",
-   "source_updated_at": "2026-12-17T16:16:58.060Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T16:33:39.953Z",
    "forwards": [
     [
      {
@@ -7238,13 +6924,13 @@
       "news_at": "2026-12-15T11:10:02.837-05:00"
      },
      {
-      "name": "Evan Rodrigues",
+      "name": "Arseny Gritsyuk",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Rodrigues (lower-body) will return vs. New York on Tuesday.",
-      "news_at": "2026-12-15T11:39:00.139-05:00"
+      "latest_news": "3-year, $9,750,000 contract with the New Jersey Devils. Expires 2029 (UFA).",
+      "news_at": "2026-06-30T19:59:00.000-04:00"
      },
      {
       "name": "Dougie Hamilton",
@@ -7366,8 +7052,8 @@
    "team": "New York Islanders",
    "abbr": "NYI",
    "slug": "new-york-islanders",
-   "source": "Last Game (2026-12-16)",
-   "source_updated_at": "2026-12-17T15:06:36.707Z",
+   "source": "Stefen Rosner",
+   "source_updated_at": "2026-12-19T06:25:03.818Z",
    "forwards": [
     [
      {
@@ -7384,9 +7070,9 @@
       "position": "c",
       "position_name": "Center",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Horvat (undisclosed) left Saturday's game vs. Anaheim and did not return.",
-      "news_at": "2026-11-15T01:08:25.145-05:00"
+      "game_time_decision": true,
+      "latest_news": "Horvat (lower-body) left Fridays game vs. Vegas and did not return.",
+      "news_at": "2026-12-19T01:21:37.600-05:00"
      },
      {
       "name": "Mathew Barzal",
@@ -7480,9 +7166,9 @@
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Chaffee will draw back into the lineup vs. Colorado on Monday.",
-      "news_at": "2026-12-07T11:50:54.582-05:00"
+      "game_time_decision": true,
+      "latest_news": "Chaffee (lower-body) left Fridays game vs. Vegas and did not return.",
+      "news_at": "2026-12-19T01:23:50.089-05:00"
      }
     ]
    ],
@@ -7564,9 +7250,9 @@
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Horvat (undisclosed) left Saturday's game vs. Anaheim and did not return.",
-      "news_at": "2026-11-15T01:08:25.145-05:00"
+      "game_time_decision": true,
+      "latest_news": "Horvat (lower-body) left Fridays game vs. Vegas and did not return.",
+      "news_at": "2026-12-19T01:21:37.600-05:00"
      },
      {
       "name": "Matias Maccelli",
@@ -7698,9 +7384,9 @@
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Chaffee will draw back into the lineup vs. Colorado on Monday.",
-      "news_at": "2026-12-07T11:50:54.582-05:00"
+      "game_time_decision": true,
+      "latest_news": "Chaffee (lower-body) left Fridays game vs. Vegas and did not return.",
+      "news_at": "2026-12-19T01:23:50.089-05:00"
      },
      {
       "name": "Ben Hutton",
@@ -7757,16 +7443,31 @@
      "injury_status": "dtd",
      "details": "DeAngelo (undisclosed) will not play Wednesday in Colorado.",
      "news_at": "2026-12-16T20:33:59.097-05:00"
+    },
+    {
+     "name": "Bo Horvat",
+     "injury_status": "dtd",
+     "details": "Horvat (lower-body) left Fridays game vs. Vegas and did not return.",
+     "news_at": "2026-12-19T01:21:37.600-05:00"
+    },
+    {
+     "name": "Mitchell Chaffee",
+     "injury_status": "dtd",
+     "details": "Chaffee (lower-body) left Fridays game vs. Vegas and did not return.",
+     "news_at": "2026-12-19T01:23:50.089-05:00"
     }
    ],
-   "game_time_decisions": []
+   "game_time_decisions": [
+    "Bo Horvat",
+    "Mitchell Chaffee"
+   ]
   },
   "new-york-rangers": {
    "team": "New York Rangers",
    "abbr": "NYR",
    "slug": "new-york-rangers",
-   "source": "Last Game (2026-12-16)",
-   "source_updated_at": "2026-12-17T15:03:34.420Z",
+   "source": "Vince Mercogliano",
+   "source_updated_at": "2026-12-18T18:59:59.359Z",
    "forwards": [
     [
      {
@@ -7875,13 +7576,13 @@
       "news_at": "2026-03-29T12:34:43.702-04:00"
      },
      {
-      "name": "Anton Blidh",
+      "name": "Matt Rempe",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Blidh will draw back into the Rangers lineup on Wednesday.",
-      "news_at": "2026-12-16T19:06:49.119-05:00"
+      "latest_news": "Rempe will draw back into the lineup vs. Nashville on Friday.",
+      "news_at": "2026-12-18T12:34:58.334-05:00"
      }
     ]
    ],
@@ -8148,8 +7849,8 @@
     {
      "name": "Gabriel Perreault",
      "injury_status": "ir",
-     "details": "Perreault (lower body) has resumed skating.",
-     "news_at": "2026-12-12T14:10:46.256-05:00"
+     "details": "Perreault (lower-body) returned to practice in a non-contact jersey on Friday.",
+     "news_at": "2026-12-18T10:39:40.783-05:00"
     },
     {
      "name": "Alberts Smits",
@@ -8166,8 +7867,8 @@
     {
      "name": "Pavel Dorofeyev",
      "injury_status": "ir",
-     "details": "Dorofeyev (lower-body) is expected to be out week-to-week.",
-     "news_at": "2026-12-05T16:44:15.743-05:00"
+     "details": "Dorofeyev (lower-body) practiced in a regular jersey on Friday.",
+     "news_at": "2026-12-18T10:40:13.475-05:00"
     }
    ],
    "game_time_decisions": []
@@ -8176,8 +7877,8 @@
    "team": "Ottawa Senators",
    "abbr": "OTT",
    "slug": "ottawa-senators",
-   "source": "Jackson Starr",
-   "source_updated_at": "2026-12-17T18:39:12.592Z",
+   "source": "Ottawa Senators",
+   "source_updated_at": "2026-12-18T17:54:13.868Z",
    "forwards": [
     [
      {
@@ -8934,405 +8635,6 @@
    ],
    "game_time_decisions": []
   },
-  "pittsburgh-penguins": {
-   "team": "Pittsburgh Penguins",
-   "abbr": "PIT",
-   "slug": "pittsburgh-penguins",
-   "source": "@penguins",
-   "source_updated_at": "2026-12-17T23:49:05.679Z",
-   "forwards": [
-    [
-     {
-      "name": "Rickard Rakell",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Rakell (lower-body) will be back in the Penguins lineup on Monday.",
-      "news_at": "2026-11-30T18:43:09.620-05:00"
-     },
-     {
-      "name": "Sidney Crosby",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Crosby (rest) is not expected to play on Tuesday.",
-      "news_at": "2026-04-14T13:35:34.906-04:00"
-     },
-     {
-      "name": "Bryan Rust",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Rust (lower-body) will return to the Penguins lineup on Monday.",
-      "news_at": "2026-11-30T18:43:51.562-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Tommy Novak",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "3-year, $13,950,000 contract with the Pittsburgh Penguins. Expires 2030 (UFA).",
-      "news_at": "2026-07-31T19:59:00.000-04:00"
-     },
-     {
-      "name": "Ben Kindel",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Kindel (vasovagal episode) will return to the lineup vs. Utah on Thursday.",
-      "news_at": "2026-10-29T11:21:05.808-04:00"
-     },
-     {
-      "name": "Evgeni Malkin",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Malkin (upper-body) is available and expected to return vs. Calgary on Wednesday.",
-      "news_at": "2026-11-25T11:20:31.382-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Rutger McGroarty",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "",
-      "news_at": "2026-11-08T16:37:29.125-05:00"
-     },
-     {
-      "name": "Hendrix Lapierre",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Lapierre will return to the lineup on Saturday.",
-      "news_at": "2026-12-12T13:33:23.253-05:00"
-     },
-     {
-      "name": "Ville Koivunen",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Koivunen (lower body) is day-to-day and will not play on Sunday.",
-      "news_at": "2026-11-08T18:13:04.820-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Nicholas Robertson",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Robertson (lower-body) will return in Florida on Thursday.",
-      "news_at": "2026-12-10T18:42:29.444-05:00"
-     },
-     {
-      "name": "Connor Dewar",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Dewar (lower-body) is expected to be available for Saturday's game vs. New Jersey on Saturday.",
-      "news_at": "2026-12-04T12:57:25.007-05:00"
-     },
-     {
-      "name": "Atley Calvert",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Calvert will draw back into the lineup vs. Los Angeles on Thursday.",
-      "news_at": "2026-12-17T11:15:03.936-05:00"
-     }
-    ]
-   ],
-   "defense": [
-    [
-     {
-      "name": "Spencer Stastney",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stastney will be a healthy scratch on Sunday.",
-      "news_at": "2026-12-06T14:45:31.507-05:00"
-     },
-     {
-      "name": "Erik Karlsson",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Karlsson (rest) is not expected to play on Tuesday.",
-      "news_at": "2026-04-14T13:36:37.266-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Samuel Girard",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Girard (undisclosed) will be a game-time decision vs. Utah on Thursday.",
-      "news_at": "2026-10-29T11:22:25.673-04:00"
-     },
-     {
-      "name": "Kaedan Korczak",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Korczak (lower-body) will be a game-time decision vs. Vegas on Tuesday.",
-      "news_at": "2026-11-03T11:10:38.003-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Declan Carlile",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Carlile will be back in the Penguins lineup on Sunday.",
-      "news_at": "2026-12-06T14:45:06.264-05:00"
-     },
-     {
-      "name": "Kris Letang",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Letang (rest) is not expected to play on Tuesday.",
-      "news_at": "2026-04-14T13:36:47.840-04:00"
-     }
-    ]
-   ],
-   "powerplay": [
-    [
-     {
-      "name": "Bryan Rust",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Rust (lower-body) will return to the Penguins lineup on Monday.",
-      "news_at": "2026-11-30T18:43:51.562-05:00"
-     },
-     {
-      "name": "Sidney Crosby",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Crosby (rest) is not expected to play on Tuesday.",
-      "news_at": "2026-04-14T13:35:34.906-04:00"
-     },
-     {
-      "name": "Rickard Rakell",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Rakell (lower-body) will be back in the Penguins lineup on Monday.",
-      "news_at": "2026-11-30T18:43:09.620-05:00"
-     },
-     {
-      "name": "Erik Karlsson",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Karlsson (rest) is not expected to play on Tuesday.",
-      "news_at": "2026-04-14T13:36:37.266-04:00"
-     },
-     {
-      "name": "Evgeni Malkin",
-      "position": "sk5",
-      "position_name": "Skater 5",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Malkin (upper-body) is available and expected to return vs. Calgary on Wednesday.",
-      "news_at": "2026-11-25T11:20:31.382-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Ben Kindel",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Kindel (vasovagal episode) will return to the lineup vs. Utah on Thursday.",
-      "news_at": "2026-10-29T11:21:05.808-04:00"
-     },
-     {
-      "name": "Hendrix Lapierre",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Lapierre will return to the lineup on Saturday.",
-      "news_at": "2026-12-12T13:33:23.253-05:00"
-     },
-     {
-      "name": "Ville Koivunen",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Koivunen (lower body) is day-to-day and will not play on Sunday.",
-      "news_at": "2026-11-08T18:13:04.820-05:00"
-     },
-     {
-      "name": "Kris Letang",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Letang (rest) is not expected to play on Tuesday.",
-      "news_at": "2026-04-14T13:36:47.840-04:00"
-     },
-     {
-      "name": "Tommy Novak",
-      "position": "sk5",
-      "position_name": "Skater 5",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "3-year, $13,950,000 contract with the Pittsburgh Penguins. Expires 2030 (UFA).",
-      "news_at": "2026-07-31T19:59:00.000-04:00"
-     }
-    ]
-   ],
-   "penaltykill": [
-    [
-     {
-      "name": "Rutger McGroarty",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "",
-      "news_at": "2026-11-08T16:37:29.125-05:00"
-     },
-     {
-      "name": "Nicholas Robertson",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Robertson (lower-body) will return in Florida on Thursday.",
-      "news_at": "2026-12-10T18:42:29.444-05:00"
-     },
-     {
-      "name": "Samuel Girard",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Girard (undisclosed) will be a game-time decision vs. Utah on Thursday.",
-      "news_at": "2026-10-29T11:22:25.673-04:00"
-     },
-     {
-      "name": "Kaedan Korczak",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Korczak (lower-body) will be a game-time decision vs. Vegas on Tuesday.",
-      "news_at": "2026-11-03T11:10:38.003-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Connor Dewar",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Dewar (lower-body) is expected to be available for Saturday's game vs. New Jersey on Saturday.",
-      "news_at": "2026-12-04T12:57:25.007-05:00"
-     },
-     {
-      "name": "Rickard Rakell",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Rakell (lower-body) will be back in the Penguins lineup on Monday.",
-      "news_at": "2026-11-30T18:43:09.620-05:00"
-     },
-     {
-      "name": "Spencer Stastney",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stastney will be a healthy scratch on Sunday.",
-      "news_at": "2026-12-06T14:45:31.507-05:00"
-     },
-     {
-      "name": "Declan Carlile",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Carlile will be back in the Penguins lineup on Sunday.",
-      "news_at": "2026-12-06T14:45:06.264-05:00"
-     }
-    ]
-   ],
-   "goalies": [
-    "Arturs Silovs",
-    "Sergei Murashov"
-   ],
-   "scratches": [],
-   "injured_reserve": [
-    {
-     "name": "Ryan Graves",
-     "injury_status": "ir",
-     "details": "Graves is expected to be back in the Penguins' lineup on Tuesday.",
-     "news_at": "2026-04-14T13:40:31.005-04:00"
-    },
-    {
-     "name": "Egor Chinakhov",
-     "injury_status": "ir",
-     "details": "Chinakhov is week-to-week with a lower-body injury.",
-     "news_at": "2026-12-16T11:41:47.043-05:00"
-    },
-    {
-     "name": "Elmer Soderblom",
-     "injury_status": "ir",
-     "details": "Soderblom (upper-body) returned to practice in a non-contact jersey on Friday.",
-     "news_at": "2026-12-04T10:58:44.984-05:00"
-    },
-    {
-     "name": "Trevor van Riemsdyk",
-     "injury_status": "dtd",
-     "details": "van Riemsdyk (upper-body) has been placed on IR.",
-     "news_at": "2026-12-14T16:58:09.661-05:00"
-    },
-    {
-     "name": "Blake Lizotte",
-     "injury_status": "dtd",
-     "details": "Lizotte (undisclosed) will be out vs. Los Angeles on Thursday.",
-     "news_at": "2026-12-17T11:15:31.433-05:00"
-    }
-   ],
-   "game_time_decisions": []
-  },
   "san-jose-sharks": {
    "team": "San Jose Sharks",
    "abbr": "SJS",
@@ -9719,7 +9021,7 @@
    "abbr": "SEA",
    "slug": "seattle-kraken",
    "source": "@sound_hockey",
-   "source_updated_at": "2026-12-17T23:43:33.914Z",
+   "source_updated_at": "2026-12-18T23:39:51.759Z",
    "forwards": [
     [
      {
@@ -9752,13 +9054,13 @@
     ],
     [
      {
-      "name": "Bobby McMann",
+      "name": "Jared McCann",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "McMann (upper-body) has been activated from IR.",
-      "news_at": "2026-12-08T16:04:26.669-05:00"
+      "latest_news": "McCann (lower-body) will be a game-time decision vs. Pittsburgh on Friday.",
+      "news_at": "2026-12-18T11:53:20.887-05:00"
      },
      {
       "name": "Chandler Stephenson",
@@ -9810,22 +9112,22 @@
     ],
     [
      {
-      "name": "Ben Meyers",
+      "name": "Bobby McMann",
       "position": "lw",
       "position_name": "Left Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Meyers will be a healthy scratch vs. Calgary on Sunday.",
-      "news_at": "2026-10-04T20:09:58.680-04:00"
+      "latest_news": "McMann (upper-body) has been activated from IR.",
+      "news_at": "2026-12-08T16:04:26.669-05:00"
      },
      {
-      "name": "Oscar Fisker Mølgaard",
+      "name": "Ben Meyers",
       "position": "c",
       "position_name": "Center",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Fisker Molgaard has been recalled from Coachella Valley (AHL).",
-      "news_at": "2026-12-10T11:30:53.509-05:00"
+      "latest_news": "Meyers will be a healthy scratch vs. Calgary on Sunday.",
+      "news_at": "2026-10-04T20:09:58.680-04:00"
      },
      {
       "name": "Jacob Melanson",
@@ -9921,13 +9223,13 @@
       "news_at": "2026-11-03T13:42:18.964-05:00"
      },
      {
-      "name": "Frederick Gaudreau",
+      "name": "Jared McCann",
       "position": "sk3",
       "position_name": "Skater 3",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Gaudreau (illness) is available and expected to return vs. Nashville on Tuesday.",
-      "news_at": "2026-03-10T13:23:21.128-04:00"
+      "latest_news": "McCann (lower-body) will be a game-time decision vs. Pittsburgh on Friday.",
+      "news_at": "2026-12-18T11:53:20.887-05:00"
      },
      {
       "name": "Jagger Firkus",
@@ -10081,12 +9383,6 @@
    "scratches": [],
    "injured_reserve": [
     {
-     "name": "Jared McCann",
-     "injury_status": "ir",
-     "details": "McCann (lower-body) was a full participant in Wednesday's practice.",
-     "news_at": "2026-12-16T13:25:51.392-05:00"
-    },
-    {
      "name": "Berkly Catton",
      "injury_status": "ir",
      "details": "Catton (fractured patella) will be out for the next 5+ months as he recovers from a successful surgery.",
@@ -10105,8 +9401,8 @@
    "team": "St Louis Blues",
    "abbr": null,
    "slug": "st-louis-blues",
-   "source": "Jeremy Rutherford",
-   "source_updated_at": "2026-12-17T23:51:46.252Z",
+   "source": "Last Game (2026-12-16)",
+   "source_updated_at": "2026-12-18T22:29:50.049Z",
    "forwards": [
     [
      {
@@ -10190,9 +9486,9 @@
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Buchnevich (upper-body) will return vs. Colorado on Tuesday.",
-      "news_at": "2026-12-08T12:05:32.117-05:00"
+      "game_time_decision": true,
+      "latest_news": "Buchnevich left Thursday’s game vs. Boston with an undisclosed injury and did not return.",
+      "news_at": "2026-12-18T17:29:18.190-05:00"
      }
     ],
     [
@@ -10308,13 +9604,13 @@
       "news_at": "2026-12-17T19:08:15.566-05:00"
      },
      {
-      "name": "Pius Suter",
+      "name": "Pavel Buchnevich",
       "position": "sk3",
       "position_name": "Skater 3",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Suter (illness) is on the ice for warmups and expected to play Saturday.",
-      "news_at": "2026-11-14T18:32:42.175-05:00"
+      "game_time_decision": true,
+      "latest_news": "Buchnevich left Thursday’s game vs. Boston with an undisclosed injury and did not return.",
+      "news_at": "2026-12-18T17:29:18.190-05:00"
      },
      {
       "name": "Jimmy Snuggerud",
@@ -10337,13 +9633,13 @@
     ],
     [
      {
-      "name": "Pavel Buchnevich",
+      "name": "Dylan Holloway",
       "position": "sk1",
       "position_name": "Skater 1",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Buchnevich (upper-body) will return vs. Colorado on Tuesday.",
-      "news_at": "2026-12-08T12:05:32.117-05:00"
+      "latest_news": "5-year, $38,750,000 contract with the St Louis Blues. 20 team no trade list in Yr 4; 15 team no trade list in Yr 5. Expires 2031 (UFA).",
+      "news_at": "2026-05-01T19:59:00.000-04:00"
      },
      {
       "name": "Connor McMichael",
@@ -10364,13 +9660,13 @@
       "news_at": "2026-11-07T12:39:11.045-05:00"
      },
      {
-      "name": "Dylan Holloway",
+      "name": "Jonatan Berggren",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "5-year, $38,750,000 contract with the St Louis Blues. 20 team no trade list in Yr 4; 15 team no trade list in Yr 5. Expires 2031 (UFA).",
-      "news_at": "2026-05-01T19:59:00.000-04:00"
+      "latest_news": "Berggren will be a healthy scratch on Saturday.",
+      "news_at": "2026-11-14T12:47:29.565-05:00"
      },
      {
       "name": "Logan Mailloux",
@@ -10428,9 +9724,9 @@
       "position": "sk1",
       "position_name": "Skater 1",
       "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Buchnevich (upper-body) will return vs. Colorado on Tuesday.",
-      "news_at": "2026-12-08T12:05:32.117-05:00"
+      "game_time_decision": true,
+      "latest_news": "Buchnevich left Thursday’s game vs. Boston with an undisclosed injury and did not return.",
+      "news_at": "2026-12-18T17:29:18.190-05:00"
      },
      {
       "name": "Aleksanteri Kaskimaki",
@@ -10472,16 +9768,24 @@
      "injury_status": "ir",
      "details": "Dube will be re-evaluated in eight weeks after suffering a neck injury vs. San Jose.",
      "news_at": "2026-10-10T11:28:29.210-04:00"
+    },
+    {
+     "name": "Pavel Buchnevich",
+     "injury_status": "dtd",
+     "details": "Buchnevich left Thursday’s game vs. Boston with an undisclosed injury and did not return.",
+     "news_at": "2026-12-18T17:29:18.190-05:00"
     }
    ],
-   "game_time_decisions": []
+   "game_time_decisions": [
+    "Pavel Buchnevich"
+   ]
   },
   "tampa-bay-lightning": {
    "team": "Tampa Bay Lightning",
    "abbr": "TBL",
    "slug": "tampa-bay-lightning",
-   "source": "Benjamin Pierce",
-   "source_updated_at": "2026-12-17T23:38:09.551Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T16:31:55.973Z",
    "forwards": [
     [
      {
@@ -10879,8 +10183,8 @@
    "team": "Toronto Maple Leafs",
    "abbr": "TOR",
    "slug": "toronto-maple-leafs",
-   "source": "David Alter",
-   "source_updated_at": "2026-12-18T00:11:34.524Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T16:32:55.071Z",
    "forwards": [
     [
      {
@@ -11278,8 +10582,8 @@
    "team": "Utah Mammoth",
    "abbr": "UTA",
    "slug": "utah-mammoth",
-   "source": "Utah Mammoth",
-   "source_updated_at": "2026-12-18T01:34:50.731Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T21:11:39.151Z",
    "forwards": [
     [
      {
@@ -11537,13 +10841,13 @@
       "news_at": "2026-07-01T16:36:29.683-04:00"
      },
      {
-      "name": "John Marino",
+      "name": "Kailer Yamamoto",
       "position": "sk4",
       "position_name": "Skater 4",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Marino (upper-body) has been activated from IR and is expected to play on Thursday.",
-      "news_at": "2026-12-10T19:37:43.542-05:00"
+      "latest_news": "Yamamoto (undisclosed) will return to the Mammoth lineup on Thursday.",
+      "news_at": "2026-12-10T20:42:32.063-05:00"
      },
      {
       "name": "Dmitri Simashev",
@@ -12050,393 +11354,12 @@
     "Elias Pettersson"
    ]
   },
-  "vegas-golden-knights": {
-   "team": "Vegas Golden Knights",
-   "abbr": "VGK",
-   "slug": "vegas-golden-knights",
-   "source": "Last Game (2026-12-16)",
-   "source_updated_at": "2026-12-17T15:13:05.157Z",
-   "forwards": [
-    [
-     {
-      "name": "Ivan Barbashev",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Barbashev (rest) will not play in Vancouver on Wednesday.",
-      "news_at": "2025-04-16T22:00:59.487-04:00"
-     },
-     {
-      "name": "Jack Eichel",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Eichel (olympics) will return in Washington on Friday.",
-      "news_at": "2026-02-27T12:16:38.246-05:00"
-     },
-     {
-      "name": "Mark Stone",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stone (upper-body) is expected to return in Montreal on Tuesday.",
-      "news_at": "2026-12-08T13:12:30.124-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Trevor Connelly",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Connelly (lower-body) will play Thursday vs. Utah.",
-      "news_at": "2026-12-03T21:38:56.403-05:00"
-     },
-     {
-      "name": "William Karlsson",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "2-year, $13,500,000 contract with the Vegas Golden Knights. 15 team no trade list. Expires 2029 (UFA).",
-      "news_at": "2026-09-30T19:59:00.000-04:00"
-     },
-     {
-      "name": "Mitch Marner",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Marner (personal) returned to practice on Monday.",
-      "news_at": "2026-10-26T15:09:27.230-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Raphael Lavoie",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Lavoie will be a healthy scratch on Saturday.",
-      "news_at": "2026-12-12T19:16:22.705-05:00"
-     },
-     {
-      "name": "Tomas Hertl",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Hertl (upper body) is expected to play on Saturday.",
-      "news_at": "2026-12-12T14:25:07.360-05:00"
-     },
-     {
-      "name": "Braeden Bowman",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Bowman will be back in the Golden Knights lineup on Thursday.",
-      "news_at": "2026-12-10T19:05:56.376-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Jonas Rondbjerg",
-      "position": "lw",
-      "position_name": "Left Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Rondbjerg has been recalled from Henderson (AHL).",
-      "news_at": "2026-12-15T13:48:42.572-05:00"
-     },
-     {
-      "name": "Nic Dowd",
-      "position": "c",
-      "position_name": "Center",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Dowd (lower-body) is expected to return in Montreal on Tuesday.",
-      "news_at": "2026-12-08T13:32:05.153-05:00"
-     },
-     {
-      "name": "Marc Gatcomb",
-      "position": "rw",
-      "position_name": "Right Wing",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Gatcomb will enter the lineup on Saturday.",
-      "news_at": "2026-12-12T19:16:41.194-05:00"
-     }
-    ]
-   ],
-   "defense": [
-    [
-     {
-      "name": "Brayden McNabb",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "McNabb (face) is expected to play in Game 4.",
-      "news_at": "2026-06-09T11:43:15.815-04:00"
-     },
-     {
-      "name": "Shea Theodore",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Theodore is dealing with an illness and his status for Tuesday's game in Buffalo is uncertain.",
-      "news_at": "2026-03-02T19:06:56.930-05:00"
-     }
-    ],
-    [
-     {
-      "name": "Parker Wotherspoon",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Wotherspoon (lower-body) was a full participant in practice on Tuesday.",
-      "news_at": "2026-11-10T14:07:04.119-05:00"
-     },
-     {
-      "name": "Rasmus Andersson",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "7-year, $59,500,000 contract with the Vegas Golden Knights. Full NTC in Yrs 1-5 ... 15 team no trade in Yrs 6-7. Expires 2033 (UFA).",
-      "news_at": "2026-07-01T19:59:00.000-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Jeremy Lauzon",
-      "position": "ld",
-      "position_name": "Left Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "The Golden Knights have signed Jeremy Lauzon to a six-year extension worth $4.0M AAV.",
-      "news_at": "2026-06-30T22:11:00.051-04:00"
-     },
-     {
-      "name": "Noah Hanifin",
-      "position": "rd",
-      "position_name": "Right Defense",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Hanifin (undisclosed) is expected to return vs. Montreal on Tuesday.",
-      "news_at": "2026-12-07T14:16:31.194-05:00"
-     }
-    ]
-   ],
-   "powerplay": [
-    [
-     {
-      "name": "Mark Stone",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stone (upper-body) is expected to return in Montreal on Tuesday.",
-      "news_at": "2026-12-08T13:12:30.124-05:00"
-     },
-     {
-      "name": "Tomas Hertl",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Hertl (upper body) is expected to play on Saturday.",
-      "news_at": "2026-12-12T14:25:07.360-05:00"
-     },
-     {
-      "name": "Trevor Connelly",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Connelly (lower-body) will play Thursday vs. Utah.",
-      "news_at": "2026-12-03T21:38:56.403-05:00"
-     },
-     {
-      "name": "Jack Eichel",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Eichel (olympics) will return in Washington on Friday.",
-      "news_at": "2026-02-27T12:16:38.246-05:00"
-     },
-     {
-      "name": "Mitch Marner",
-      "position": "sk5",
-      "position_name": "Skater 5",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Marner (personal) returned to practice on Monday.",
-      "news_at": "2026-10-26T15:09:27.230-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Ivan Barbashev",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Barbashev (rest) will not play in Vancouver on Wednesday.",
-      "news_at": "2025-04-16T22:00:59.487-04:00"
-     },
-     {
-      "name": "William Karlsson",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "2-year, $13,500,000 contract with the Vegas Golden Knights. 15 team no trade list. Expires 2029 (UFA).",
-      "news_at": "2026-09-30T19:59:00.000-04:00"
-     },
-     {
-      "name": "Braeden Bowman",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Bowman will be back in the Golden Knights lineup on Thursday.",
-      "news_at": "2026-12-10T19:05:56.376-05:00"
-     },
-     {
-      "name": "Rasmus Andersson",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "7-year, $59,500,000 contract with the Vegas Golden Knights. Full NTC in Yrs 1-5 ... 15 team no trade in Yrs 6-7. Expires 2033 (UFA).",
-      "news_at": "2026-07-01T19:59:00.000-04:00"
-     },
-     {
-      "name": "Shea Theodore",
-      "position": "sk5",
-      "position_name": "Skater 5",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Theodore is dealing with an illness and his status for Tuesday's game in Buffalo is uncertain.",
-      "news_at": "2026-03-02T19:06:56.930-05:00"
-     }
-    ]
-   ],
-   "penaltykill": [
-    [
-     {
-      "name": "William Karlsson",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "2-year, $13,500,000 contract with the Vegas Golden Knights. 15 team no trade list. Expires 2029 (UFA).",
-      "news_at": "2026-09-30T19:59:00.000-04:00"
-     },
-     {
-      "name": "Mitch Marner",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Marner (personal) returned to practice on Monday.",
-      "news_at": "2026-10-26T15:09:27.230-04:00"
-     },
-     {
-      "name": "Brayden McNabb",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "McNabb (face) is expected to play in Game 4.",
-      "news_at": "2026-06-09T11:43:15.815-04:00"
-     },
-     {
-      "name": "Jeremy Lauzon",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "The Golden Knights have signed Jeremy Lauzon to a six-year extension worth $4.0M AAV.",
-      "news_at": "2026-06-30T22:11:00.051-04:00"
-     }
-    ],
-    [
-     {
-      "name": "Nic Dowd",
-      "position": "sk1",
-      "position_name": "Skater 1",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Dowd (lower-body) is expected to return in Montreal on Tuesday.",
-      "news_at": "2026-12-08T13:32:05.153-05:00"
-     },
-     {
-      "name": "Mark Stone",
-      "position": "sk2",
-      "position_name": "Skater 2",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Stone (upper-body) is expected to return in Montreal on Tuesday.",
-      "news_at": "2026-12-08T13:12:30.124-05:00"
-     },
-     {
-      "name": "Parker Wotherspoon",
-      "position": "sk3",
-      "position_name": "Skater 3",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "Wotherspoon (lower-body) was a full participant in practice on Tuesday.",
-      "news_at": "2026-11-10T14:07:04.119-05:00"
-     },
-     {
-      "name": "Rasmus Andersson",
-      "position": "sk4",
-      "position_name": "Skater 4",
-      "injury_status": null,
-      "game_time_decision": false,
-      "latest_news": "7-year, $59,500,000 contract with the Vegas Golden Knights. Full NTC in Yrs 1-5 ... 15 team no trade in Yrs 6-7. Expires 2033 (UFA).",
-      "news_at": "2026-07-01T19:59:00.000-04:00"
-     }
-    ]
-   ],
-   "goalies": [
-    "Carter Hart",
-    "Adin Hill"
-   ],
-   "scratches": [],
-   "injured_reserve": [
-    {
-     "name": "Brett Howden",
-     "injury_status": "ir",
-     "details": "Howden is week-to-week with an upper-body injury.",
-     "news_at": "2026-12-14T15:35:44.871-05:00"
-    },
-    {
-     "name": "Victor Olofsson",
-     "injury_status": "dtd",
-     "details": "Olofsson (undisclosed) will not play Wednesday vs. the Sharks.",
-     "news_at": "2026-12-16T21:46:19.244-05:00"
-    }
-   ],
-   "game_time_decisions": []
-  },
   "washington-capitals": {
    "team": "Washington Capitals",
    "abbr": "WSH",
    "slug": "washington-capitals",
-   "source": "Sammi Silber",
-   "source_updated_at": "2026-12-17T23:41:23.620Z",
+   "source": "Last Game (2026-12-17)",
+   "source_updated_at": "2026-12-18T17:17:54.821Z",
    "forwards": [
     [
      {
@@ -12800,14 +11723,14 @@
     {
      "name": "Jakob Chychrun",
      "injury_status": "ir",
-     "details": "Chychrun (upper-body) has been placed on IR.",
-     "news_at": "2026-11-30T10:09:56.020-05:00"
+     "details": "Chychrun (upper-body) skated in a non-contact jersey on Friday.",
+     "news_at": "2026-12-18T11:13:28.180-05:00"
     },
     {
      "name": "Boone Jenner",
      "injury_status": "out",
-     "details": "Jenner (upper body) will be out week-to-week.",
-     "news_at": "2026-12-17T11:32:29.580-05:00"
+     "details": "Jenner (finger) is expected to be out for 3-4 weeks.",
+     "news_at": "2026-12-18T11:44:50.748-05:00"
     }
    ],
    "game_time_decisions": []
@@ -12816,8 +11739,8 @@
    "team": "Winnipeg Jets",
    "abbr": "WPG",
    "slug": "winnipeg-jets",
-   "source": "Last Game (2026-12-15)",
-   "source_updated_at": "2026-12-16T16:34:09.426Z",
+   "source": "Mitchell Clinton",
+   "source_updated_at": "2026-12-18T19:04:30.949Z",
    "forwards": [
     [
      {
@@ -12926,13 +11849,13 @@
       "news_at": "2026-12-08T19:05:16.298-05:00"
      },
      {
-      "name": "Vladislav Namestnikov",
+      "name": "Tyrel Bauer",
       "position": "rw",
       "position_name": "Right Wing",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Namestnikov (undisclosed) will return vs. Philadelphia on Tuesday.",
-      "news_at": "2026-12-08T11:25:02.201-05:00"
+      "latest_news": "Bauer is back in the Jets lineup on Tuesday.",
+      "news_at": "2026-12-08T19:04:58.332-05:00"
      }
     ]
    ],
@@ -13057,13 +11980,13 @@
       "news_at": "2026-08-16T13:29:28.960-04:00"
      },
      {
-      "name": "Vladislav Namestnikov",
+      "name": "Dawson Mercer",
       "position": "sk2",
       "position_name": "Skater 2",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Namestnikov (undisclosed) will return vs. Philadelphia on Tuesday.",
-      "news_at": "2026-12-08T11:25:02.201-05:00"
+      "latest_news": "Mercer (upper-body) will play in Montreal on Tuesday.",
+      "news_at": "2026-11-03T12:22:32.426-05:00"
      },
      {
       "name": "Alex Iafallo",
@@ -13084,13 +12007,13 @@
       "news_at": "2026-04-13T14:46:12.887-04:00"
      },
      {
-      "name": "Dawson Mercer",
+      "name": "Elias Salomonsson",
       "position": "sk5",
       "position_name": "Skater 5",
       "injury_status": null,
       "game_time_decision": false,
-      "latest_news": "Mercer (upper-body) will play in Montreal on Tuesday.",
-      "news_at": "2026-11-03T12:22:32.426-05:00"
+      "latest_news": "Salomonsson (personal) will be a game-time decision on Saturday.",
+      "news_at": "2026-11-21T11:42:39.730-05:00"
      }
     ]
    ],

@@ -1,65 +1,23 @@
 {
  "ligue": "LAH",
- "date_donnees": "2026-12-18",
+ "date_donnees": "2026-12-19",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "matchs": [
    {
-    "game_id": "1029517",
-    "date": "2026-12-16",
+    "game_id": "1029522",
+    "date": "2026-12-18",
     "visiteur": {
-     "code": "RFD",
-     "nom": "Rockford IceHogs",
-     "buts": "6",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/372.png"
-    },
-    "domicile": {
-     "code": "MB",
-     "nom": "Manitoba Moose",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/321.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "10:30 am (America/Winnipeg)",
-    "heure_he": "10:30am",
-    "arena": "Canada Life Centre"
-   },
-   {
-    "game_id": "1029514",
-    "date": "2026-12-16",
-    "visiteur": {
-     "code": "MIL",
-     "nom": "Milwaukee Admirals",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/327.png"
-    },
-    "domicile": {
-     "code": "CHI",
-     "nom": "Chicago Wolves",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/330.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "11:00 am (America/Chicago)",
-    "heure_he": "12:00pm",
-    "arena": "Allstate Arena"
-   },
-   {
-    "game_id": "1029513",
-    "date": "2026-12-16",
-    "visiteur": {
-     "code": "LAV",
-     "nom": "Laval Rocket",
-     "buts": "1",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png"
+     "code": "UTC",
+     "nom": "Utica Comets",
+     "buts": "7",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png"
     },
     "domicile": {
      "code": "BEL",
      "nom": "Belleville Senators",
-     "buts": "2",
+     "buts": "3",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/413.png"
     },
     "statut": "FINAL",
@@ -69,18 +27,81 @@
     "arena": "CIBC Place"
    },
    {
-    "game_id": "1029518",
-    "date": "2026-12-16",
+    "game_id": "1029524",
+    "date": "2026-12-18",
     "visiteur": {
      "code": "SYR",
      "nom": "Syracuse Crunch",
-     "buts": "1",
+     "buts": "6",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/324.png"
+    },
+    "domicile": {
+     "code": "CLE",
+     "nom": "Cleveland Monsters",
+     "buts": "1",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/373.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Rocket Arena"
+   },
+   {
+    "game_id": "1029525",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "MIL",
+     "nom": "Milwaukee Admirals",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/327.png"
+    },
+    "domicile": {
+     "code": "GR",
+     "nom": "Grand Rapids Griffins",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/328.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Van Andel Arena"
+   },
+   {
+    "game_id": "1029530",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "HER",
+     "nom": "Hershey Bears",
+     "buts": "6",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png"
+    },
+    "domicile": {
+     "code": "WBS",
+     "nom": "Wilkes-Barre/Scranton Penguins",
+     "buts": "9",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/316.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
+    "arena": "Mohegan Arena at Casey Plaza"
+   },
+   {
+    "game_id": "1029528",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "TOR",
+     "nom": "Toronto Marlies",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png"
     },
     "domicile": {
      "code": "ROC",
      "nom": "Rochester Americans",
-     "buts": "4",
+     "buts": "5",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png"
     },
     "statut": "FINAL",
@@ -90,113 +111,118 @@
     "arena": "Blue Cross Arena"
    },
    {
-    "game_id": "1029519",
-    "date": "2026-12-16",
+    "game_id": "1029526",
+    "date": "2026-12-18",
     "visiteur": {
-     "code": "PRO",
-     "nom": "Providence Bruins",
+     "code": "LV",
+     "nom": "Lehigh Valley Phantoms",
      "buts": "2",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/309.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/313.png"
     },
     "domicile": {
-     "code": "SPR",
-     "nom": "Springfield Thunderbirds",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/411.png"
+     "code": "IA",
+     "nom": "Iowa Wild",
+     "buts": "1",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/389.png"
     },
     "statut": "FINAL",
-    "detail": "Final SO",
-    "heure_locale": "7:05 pm (America/Toronto)",
-    "heure_he": "7:05pm",
-    "arena": "MassMutual Center"
+    "detail": "Final OT",
+    "heure_locale": "7:00 pm (America/Chicago)",
+    "heure_he": "8:00pm",
+    "arena": "Casey’s Center"
    },
    {
-    "game_id": "1029520",
-    "date": "2026-12-16",
+    "game_id": "1029529",
+    "date": "2026-12-18",
     "visiteur": {
-     "code": "ONT",
-     "nom": "Ontario Reign",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/403.png"
-    },
-    "domicile": {
-     "code": "TUC",
-     "nom": "Tucson Roadrunners",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/412.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "6:30 pm (America/Phoenix)",
-    "heure_he": "8:30pm",
-    "arena": "Tucson Convention Center Arena"
-   },
-   {
-    "game_id": "1029516",
-    "date": "2026-12-16",
-    "visiteur": {
-     "code": "SD",
-     "nom": "San Diego Gulls",
+     "code": "CHI",
+     "nom": "Chicago Wolves",
      "buts": "4",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/404.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/330.png"
     },
     "domicile": {
-     "code": "COL",
-     "nom": "Colorado Eagles",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/419.png"
+     "code": "TEX",
+     "nom": "Texas Stars",
+     "buts": "1",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/380.png"
     },
     "statut": "FINAL",
     "detail": "Final",
-    "heure_locale": "7:05 pm (America/Denver)",
-    "heure_he": "9:05pm",
-    "arena": "Blue Federal Credit Union Arena"
+    "heure_locale": "7:00 pm (America/Chicago)",
+    "heure_he": "8:00pm",
+    "arena": "H-E-B Center at Cedar Park"
    },
    {
-    "game_id": "1029512",
-    "date": "2026-12-16",
+    "game_id": "1029527",
+    "date": "2026-12-18",
     "visiteur": {
-     "code": "HSK",
-     "nom": "Henderson Silver Knights",
+     "code": "RFD",
+     "nom": "Rockford IceHogs",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/372.png"
+    },
+    "domicile": {
+     "code": "MB",
+     "nom": "Manitoba Moose",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/321.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Winnipeg)",
+    "heure_he": "7:00pm",
+    "arena": "Canada Life Centre"
+   },
+   {
+    "game_id": "1029523",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "ABB",
+     "nom": "Abbotsford Canucks",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/440.png"
+    },
+    "domicile": {
+     "code": "CGY",
+     "nom": "Calgary Wranglers",
      "buts": "5",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/437.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/444.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Edmonton)",
+    "heure_he": "8:00pm",
+    "arena": "Scotiabank Saddledome"
+   },
+   {
+    "game_id": "1029521",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "SJ",
+     "nom": "San Jose Barracuda",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/405.png"
     },
     "domicile": {
      "code": "BAK",
      "nom": "Bakersfield Condors",
-     "buts": "3",
+     "buts": "4",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/402.png"
     },
     "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "6:40 pm (America/Los_Angeles)",
-    "heure_he": "9:40pm",
+    "detail": "Final OT",
+    "heure_locale": "7:10 pm (America/Los_Angeles)",
+    "heure_he": "10:10pm",
     "arena": "Dignity Health Arena"
-   },
+   }
+  ]
+ },
+ "aujourdhui": {
+  "date": "2026-12-19",
+  "matchs": [
    {
-    "game_id": "1029515",
-    "date": "2026-12-16",
-    "visiteur": {
-     "code": "SJ",
-     "nom": "San Jose Barracuda",
-     "buts": "6",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/405.png"
-    },
-    "domicile": {
-     "code": "CV",
-     "nom": "Coachella Valley Firebirds",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/445.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:00 pm (America/Los_Angeles)",
-    "heure_he": "10:00pm",
-    "arena": "Acrisure Arena"
-   },
-   {
-    "game_id": "1029511",
-    "date": "2026-12-16",
+    "game_id": "1029541",
+    "date": "2026-12-19",
     "visiteur": {
      "code": "HAM",
      "nom": "Hamilton Hammers",
@@ -204,46 +230,62 @@
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/457.png"
     },
     "domicile": {
-     "code": "ABB",
-     "nom": "Abbotsford Canucks",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/440.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:00 pm (America/Vancouver)",
-    "heure_he": "9:00pm",
-    "arena": "Rogers Forum"
-   }
-  ]
- },
- "aujourdhui": {
-  "date": "2026-12-18",
-  "matchs": [
-   {
-    "game_id": "1029522",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "UTC",
-     "nom": "Utica Comets",
+     "code": "ROC",
+     "nom": "Rochester Americans",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png"
-    },
-    "domicile": {
-     "code": "BEL",
-     "nom": "Belleville Senators",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/413.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png"
     },
     "statut": "À VENIR",
     "detail": "",
-    "heure_locale": "7:00 pm (America/Toronto)",
-    "heure_he": "7:00pm",
-    "arena": "CIBC Place"
+    "heure_locale": "3:05 pm (America/Toronto)",
+    "heure_he": "3:05pm",
+    "arena": "Blue Cross Arena"
    },
    {
-    "game_id": "1029524",
-    "date": "2026-12-18",
+    "game_id": "1029533",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "SPR",
+     "nom": "Springfield Thunderbirds",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/411.png"
+    },
+    "domicile": {
+     "code": "CLT",
+     "nom": "Charlotte Checkers",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/384.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "4:00 pm (America/Toronto)",
+    "heure_he": "4:00pm",
+    "arena": "Bojangles Coliseum"
+   },
+   {
+    "game_id": "1029544",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "LAV",
+     "nom": "Laval Rocket",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png"
+    },
+    "domicile": {
+     "code": "TOR",
+     "nom": "Toronto Marlies",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "4:00 pm (America/Toronto)",
+    "heure_he": "4:00pm",
+    "arena": "Coca-Cola Coliseum"
+   },
+   {
+    "game_id": "1029534",
+    "date": "2026-12-19",
     "visiteur": {
      "code": "SYR",
      "nom": "Syracuse Crunch",
@@ -263,8 +305,8 @@
     "arena": "Rocket Arena"
    },
    {
-    "game_id": "1029525",
-    "date": "2026-12-18",
+    "game_id": "1029536",
+    "date": "2026-12-19",
     "visiteur": {
      "code": "MIL",
      "nom": "Milwaukee Admirals",
@@ -284,50 +326,50 @@
     "arena": "Van Andel Arena"
    },
    {
-    "game_id": "1029530",
-    "date": "2026-12-18",
+    "game_id": "1029532",
+    "date": "2026-12-19",
     "visiteur": {
-     "code": "HER",
-     "nom": "Hershey Bears",
+     "code": "UTC",
+     "nom": "Utica Comets",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png"
     },
     "domicile": {
+     "code": "BEL",
+     "nom": "Belleville Senators",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/413.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "CIBC Place"
+   },
+   {
+    "game_id": "1029538",
+    "date": "2026-12-19",
+    "visiteur": {
      "code": "WBS",
      "nom": "Wilkes-Barre/Scranton Penguins",
      "buts": "0",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/316.png"
     },
-    "statut": "À VENIR",
-    "detail": "",
-    "heure_locale": "7:05 pm (America/Toronto)",
-    "heure_he": "7:05pm",
-    "arena": "Mohegan Arena at Casey Plaza"
-   },
-   {
-    "game_id": "1029528",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "TOR",
-     "nom": "Toronto Marlies",
-     "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png"
-    },
     "domicile": {
-     "code": "ROC",
-     "nom": "Rochester Americans",
+     "code": "HER",
+     "nom": "Hershey Bears",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png"
     },
     "statut": "À VENIR",
     "detail": "",
-    "heure_locale": "7:05 pm (America/Toronto)",
-    "heure_he": "7:05pm",
-    "arena": "Blue Cross Arena"
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Giant Center"
    },
    {
-    "game_id": "1029526",
-    "date": "2026-12-18",
+    "game_id": "1029539",
+    "date": "2026-12-19",
     "visiteur": {
      "code": "LV",
      "nom": "Lehigh Valley Phantoms",
@@ -342,13 +384,34 @@
     },
     "statut": "À VENIR",
     "detail": "",
-    "heure_locale": "7:00 pm (America/Chicago)",
-    "heure_he": "8:00pm",
+    "heure_locale": "6:00 pm (America/Chicago)",
+    "heure_he": "7:00pm",
     "arena": "Casey’s Center"
    },
    {
-    "game_id": "1029529",
-    "date": "2026-12-18",
+    "game_id": "1029540",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "HFD",
+     "nom": "Hartford Wolf Pack",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/307.png"
+    },
+    "domicile": {
+     "code": "PRO",
+     "nom": "Providence Bruins",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/309.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:05 pm (America/Toronto)",
+    "heure_he": "7:05pm",
+    "arena": "Amica Mutual Pavilion"
+   },
+   {
+    "game_id": "1029543",
+    "date": "2026-12-19",
     "visiteur": {
      "code": "CHI",
      "nom": "Chicago Wolves",
@@ -368,50 +431,71 @@
     "arena": "H-E-B Center at Cedar Park"
    },
    {
-    "game_id": "1029527",
-    "date": "2026-12-18",
+    "game_id": "1029535",
+    "date": "2026-12-19",
     "visiteur": {
-     "code": "RFD",
-     "nom": "Rockford IceHogs",
+     "code": "TUC",
+     "nom": "Tucson Roadrunners",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/372.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/412.png"
     },
     "domicile": {
-     "code": "MB",
-     "nom": "Manitoba Moose",
+     "code": "COL",
+     "nom": "Colorado Eagles",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/321.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/419.png"
     },
     "statut": "À VENIR",
     "detail": "",
-    "heure_locale": "7:00 pm (America/Winnipeg)",
-    "heure_he": "7:00pm",
-    "arena": "Canada Life Centre"
+    "heure_locale": "6:05 pm (America/Denver)",
+    "heure_he": "8:05pm",
+    "arena": "Blue Federal Credit Union Arena"
    },
    {
-    "game_id": "1029523",
-    "date": "2026-12-18",
+    "game_id": "1029542",
+    "date": "2026-12-19",
     "visiteur": {
-     "code": "ABB",
-     "nom": "Abbotsford Canucks",
+     "code": "CV",
+     "nom": "Coachella Valley Firebirds",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/440.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/445.png"
     },
     "domicile": {
-     "code": "CGY",
-     "nom": "Calgary Wranglers",
+     "code": "SD",
+     "nom": "San Diego Gulls",
      "buts": "0",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/444.png"
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/404.png"
     },
     "statut": "À VENIR",
     "detail": "",
-    "heure_locale": "7:00 pm (America/Edmonton)",
-    "heure_he": "8:00pm",
-    "arena": "Scotiabank Saddledome"
+    "heure_locale": "6:00 pm (America/Los_Angeles)",
+    "heure_he": "9:00pm",
+    "arena": "Pechanga Arena San Diego"
    },
    {
-    "game_id": "1029521",
-    "date": "2026-12-18",
+    "game_id": "1029537",
+    "date": "2026-12-19",
+    "visiteur": {
+     "code": "ONT",
+     "nom": "Ontario Reign",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/403.png"
+    },
+    "domicile": {
+     "code": "HSK",
+     "nom": "Henderson Silver Knights",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/437.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "6:00 pm (America/Los_Angeles)",
+    "heure_he": "9:00pm",
+    "arena": "Lee’s Family Forum"
+   },
+   {
+    "game_id": "1029531",
+    "date": "2026-12-19",
     "visiteur": {
      "code": "SJ",
      "nom": "San Jose Barracuda",
@@ -433,305 +517,6 @@
   ]
  },
  "prochains": [
-  {
-   "date": "2026-12-19",
-   "matchs": [
-    {
-     "game_id": "1029541",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "HAM",
-      "nom": "Hamilton Hammers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/457.png"
-     },
-     "domicile": {
-      "code": "ROC",
-      "nom": "Rochester Americans",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "3:05 pm (America/Toronto)",
-     "heure_he": "3:05pm",
-     "arena": "Blue Cross Arena"
-    },
-    {
-     "game_id": "1029533",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "SPR",
-      "nom": "Springfield Thunderbirds",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/411.png"
-     },
-     "domicile": {
-      "code": "CLT",
-      "nom": "Charlotte Checkers",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/384.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "4:00 pm (America/Toronto)",
-     "heure_he": "4:00pm",
-     "arena": "Bojangles Coliseum"
-    },
-    {
-     "game_id": "1029544",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "LAV",
-      "nom": "Laval Rocket",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png"
-     },
-     "domicile": {
-      "code": "TOR",
-      "nom": "Toronto Marlies",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "4:00 pm (America/Toronto)",
-     "heure_he": "4:00pm",
-     "arena": "Coca-Cola Coliseum"
-    },
-    {
-     "game_id": "1029534",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "SYR",
-      "nom": "Syracuse Crunch",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/324.png"
-     },
-     "domicile": {
-      "code": "CLE",
-      "nom": "Cleveland Monsters",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/373.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Rocket Arena"
-    },
-    {
-     "game_id": "1029536",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "MIL",
-      "nom": "Milwaukee Admirals",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/327.png"
-     },
-     "domicile": {
-      "code": "GR",
-      "nom": "Grand Rapids Griffins",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/328.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Van Andel Arena"
-    },
-    {
-     "game_id": "1029532",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "UTC",
-      "nom": "Utica Comets",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png"
-     },
-     "domicile": {
-      "code": "BEL",
-      "nom": "Belleville Senators",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/413.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "CIBC Place"
-    },
-    {
-     "game_id": "1029538",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "WBS",
-      "nom": "Wilkes-Barre/Scranton Penguins",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/316.png"
-     },
-     "domicile": {
-      "code": "HER",
-      "nom": "Hershey Bears",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Giant Center"
-    },
-    {
-     "game_id": "1029539",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "LV",
-      "nom": "Lehigh Valley Phantoms",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/313.png"
-     },
-     "domicile": {
-      "code": "IA",
-      "nom": "Iowa Wild",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/389.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:00 pm (America/Chicago)",
-     "heure_he": "7:00pm",
-     "arena": "Casey’s Center"
-    },
-    {
-     "game_id": "1029540",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "HFD",
-      "nom": "Hartford Wolf Pack",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/307.png"
-     },
-     "domicile": {
-      "code": "PRO",
-      "nom": "Providence Bruins",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/309.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:05 pm (America/Toronto)",
-     "heure_he": "7:05pm",
-     "arena": "Amica Mutual Pavilion"
-    },
-    {
-     "game_id": "1029543",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "CHI",
-      "nom": "Chicago Wolves",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/330.png"
-     },
-     "domicile": {
-      "code": "TEX",
-      "nom": "Texas Stars",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/380.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Chicago)",
-     "heure_he": "8:00pm",
-     "arena": "H-E-B Center at Cedar Park"
-    },
-    {
-     "game_id": "1029535",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "TUC",
-      "nom": "Tucson Roadrunners",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/412.png"
-     },
-     "domicile": {
-      "code": "COL",
-      "nom": "Colorado Eagles",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/419.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:05 pm (America/Denver)",
-     "heure_he": "8:05pm",
-     "arena": "Blue Federal Credit Union Arena"
-    },
-    {
-     "game_id": "1029542",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "CV",
-      "nom": "Coachella Valley Firebirds",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/445.png"
-     },
-     "domicile": {
-      "code": "SD",
-      "nom": "San Diego Gulls",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/404.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:00 pm (America/Los_Angeles)",
-     "heure_he": "9:00pm",
-     "arena": "Pechanga Arena San Diego"
-    },
-    {
-     "game_id": "1029537",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "ONT",
-      "nom": "Ontario Reign",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/403.png"
-     },
-     "domicile": {
-      "code": "HSK",
-      "nom": "Henderson Silver Knights",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/437.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "6:00 pm (America/Los_Angeles)",
-     "heure_he": "9:00pm",
-     "arena": "Lee’s Family Forum"
-    },
-    {
-     "game_id": "1029531",
-     "date": "2026-12-19",
-     "visiteur": {
-      "code": "SJ",
-      "nom": "San Jose Barracuda",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/405.png"
-     },
-     "domicile": {
-      "code": "BAK",
-      "nom": "Bakersfield Condors",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/402.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:10 pm (America/Los_Angeles)",
-     "heure_he": "10:10pm",
-     "arena": "Dignity Health Arena"
-    }
-   ]
-  },
   {
    "date": "2026-12-20",
    "matchs": [
@@ -939,16 +724,16 @@
     {
      "nom": "Hershey Bears",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png",
-     "pj": "27",
+     "pj": "28",
      "v": "18",
-     "d": "9",
+     "d": "10",
      "dp": "0",
-     "bp": "89",
-     "bc": "69",
+     "bp": "95",
+     "bc": "78",
      "pts": "36",
-     "an_pct": "18.2",
-     "dn_pct": "85.1",
-     "sequence": "2W"
+     "an_pct": "19.6",
+     "dn_pct": "84.4",
+     "sequence": "1L"
     },
     {
      "nom": "Providence Bruins",
@@ -963,6 +748,20 @@
      "an_pct": "18.8",
      "dn_pct": "82.7",
      "sequence": "1L"
+    },
+    {
+     "nom": "Wilkes-Barre/Scranton Penguins",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/316.png",
+     "pj": "30",
+     "v": "15",
+     "d": "12",
+     "dp": "3",
+     "bp": "96",
+     "bc": "94",
+     "pts": "33",
+     "an_pct": "18.9",
+     "dn_pct": "76.4",
+     "sequence": "3W"
     },
     {
      "nom": "Charlotte Checkers",
@@ -993,20 +792,6 @@
      "sequence": "4L"
     },
     {
-     "nom": "Wilkes-Barre/Scranton Penguins",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/316.png",
-     "pj": "29",
-     "v": "14",
-     "d": "12",
-     "dp": "3",
-     "bp": "87",
-     "bc": "88",
-     "pts": "31",
-     "an_pct": "18.2",
-     "dn_pct": "77.3",
-     "sequence": "2W"
-    },
-    {
      "nom": "Springfield Thunderbirds",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/411.png",
      "pj": "26",
@@ -1023,22 +808,36 @@
     {
      "nom": "Lehigh Valley Phantoms",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/313.png",
-     "pj": "27",
-     "v": "8",
+     "pj": "28",
+     "v": "9",
      "d": "16",
      "dp": "3",
-     "bp": "67",
-     "bc": "101",
-     "pts": "19",
-     "an_pct": "17.9",
-     "dn_pct": "82.4",
-     "sequence": "1L"
+     "bp": "69",
+     "bc": "102",
+     "pts": "21",
+     "an_pct": "18.4",
+     "dn_pct": "82.1",
+     "sequence": "1W"
     }
    ]
   },
   {
    "groupe": "North Division",
    "equipes": [
+    {
+     "nom": "Rochester Americans",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png",
+     "pj": "28",
+     "v": "18",
+     "d": "9",
+     "dp": "1",
+     "bp": "101",
+     "bc": "75",
+     "pts": "37",
+     "an_pct": "19.5",
+     "dn_pct": "79.4",
+     "sequence": "2W"
+    },
     {
      "nom": "Laval Rocket",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png",
@@ -1054,74 +853,60 @@
      "sequence": "1L"
     },
     {
-     "nom": "Rochester Americans",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png",
-     "pj": "27",
+     "nom": "Utica Comets",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png",
+     "pj": "25",
      "v": "17",
-     "d": "9",
+     "d": "7",
      "dp": "1",
-     "bp": "96",
-     "bc": "73",
+     "bp": "73",
+     "bc": "59",
      "pts": "35",
-     "an_pct": "19.5",
-     "dn_pct": "79.1",
-     "sequence": "1W"
+     "an_pct": "18.3",
+     "dn_pct": "86.8",
+     "sequence": "4W"
     },
     {
      "nom": "Toronto Marlies",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png",
-     "pj": "27",
+     "pj": "28",
      "v": "15",
-     "d": "7",
+     "d": "8",
      "dp": "5",
-     "bp": "99",
-     "bc": "81",
+     "bp": "101",
+     "bc": "86",
      "pts": "35",
-     "an_pct": "21.8",
-     "dn_pct": "79.6",
-     "sequence": "2L"
-    },
-    {
-     "nom": "Utica Comets",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png",
-     "pj": "24",
-     "v": "16",
-     "d": "7",
-     "dp": "1",
-     "bp": "66",
-     "bc": "56",
-     "pts": "33",
-     "an_pct": "18.0",
-     "dn_pct": "86.2",
-     "sequence": "3W"
+     "an_pct": "21.4",
+     "dn_pct": "79.7",
+     "sequence": "3L"
     },
     {
      "nom": "Belleville Senators",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/413.png",
-     "pj": "28",
+     "pj": "29",
      "v": "13",
-     "d": "13",
+     "d": "14",
      "dp": "2",
-     "bp": "81",
-     "bc": "86",
+     "bp": "84",
+     "bc": "93",
      "pts": "28",
-     "an_pct": "23.5",
-     "dn_pct": "76.5",
-     "sequence": "1W"
+     "an_pct": "22.6",
+     "dn_pct": "76.4",
+     "sequence": "1L"
     },
     {
      "nom": "Syracuse Crunch",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/324.png",
-     "pj": "26",
-     "v": "11",
+     "pj": "27",
+     "v": "12",
      "d": "11",
      "dp": "4",
-     "bp": "70",
-     "bc": "78",
-     "pts": "26",
-     "an_pct": "16.8",
-     "dn_pct": "76.8",
-     "sequence": "1L"
+     "bp": "76",
+     "bc": "79",
+     "pts": "28",
+     "an_pct": "18.6",
+     "dn_pct": "77.4",
+     "sequence": "1W"
     },
     {
      "nom": "Hamilton Hammers",
@@ -1140,16 +925,16 @@
     {
      "nom": "Cleveland Monsters",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/373.png",
-     "pj": "26",
+     "pj": "27",
      "v": "11",
-     "d": "14",
+     "d": "15",
      "dp": "1",
-     "bp": "79",
-     "bc": "95",
+     "bp": "80",
+     "bc": "101",
      "pts": "23",
-     "an_pct": "16.8",
-     "dn_pct": "74.5",
-     "sequence": "1L"
+     "an_pct": "16.4",
+     "dn_pct": "73.2",
+     "sequence": "2L"
     }
    ]
   },
@@ -1159,106 +944,120 @@
     {
      "nom": "Grand Rapids Griffins",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/328.png",
-     "pj": "29",
+     "pj": "30",
      "v": "21",
-     "d": "5",
+     "d": "6",
      "dp": "3",
-     "bp": "111",
-     "bc": "76",
+     "bp": "113",
+     "bc": "79",
      "pts": "45",
-     "an_pct": "25.2",
-     "dn_pct": "89.6",
-     "sequence": "3W"
+     "an_pct": "24.4",
+     "dn_pct": "89.9",
+     "sequence": "1L"
     },
     {
      "nom": "Manitoba Moose",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/321.png",
-     "pj": "33",
+     "pj": "34",
      "v": "20",
-     "d": "11",
+     "d": "12",
      "dp": "2",
-     "bp": "109",
-     "bc": "92",
+     "bp": "111",
+     "bc": "96",
      "pts": "42",
      "an_pct": "16.8",
-     "dn_pct": "80.5",
-     "sequence": "1L"
+     "dn_pct": "80.8",
+     "sequence": "2L"
     },
     {
      "nom": "Milwaukee Admirals",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/327.png",
-     "pj": "28",
-     "v": "19",
+     "pj": "29",
+     "v": "20",
      "d": "8",
      "dp": "1",
-     "bp": "80",
-     "bc": "65",
-     "pts": "39",
-     "an_pct": "15.2",
-     "dn_pct": "85.7",
-     "sequence": "2W"
+     "bp": "83",
+     "bc": "67",
+     "pts": "41",
+     "an_pct": "14.7",
+     "dn_pct": "86.2",
+     "sequence": "3W"
     },
     {
      "nom": "Chicago Wolves",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/330.png",
-     "pj": "27",
-     "v": "12",
+     "pj": "28",
+     "v": "13",
      "d": "13",
      "dp": "2",
-     "bp": "77",
-     "bc": "94",
-     "pts": "26",
-     "an_pct": "17.4",
-     "dn_pct": "85.9",
-     "sequence": "3L"
+     "bp": "81",
+     "bc": "95",
+     "pts": "28",
+     "an_pct": "18.0",
+     "dn_pct": "86.3",
+     "sequence": "1W"
     },
     {
      "nom": "Iowa Wild",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/389.png",
-     "pj": "28",
+     "pj": "29",
      "v": "10",
      "d": "13",
-     "dp": "5",
-     "bp": "72",
-     "bc": "87",
-     "pts": "25",
-     "an_pct": "12.5",
-     "dn_pct": "77.9",
-     "sequence": "1L"
+     "dp": "6",
+     "bp": "73",
+     "bc": "89",
+     "pts": "26",
+     "an_pct": "12.9",
+     "dn_pct": "77.6",
+     "sequence": "2L"
     },
     {
      "nom": "Rockford IceHogs",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/372.png",
-     "pj": "28",
-     "v": "10",
+     "pj": "29",
+     "v": "11",
      "d": "17",
      "dp": "1",
-     "bp": "71",
-     "bc": "96",
-     "pts": "21",
-     "an_pct": "18.4",
-     "dn_pct": "78.7",
-     "sequence": "3W"
+     "bp": "75",
+     "bc": "98",
+     "pts": "23",
+     "an_pct": "18.1",
+     "dn_pct": "79.0",
+     "sequence": "4W"
     },
     {
      "nom": "Texas Stars",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/380.png",
-     "pj": "28",
+     "pj": "29",
      "v": "8",
-     "d": "16",
+     "d": "17",
      "dp": "4",
-     "bp": "67",
-     "bc": "97",
+     "bp": "68",
+     "bc": "101",
      "pts": "20",
-     "an_pct": "14.0",
-     "dn_pct": "84.2",
-     "sequence": "6L"
+     "an_pct": "13.5",
+     "dn_pct": "83.6",
+     "sequence": "7L"
     }
    ]
   },
   {
    "groupe": "Pacific Division",
    "equipes": [
+    {
+     "nom": "Calgary Wranglers",
+     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/444.png",
+     "pj": "31",
+     "v": "20",
+     "d": "10",
+     "dp": "1",
+     "bp": "100",
+     "bc": "81",
+     "pts": "41",
+     "an_pct": "23.4",
+     "dn_pct": "84.3",
+     "sequence": "7W"
+    },
     {
      "nom": "Tucson Roadrunners",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/412.png",
@@ -1272,20 +1071,6 @@
      "an_pct": "17.2",
      "dn_pct": "83.5",
      "sequence": "1L"
-    },
-    {
-     "nom": "Calgary Wranglers",
-     "logo": "https://assets.leaguestat.com/ahl/logos/50x50/444.png",
-     "pj": "30",
-     "v": "19",
-     "d": "10",
-     "dp": "1",
-     "bp": "95",
-     "bc": "79",
-     "pts": "39",
-     "an_pct": "22.3",
-     "dn_pct": "83.2",
-     "sequence": "6W"
     },
     {
      "nom": "Henderson Silver Knights",
@@ -1318,16 +1103,16 @@
     {
      "nom": "Abbotsford Canucks",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/440.png",
-     "pj": "28",
+     "pj": "29",
      "v": "14",
-     "d": "9",
+     "d": "10",
      "dp": "5",
-     "bp": "83",
-     "bc": "82",
+     "bp": "85",
+     "bc": "87",
      "pts": "33",
-     "an_pct": "17.8",
-     "dn_pct": "84.4",
-     "sequence": "1W"
+     "an_pct": "16.7",
+     "dn_pct": "83.0",
+     "sequence": "1L"
     },
     {
      "nom": "Coachella Valley Firebirds",
@@ -1360,16 +1145,16 @@
     {
      "nom": "San Jose Barracuda",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/405.png",
-     "pj": "29",
+     "pj": "30",
      "v": "14",
      "d": "15",
-     "dp": "0",
-     "bp": "92",
-     "bc": "106",
-     "pts": "28",
-     "an_pct": "23.2",
-     "dn_pct": "79.3",
-     "sequence": "2W"
+     "dp": "1",
+     "bp": "95",
+     "bc": "110",
+     "pts": "29",
+     "an_pct": "23.3",
+     "dn_pct": "79.1",
+     "sequence": "1L"
     },
     {
      "nom": "Colorado Eagles",
@@ -1388,16 +1173,16 @@
     {
      "nom": "Bakersfield Condors",
      "logo": "https://assets.leaguestat.com/ahl/logos/50x50/402.png",
-     "pj": "27",
-     "v": "5",
+     "pj": "28",
+     "v": "6",
      "d": "16",
      "dp": "6",
-     "bp": "62",
-     "bc": "100",
-     "pts": "16",
-     "an_pct": "16.7",
-     "dn_pct": "76.0",
-     "sequence": "13L"
+     "bp": "66",
+     "bc": "103",
+     "pts": "18",
+     "an_pct": "17.0",
+     "dn_pct": "75.9",
+     "sequence": "1W"
     }
    ]
   }
@@ -1407,27 +1192,37 @@
    "joueur": "Jonny Brodzinski",
    "equipe": "Hershey Bears",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png",
-   "pj": "25",
-   "b": "20",
+   "pj": "26",
+   "b": "21",
    "p": "12",
-   "pts": "32",
-   "pun": "14"
+   "pts": "33",
+   "pun": "16"
   },
   {
    "joueur": "Dominik Shine",
    "equipe": "Grand Rapids Griffins",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/328.png",
-   "pj": "29",
-   "b": "13",
+   "pj": "30",
+   "b": "14",
    "p": "18",
-   "pts": "31",
+   "pts": "32",
    "pun": "18"
+  },
+  {
+   "joueur": "Andrew Cristall",
+   "equipe": "Hershey Bears",
+   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png",
+   "pj": "28",
+   "b": "8",
+   "p": "23",
+   "pts": "31",
+   "pun": "21"
   },
   {
    "joueur": "Noah Gregor",
    "equipe": "Manitoba Moose",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/321.png",
-   "pj": "29",
+   "pj": "30",
    "b": "14",
    "p": "16",
    "pts": "30",
@@ -1437,71 +1232,61 @@
    "joueur": "Gavin Hayes",
    "equipe": "Rockford IceHogs",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/372.png",
-   "pj": "28",
+   "pj": "29",
    "b": "13",
    "p": "17",
    "pts": "30",
    "pun": "12"
   },
   {
-   "joueur": "Andrew Cristall",
-   "equipe": "Hershey Bears",
-   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/319.png",
-   "pj": "27",
-   "b": "7",
-   "p": "21",
+   "joueur": "Jason Polin",
+   "equipe": "Rochester Americans",
+   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/323.png",
+   "pj": "26",
+   "b": "17",
+   "p": "11",
    "pts": "28",
-   "pun": "21"
-  },
-  {
-   "joueur": "Luke Mittelstadt",
-   "equipe": "Laval Rocket",
-   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png",
-   "pj": "23",
-   "b": "6",
-   "p": "22",
-   "pts": "28",
-   "pun": "8"
-  },
-  {
-   "joueur": "Reilly Walsh",
-   "equipe": "Laval Rocket",
-   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png",
-   "pj": "29",
-   "b": "5",
-   "p": "23",
-   "pts": "28",
-   "pun": "8"
-  },
-  {
-   "joueur": "John Leonard",
-   "equipe": "Grand Rapids Griffins",
-   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/328.png",
-   "pj": "21",
-   "b": "20",
-   "p": "7",
-   "pts": "27",
    "pun": "8"
   },
   {
    "joueur": "Vinni Lettieri",
    "equipe": "Toronto Marlies",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png",
-   "pj": "18",
-   "b": "15",
+   "pj": "19",
+   "b": "16",
    "p": "12",
-   "pts": "27",
+   "pts": "28",
    "pun": "2"
   },
   {
    "joueur": "Xavier Bourgault",
    "equipe": "Belleville Senators",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/413.png",
-   "pj": "26",
+   "pj": "27",
    "b": "14",
-   "p": "13",
-   "pts": "27",
-   "pun": "18"
+   "p": "14",
+   "pts": "28",
+   "pun": "20"
+  },
+  {
+   "joueur": "Bradly Nadeau",
+   "equipe": "Chicago Wolves",
+   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/330.png",
+   "pj": "26",
+   "b": "12",
+   "p": "16",
+   "pts": "28",
+   "pun": "21"
+  },
+  {
+   "joueur": "Logan Shaw",
+   "equipe": "Toronto Marlies",
+   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/335.png",
+   "pj": "28",
+   "b": "10",
+   "p": "18",
+   "pts": "28",
+   "pun": "10"
   }
  ],
  "meneurs_gardiens": [
@@ -1539,11 +1324,21 @@
    "gardien": "Matt Murray",
    "equipe": "Milwaukee Admirals",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/327.png",
-   "pj": "17",
-   "v": "14",
+   "pj": "18",
+   "v": "15",
    "moy": "1.98",
    "pct": "0.926",
    "blanch": "3"
+  },
+  {
+   "gardien": "Owen Say",
+   "equipe": "Calgary Wranglers",
+   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/444.png",
+   "pj": "10",
+   "v": "8",
+   "moy": "2.01",
+   "pct": "0.926",
+   "blanch": "1"
   },
   {
    "gardien": "Jiří Patera",
@@ -1576,16 +1371,6 @@
    "blanch": "1"
   },
   {
-   "gardien": "Jakub Málek",
-   "equipe": "Utica Comets",
-   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png",
-   "pj": "10",
-   "v": "6",
-   "moy": "2.20",
-   "pct": "0.894",
-   "blanch": "2"
-  },
-  {
    "gardien": "Kaapo Kähkönen",
    "equipe": "Laval Rocket",
    "logo": "https://assets.leaguestat.com/ahl/logos/50x50/415.png",
@@ -1596,14 +1381,14 @@
    "blanch": "2"
   },
   {
-   "gardien": "Cooper Black",
-   "equipe": "Charlotte Checkers",
-   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/384.png",
-   "pj": "15",
+   "gardien": "Jakub Málek",
+   "equipe": "Utica Comets",
+   "logo": "https://assets.leaguestat.com/ahl/logos/50x50/390.png",
+   "pj": "11",
    "v": "7",
-   "moy": "2.33",
-   "pct": "0.912",
-   "blanch": "1"
+   "moy": "2.28",
+   "pct": "0.890",
+   "blanch": "2"
   }
  ],
  "saison_commencee": true
