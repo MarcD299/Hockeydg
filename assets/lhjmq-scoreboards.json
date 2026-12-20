@@ -1,31 +1,10 @@
 {
  "ligue": "LHJMQ",
- "date_donnees": "2026-12-19",
+ "date_donnees": "2026-12-20",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-18",
   "matchs": [
-   {
-    "game_id": "33085",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "Cap",
-     "nom": "Cape Breton, Eagles",
-     "buts": "4",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
-    },
-    "domicile": {
-     "code": "SNB",
-     "nom": "Saint John, Sea Dogs",
-     "buts": "7",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:00 pm (America/Halifax)",
-    "heure_he": "6:00pm",
-    "arena": "TD Station"
-   },
    {
     "game_id": "32891",
     "date": "2026-12-18",
@@ -69,67 +48,25 @@
     "arena": "Centre Avenir"
    },
    {
-    "game_id": "33021",
+    "game_id": "33085",
     "date": "2026-12-18",
     "visiteur": {
-     "code": "BaC",
-     "nom": "Baie-Comeau, Drakkar",
-     "buts": "2",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
-    },
-    "domicile": {
-     "code": "Rim",
-     "nom": "Rimouski, Océanic",
-     "buts": "7",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:00 pm (America/Toronto)",
-    "heure_he": "7:00pm",
-    "arena": "Colisée Financière Sun Life"
-   },
-   {
-    "game_id": "33215",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "Chi",
-     "nom": "Chicoutimi, Saguenéens",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
-    },
-    "domicile": {
-     "code": "Vic",
-     "nom": "Victoriaville, Tigres",
-     "buts": "5",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png"
-    },
-    "statut": "FINAL",
-    "detail": "Final",
-    "heure_locale": "7:00 pm (America/Toronto)",
-    "heure_he": "7:00pm",
-    "arena": "Colisée Desjardins"
-   },
-   {
-    "game_id": "33115",
-    "date": "2026-12-18",
-    "visiteur": {
-     "code": "Rou",
-     "nom": "Rouyn-Noranda, Huskies",
-     "buts": "3",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
-    },
-    "domicile": {
-     "code": "Sha",
-     "nom": "Shawinigan, Cataractes",
+     "code": "Cap",
+     "nom": "Cape Breton, Eagles",
      "buts": "4",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+    },
+    "domicile": {
+     "code": "SNB",
+     "nom": "Saint John, Sea Dogs",
+     "buts": "7",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
     },
     "statut": "FINAL",
-    "detail": "Final FU",
-    "heure_locale": "7:00 pm (America/Toronto)",
-    "heure_he": "7:00pm",
-    "arena": "Centre Gervais Auto"
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Halifax)",
+    "heure_he": "6:00pm",
+    "arena": "TD Station"
    },
    {
     "game_id": "32826",
@@ -174,6 +111,69 @@
     "arena": "Centre Excellence Sports Rousseau"
    },
    {
+    "game_id": "33215",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "Chi",
+     "nom": "Chicoutimi, Saguenéens",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
+    },
+    "domicile": {
+     "code": "Vic",
+     "nom": "Victoriaville, Tigres",
+     "buts": "5",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Colisée Desjardins"
+   },
+   {
+    "game_id": "33115",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "Rou",
+     "nom": "Rouyn-Noranda, Huskies",
+     "buts": "3",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
+    },
+    "domicile": {
+     "code": "Sha",
+     "nom": "Shawinigan, Cataractes",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final FU",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Centre Gervais Auto"
+   },
+   {
+    "game_id": "33021",
+    "date": "2026-12-18",
+    "visiteur": {
+     "code": "BaC",
+     "nom": "Baie-Comeau, Drakkar",
+     "buts": "2",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
+    },
+    "domicile": {
+     "code": "Rim",
+     "nom": "Rimouski, Océanic",
+     "buts": "7",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Colisée Financière Sun Life"
+   },
+   {
     "game_id": "32859",
     "date": "2026-12-18",
     "visiteur": {
@@ -197,7 +197,7 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "matchs": []
  },
  "prochains": [
@@ -266,27 +266,6 @@
      "heure_locale": "7:00 pm (America/Halifax)",
      "heure_he": "6:00pm",
      "arena": "Centre Avenir"
-    },
-    {
-     "game_id": "33022",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "Chi",
-      "nom": "Chicoutimi, Saguenéens",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
-     },
-     "domicile": {
-      "code": "Rim",
-      "nom": "Rimouski, Océanic",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Colisée Financière Sun Life"
     },
     {
      "game_id": "33150",
@@ -392,6 +371,27 @@
      "heure_locale": "7:00 pm (America/Toronto)",
      "heure_he": "7:00pm",
      "arena": "Centre Excellence Sports Rousseau"
+    },
+    {
+     "game_id": "33022",
+     "date": "2026-12-28",
+     "visiteur": {
+      "code": "Chi",
+      "nom": "Chicoutimi, Saguenéens",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
+     },
+     "domicile": {
+      "code": "Rim",
+      "nom": "Rimouski, Océanic",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "Colisée Financière Sun Life"
     }
    ]
   },
@@ -446,27 +446,6 @@
    "date": "2026-12-30",
    "matchs": [
     {
-     "game_id": "32730",
-     "date": "2026-12-30",
-     "visiteur": {
-      "code": "Hal",
-      "nom": "Halifax, Mooseheads",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png"
-     },
-     "domicile": {
-      "code": "Cap",
-      "nom": "Cape Breton, Eagles",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "Centre 200"
-    },
-    {
      "game_id": "33086",
      "date": "2026-12-30",
      "visiteur": {
@@ -486,6 +465,27 @@
      "heure_locale": "7:00 pm (America/Halifax)",
      "heure_he": "6:00pm",
      "arena": "TD Station"
+    },
+    {
+     "game_id": "32730",
+     "date": "2026-12-30",
+     "visiteur": {
+      "code": "Hal",
+      "nom": "Halifax, Mooseheads",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png"
+     },
+     "domicile": {
+      "code": "Cap",
+      "nom": "Cape Breton, Eagles",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Halifax)",
+     "heure_he": "6:00pm",
+     "arena": "Centre 200"
     },
     {
      "game_id": "32828",
@@ -549,6 +549,200 @@
      "heure_locale": "7:00 pm (America/Toronto)",
      "heure_he": "7:00pm",
      "arena": "Aréna Glencore"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "matchs": [
+    {
+     "game_id": "32892",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Cap",
+      "nom": "Cape Breton, Eagles",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+     },
+     "domicile": {
+      "code": "Hal",
+      "nom": "Halifax, Mooseheads",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Halifax)",
+     "heure_he": "1:00pm",
+     "arena": "Scotiabank Centre"
+    },
+    {
+     "game_id": "33087",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "NFL",
+      "nom": "Terre-Neuve, Régiment",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
+     },
+     "domicile": {
+      "code": "SNB",
+      "nom": "Saint John, Sea Dogs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Halifax)",
+     "heure_he": "1:00pm",
+     "arena": "TD Station"
+    },
+    {
+     "game_id": "32666",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Chi",
+      "nom": "Chicoutimi, Saguenéens",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
+     },
+     "domicile": {
+      "code": "BaC",
+      "nom": "Baie-Comeau, Drakkar",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre sportif Alcoa"
+    },
+    {
+     "game_id": "32990",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Dru",
+      "nom": "Drummondville, Voltigeurs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
+     },
+     "domicile": {
+      "code": "Que",
+      "nom": "Québec, Remparts",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre Vidéotron"
+    },
+    {
+     "game_id": "33117",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "BLB",
+      "nom": "Blainville-Boisbriand, Armada",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png"
+     },
+     "domicile": {
+      "code": "Sha",
+      "nom": "Shawinigan, Cataractes",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre Gervais Auto"
+    },
+    {
+     "game_id": "33152",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Gat",
+      "nom": "Gatineau, Olympiques",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
+     },
+     "domicile": {
+      "code": "She",
+      "nom": "Sherbrooke, Phœnix ",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Palais des Sports Léopold-Drolet"
+    },
+    {
+     "game_id": "33182",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Rou",
+      "nom": "Rouyn-Noranda, Huskies",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
+     },
+     "domicile": {
+      "code": "VdO",
+      "nom": "Val-d'Or, Foreurs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre Agnico Eagle"
+    },
+    {
+     "game_id": "33217",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Rim",
+      "nom": "Rimouski, Océanic",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
+     },
+     "domicile": {
+      "code": "Vic",
+      "nom": "Victoriaville, Tigres",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Colisée Desjardins"
+    },
+    {
+     "game_id": "32926",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Cha",
+      "nom": "Charlottetown, Islanders",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/7.png"
+     },
+     "domicile": {
+      "code": "Mon",
+      "nom": "Moncton, Wildcats",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/1.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Halifax)",
+     "heure_he": "3:00pm",
+     "arena": "Centre Avenir"
     }
    ]
   }
@@ -1002,8 +1196,8 @@
   },
   {
    "gardien": "Gillham-Cirka, Nicolas",
-   "equipe": "Blainville-Boisbriand, Armada",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png",
+   "equipe": "Cape Breton, Eagles",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png",
    "pj": "17",
    "v": "6",
    "moy": "2.85",
