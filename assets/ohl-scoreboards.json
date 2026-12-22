@@ -1,6 +1,6 @@
 {
  "ligue": "OHL",
- "date_donnees": "2026-12-21",
+ "date_donnees": "2026-12-22",
  "source": "HockeyTech/LeagueStat",
  "hier": {
   "date": "2026-12-20",
@@ -29,7 +29,7 @@
   ]
  },
  "aujourdhui": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "matchs": []
  },
  "prochains": [
@@ -79,27 +79,6 @@
      "arena": "Dort Financial Center"
     },
     {
-     "game_id": "29337",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "BFD",
-      "nom": "Brantford Bulldogs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png"
-     },
-     "domicile": {
-      "code": "BRAM",
-      "nom": "Brampton Steelheads",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "CAA Centre"
-    },
-    {
      "game_id": "29340",
      "date": "2026-12-28",
      "visiteur": {
@@ -119,6 +98,27 @@
      "heure_locale": "7:00 pm (America/Toronto)",
      "heure_he": "7:00pm",
      "arena": "Harry Lumley Bayshore Community Centre"
+    },
+    {
+     "game_id": "29337",
+     "date": "2026-12-28",
+     "visiteur": {
+      "code": "BFD",
+      "nom": "Brantford Bulldogs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png"
+     },
+     "domicile": {
+      "code": "BRAM",
+      "nom": "Brampton Steelheads",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:00 pm (America/Toronto)",
+     "heure_he": "7:00pm",
+     "arena": "CAA Centre"
     }
    ]
   },
@@ -276,6 +276,179 @@
      "heure_locale": "7:07 pm (America/Toronto)",
      "heure_he": "7:07pm",
      "arena": "GFL Memorial Gardens"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "matchs": [
+    {
+     "game_id": "29353",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "BRAM",
+      "nom": "Brampton Steelheads",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/18.png"
+     },
+     "domicile": {
+      "code": "NB",
+      "nom": "North Bay Battalion",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/19.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "1:00 pm (America/Toronto)",
+     "heure_he": "1:00pm",
+     "arena": "Boart Longyear Memorial Gardens"
+    },
+    {
+     "game_id": "29354",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "OSH",
+      "nom": "Oshawa Generals",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/4.png"
+     },
+     "domicile": {
+      "code": "PBO",
+      "nom": "Peterborough Petes",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/6.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:05 pm (America/Toronto)",
+     "heure_he": "2:05pm",
+     "arena": "Peterborough Memorial Centre"
+    },
+    {
+     "game_id": "29355",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "SAG",
+      "nom": "Saginaw Spirit",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/34.png"
+     },
+     "domicile": {
+      "code": "WSR",
+      "nom": "Windsor Spitfires",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/17.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:05 pm (America/Toronto)",
+     "heure_he": "2:05pm",
+     "arena": "WFCU Centre"
+    },
+    {
+     "game_id": "29350",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "OTT",
+      "nom": "Ottawa 67's",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/5.png"
+     },
+     "domicile": {
+      "code": "KGN",
+      "nom": "Kingston Frontenacs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/2.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "3:05 pm (America/Toronto)",
+     "heure_he": "3:05pm",
+     "arena": "Slush Puppie Place"
+    },
+    {
+     "game_id": "29351",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "SAR",
+      "nom": "Sarnia Sting",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/15.png"
+     },
+     "domicile": {
+      "code": "LDN",
+      "nom": "London Knights",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/14.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Toronto)",
+     "heure_he": "4:00pm",
+     "arena": "Canada Life Place"
+    },
+    {
+     "game_id": "29349",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "BFD",
+      "nom": "Brantford Bulldogs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/1.png"
+     },
+     "domicile": {
+      "code": "ER",
+      "nom": "Erie Otters",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:00 pm (America/New_York)",
+     "heure_he": "6:00pm",
+     "arena": "Erie Insurance Arena"
+    },
+    {
+     "game_id": "29352",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "GUE",
+      "nom": "Guelph Storm",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/9.png"
+     },
+     "domicile": {
+      "code": "NIAG",
+      "nom": "Niagara IceDogs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/20.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "6:00 pm (America/Toronto)",
+     "heure_he": "6:00pm",
+     "arena": "Meridian Centre"
+    },
+    {
+     "game_id": "29348",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "OS",
+      "nom": "Owen Sound Attack",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/11.png"
+     },
+     "domicile": {
+      "code": "BAR",
+      "nom": "Barrie Colts",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/ohl/logos/50x50/7.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "7:30 pm (America/Toronto)",
+     "heure_he": "7:30pm",
+     "arena": "Sadlon Arena"
     }
    ]
   }
