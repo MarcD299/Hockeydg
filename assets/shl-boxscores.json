@@ -1,1 +1,2682 @@
-{}
+{
+ "e1v85ap1ds": {
+  "uuid": "e1v85ap1ds",
+  "arena": "Malmö Arena",
+  "home": {
+   "code": "MIF",
+   "name": "Malmö Redhawks",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/mif1_mif.svg",
+   "score": 2
+  },
+  "away": {
+   "code": "LHC",
+   "name": "Linköping HC",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/lhc1_lhc.svg",
+   "score": 0
+  },
+  "overtime": false,
+  "shootout": false,
+  "skaters": [
+   {
+    "name": "Petter Vesterheim",
+    "team": "MIF",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "15:42"
+   },
+   {
+    "name": "Thomas Berg-Paulsen",
+    "team": "MIF",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 2,
+    "TOI": "12:54"
+   },
+   {
+    "name": "Filip Björkman",
+    "team": "MIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "11:56"
+   },
+   {
+    "name": "Jonathan Myrenberg",
+    "team": "MIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "17:12"
+   },
+   {
+    "name": "Oscar Eklind",
+    "team": "MIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 2,
+    "TOI": "14:21"
+   },
+   {
+    "name": "Patrik Norén",
+    "team": "MIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 1,
+    "TOI": "12:41"
+   },
+   {
+    "name": "Adam Hofbauer",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "10:31"
+   },
+   {
+    "name": "Arvid Degerstedt",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:02"
+   },
+   {
+    "name": "Axel Sundberg",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:16"
+   },
+   {
+    "name": "Brendan Shinnimin",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "16:11"
+   },
+   {
+    "name": "Carl Persson",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:26"
+   },
+   {
+    "name": "Christoffer Ehn",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 4,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "20:46"
+   },
+   {
+    "name": "Christoffer Sedoff",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "15:00"
+   },
+   {
+    "name": "Eemil Viro",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "19:56"
+   },
+   {
+    "name": "Emil Sylvegård",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:57"
+   },
+   {
+    "name": "Felix Öhrqvist",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "10:57"
+   },
+   {
+    "name": "Fredrik Händemark",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:23"
+   },
+   {
+    "name": "Fredrik Karlström",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "15:19"
+   },
+   {
+    "name": "Isac Born",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "12:18"
+   },
+   {
+    "name": "Jakub Vrana",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:51"
+   },
+   {
+    "name": "Janne Kuokkanen",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:22"
+   },
+   {
+    "name": "Johan Johnsson",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "12:47"
+   },
+   {
+    "name": "Johan Södergran",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "11:07"
+   },
+   {
+    "name": "Klas Dahlbeck",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "17:18"
+   },
+   {
+    "name": "Lauri Pajuniemi",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:28"
+   },
+   {
+    "name": "Linus Hultström",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:42"
+   },
+   {
+    "name": "Mikko Kokkonen",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:24"
+   },
+   {
+    "name": "Milton Carpenhammar",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "9:40"
+   },
+   {
+    "name": "Oliwer Kaski",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "19:58"
+   },
+   {
+    "name": "Oscar Fantenberg",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "18:27"
+   },
+   {
+    "name": "Peter DiLiberatore",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:57"
+   },
+   {
+    "name": "Remi Elie",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "17:55"
+   },
+   {
+    "name": "Robin Hanzl",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:52"
+   },
+   {
+    "name": "Sami Niku",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "18:18"
+   },
+   {
+    "name": "Samu Tuomaala",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 4,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "19:33"
+   },
+   {
+    "name": "Seth Barton",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:31"
+   },
+   {
+    "name": "William von Barnekow",
+    "team": "MIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "1:24"
+   },
+   {
+    "name": "Zach Giuttari",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "15:12"
+   },
+   {
+    "name": "Zion Nybeck",
+    "team": "LHC",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:34"
+   }
+  ],
+  "goalies": [
+   {
+    "name": "",
+    "team": "MIF",
+    "GA": 0,
+    "SVS": 36,
+    "SVSpct": 1.0
+   },
+   {
+    "name": "",
+    "team": "MIF",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   },
+   {
+    "name": "",
+    "team": "LHC",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   },
+   {
+    "name": "",
+    "team": "LHC",
+    "GA": 2,
+    "SVS": 23,
+    "SVSpct": 0.92
+   }
+  ]
+ },
+ "hwbuu7ajmf": {
+  "uuid": "hwbuu7ajmf",
+  "arena": "Monitor ERP Arena",
+  "home": {
+   "code": "BIF",
+   "name": "Brynäs IF",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/bif1_bif.svg",
+   "score": 5
+  },
+  "away": {
+   "code": "TIK",
+   "name": "Timrå IK",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/tik1_tik.svg",
+   "score": 1
+  },
+  "overtime": false,
+  "shootout": false,
+  "skaters": [
+   {
+    "name": "Johan Larsson",
+    "team": "BIF",
+    "G": 2,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "15:17"
+   },
+   {
+    "name": "Anton Rödin",
+    "team": "BIF",
+    "G": 1,
+    "A": 2,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "15:37"
+   },
+   {
+    "name": "Jaret Anderson-Dolan",
+    "team": "BIF",
+    "G": 1,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "15:27"
+   },
+   {
+    "name": "Anton Heikkinen",
+    "team": "TIK",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "18:30"
+   },
+   {
+    "name": "Axel Jonsson-Fjällby",
+    "team": "BIF",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "15:43"
+   },
+   {
+    "name": "Robert Hägg",
+    "team": "BIF",
+    "G": 0,
+    "A": 2,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "22:47"
+   },
+   {
+    "name": "Christian Djoos",
+    "team": "BIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "9:31"
+   },
+   {
+    "name": "David Lilja",
+    "team": "TIK",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "18:29"
+   },
+   {
+    "name": "Dylan McLaughlin",
+    "team": "TIK",
+    "G": 0,
+    "A": 1,
+    "SOG": 4,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "19:05"
+   },
+   {
+    "name": "Jakob Silfverberg",
+    "team": "BIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:59"
+   },
+   {
+    "name": "Johannes Kinnvall",
+    "team": "BIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "13:36"
+   },
+   {
+    "name": "Melwin Larsson",
+    "team": "BIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "10:07"
+   },
+   {
+    "name": "Oskar Lindblom",
+    "team": "BIF",
+    "G": 0,
+    "A": 1,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "14:37"
+   },
+   {
+    "name": "Albin Sundin",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:57"
+   },
+   {
+    "name": "Anton Lander",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "15:53"
+   },
+   {
+    "name": "Anton Wedin",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "14:48"
+   },
+   {
+    "name": "Axel Andersson",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:54"
+   },
+   {
+    "name": "Axel Rindell",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "16:45"
+   },
+   {
+    "name": "Bobby Trivigno",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:40"
+   },
+   {
+    "name": "Calle Järnkrok",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "14:11"
+   },
+   {
+    "name": "Charlie Forslund",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "Didrik Strömberg",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 4,
+    "PIM": 2,
+    "PM": -2,
+    "TOI": "19:01"
+   },
+   {
+    "name": "Erik Walli-Walterholm",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "11:13"
+   },
+   {
+    "name": "Julien Gauthier",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "11:05"
+   },
+   {
+    "name": "Kieffer Bellows",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "16:41"
+   },
+   {
+    "name": "Linus Eriksson",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "13:06"
+   },
+   {
+    "name": "Linus Ölund",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:52"
+   },
+   {
+    "name": "Lucas Forsell",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "12:55"
+   },
+   {
+    "name": "Ludvig Jansson",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "22:02"
+   },
+   {
+    "name": "Magnus Pääjärvi",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "11:37"
+   },
+   {
+    "name": "Marcus Hardegård",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:33"
+   },
+   {
+    "name": "Marcus Westfält",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "12:42"
+   },
+   {
+    "name": "Mattias Norlinder",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "19:31"
+   },
+   {
+    "name": "Otto Kivenmäki",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "16:19"
+   },
+   {
+    "name": "Per Svensson",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "19:34"
+   },
+   {
+    "name": "Reid Gardiner",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "15:22"
+   },
+   {
+    "name": "Simon Bertilsson",
+    "team": "BIF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:35"
+   },
+   {
+    "name": "Tim Barkemo",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "19:02"
+   },
+   {
+    "name": "Wilhelm Hallquisth",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "William Sörbrand",
+    "team": "TIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:48"
+   }
+  ],
+  "goalies": [
+   {
+    "name": "",
+    "team": "BIF",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   },
+   {
+    "name": "",
+    "team": "BIF",
+    "GA": 1,
+    "SVS": 26,
+    "SVSpct": 0.963
+   },
+   {
+    "name": "",
+    "team": "TIK",
+    "GA": 5,
+    "SVS": 17,
+    "SVSpct": 0.773
+   },
+   {
+    "name": "",
+    "team": "TIK",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   }
+  ]
+ },
+ "tmi21olfzx": {
+  "uuid": "tmi21olfzx",
+  "arena": "Skellefteå Kraft Arena",
+  "home": {
+   "code": "SAIK",
+   "name": "Skellefteå AIK",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/saik1_saik.svg",
+   "score": 1
+  },
+  "away": {
+   "code": "LHF",
+   "name": "Luleå Hockey",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/lhf1_lhf.svg",
+   "score": 3
+  },
+  "overtime": false,
+  "shootout": false,
+  "skaters": [
+   {
+    "name": "Joona Koppanen",
+    "team": "LHF",
+    "G": 2,
+    "A": 0,
+    "SOG": 4,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "19:40"
+   },
+   {
+    "name": "Filip Eriksson",
+    "team": "LHF",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": 2,
+    "TOI": "18:18"
+   },
+   {
+    "name": "Viggo Nordlund",
+    "team": "SAIK",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "4:16"
+   },
+   {
+    "name": "Oskari Laaksonen",
+    "team": "LHF",
+    "G": 0,
+    "A": 2,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "16:37"
+   },
+   {
+    "name": "Arvid Lundberg",
+    "team": "SAIK",
+    "G": 0,
+    "A": 1,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "16:36"
+   },
+   {
+    "name": "Ben Tardif",
+    "team": "LHF",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:50"
+   },
+   {
+    "name": "Brian O'Neill",
+    "team": "LHF",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 1,
+    "TOI": "17:25"
+   },
+   {
+    "name": "Oscar Engsund",
+    "team": "LHF",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "20:23"
+   },
+   {
+    "name": "Viktor Grahn",
+    "team": "SAIK",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:23"
+   },
+   {
+    "name": "Andreas Johnson",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:21"
+   },
+   {
+    "name": "Andreas Nilsson",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "5:00"
+   },
+   {
+    "name": "Andro Kaderli",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "10:54"
+   },
+   {
+    "name": "David Bernhardt",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:13"
+   },
+   {
+    "name": "David Granberg",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "8:30"
+   },
+   {
+    "name": "Emil Djuse",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "17:50"
+   },
+   {
+    "name": "Erik Gustafsson",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "26:52"
+   },
+   {
+    "name": "Frans Haara",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "14:10"
+   },
+   {
+    "name": "Hudson Fasching",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:51"
+   },
+   {
+    "name": "Isac Brännström",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:41"
+   },
+   {
+    "name": "Isac Hedqvist",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:49"
+   },
+   {
+    "name": "Jesper Sellgren",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "21:46"
+   },
+   {
+    "name": "Jonathan Davidsson",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "9:27"
+   },
+   {
+    "name": "Jonathan Pudas",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "23:49"
+   },
+   {
+    "name": "Kim Johansson",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "13:32"
+   },
+   {
+    "name": "Mathias Bromé",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:56"
+   },
+   {
+    "name": "Mikkel Aagaard",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "22:08"
+   },
+   {
+    "name": "Måns Forsfjäll",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:54"
+   },
+   {
+    "name": "Måns Josbrant",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "Neo Hirsch",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "Oscar Lindberg",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 5,
+    "PIM": 25,
+    "PM": 0,
+    "TOI": "18:06"
+   },
+   {
+    "name": "Oskar Vuollet",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "11:01"
+   },
+   {
+    "name": "Pontus Andreasson",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 4,
+    "PM": 0,
+    "TOI": "11:35"
+   },
+   {
+    "name": "Pär Lindholm",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "16:11"
+   },
+   {
+    "name": "Rasmus Bergqvist",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "8:54"
+   },
+   {
+    "name": "Rickard Hugg",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "21:31"
+   },
+   {
+    "name": "Sebastian Wännström",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "6:42"
+   },
+   {
+    "name": "Valter Lindberg",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:18"
+   },
+   {
+    "name": "Valtteri Puustinen",
+    "team": "LHF",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "13:15"
+   },
+   {
+    "name": "Victor Stjernborg",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "12:48"
+   },
+   {
+    "name": "Zeb Forsfjäll",
+    "team": "SAIK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "10:46"
+   }
+  ],
+  "goalies": [
+   {
+    "name": "",
+    "team": "SAIK",
+    "GA": 3,
+    "SVS": 14,
+    "SVSpct": 0.824
+   },
+   {
+    "name": "",
+    "team": "SAIK",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   },
+   {
+    "name": "",
+    "team": "LHF",
+    "GA": 1,
+    "SVS": 32,
+    "SVSpct": 0.97
+   },
+   {
+    "name": "",
+    "team": "LHF",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   }
+  ]
+ },
+ "l84a7jsrog": {
+  "uuid": "l84a7jsrog",
+  "arena": "Behrn Arena",
+  "home": {
+   "code": "OHK",
+   "name": "Örebro Hockey",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/ohk1_ohk.svg",
+   "score": 3
+  },
+  "away": {
+   "code": "VLH",
+   "name": "Växjö Lakers",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/vlh1_vlh.svg",
+   "score": 0
+  },
+  "overtime": false,
+  "shootout": false,
+  "skaters": [
+   {
+    "name": "Lucas Stockselius",
+    "team": "OHK",
+    "G": 1,
+    "A": 1,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "13:38"
+   },
+   {
+    "name": "Kalle Kossila",
+    "team": "OHK",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:21"
+   },
+   {
+    "name": "William Wikman",
+    "team": "OHK",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "9:48"
+   },
+   {
+    "name": "Liam Danielsson",
+    "team": "OHK",
+    "G": 0,
+    "A": 2,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "12:01"
+   },
+   {
+    "name": "David Quenneville",
+    "team": "OHK",
+    "G": 0,
+    "A": 1,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "15:44"
+   },
+   {
+    "name": "Robin Salo",
+    "team": "OHK",
+    "G": 0,
+    "A": 1,
+    "SOG": 6,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "22:19"
+   },
+   {
+    "name": "Wojciech Stachowiak",
+    "team": "OHK",
+    "G": 0,
+    "A": 1,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:45"
+   },
+   {
+    "name": "Brian Cooper",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "20:25"
+   },
+   {
+    "name": "Brogan Rafferty",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "24:14"
+   },
+   {
+    "name": "Christopher Mastomäki",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "13:58"
+   },
+   {
+    "name": "Dennis Rasmussen",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:37"
+   },
+   {
+    "name": "Eddie Levin",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "10:54"
+   },
+   {
+    "name": "Eemeli Suomi",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "14:38"
+   },
+   {
+    "name": "Egor Polin",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "11:41"
+   },
+   {
+    "name": "Elias Lindgren",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "Erik Norén",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:52"
+   },
+   {
+    "name": "Filip Berglund",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "12:51"
+   },
+   {
+    "name": "Glenn Gustafsson",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "13:20"
+   },
+   {
+    "name": "Gustav Backström",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "16:15"
+   },
+   {
+    "name": "Jesse Ylönen",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "5:26"
+   },
+   {
+    "name": "Jimi Suomi",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "16:40"
+   },
+   {
+    "name": "Joel Persson",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "18:51"
+   },
+   {
+    "name": "Josh Dickinson",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "16:48"
+   },
+   {
+    "name": "Kalle Kratz",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:11"
+   },
+   {
+    "name": "Karl Henriksson",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "17:31"
+   },
+   {
+    "name": "Keegan Lowe",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "19:15"
+   },
+   {
+    "name": "Linus Arnesson",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "16:49"
+   },
+   {
+    "name": "Lucas Elvenes",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "17:14"
+   },
+   {
+    "name": "Ludvig Nilsson",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:12"
+   },
+   {
+    "name": "Luke Martin",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:24"
+   },
+   {
+    "name": "Matias Mäntykivi",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "13:40"
+   },
+   {
+    "name": "Max Veronneau",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:04"
+   },
+   {
+    "name": "Milo Helte",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "10:08"
+   },
+   {
+    "name": "Milton Oscarson",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "16:12"
+   },
+   {
+    "name": "Olivier Nadeau",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "16:55"
+   },
+   {
+    "name": "Olle Karlsson",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "10:31"
+   },
+   {
+    "name": "Patrik Karlkvist",
+    "team": "OHK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:28"
+   },
+   {
+    "name": "Sebastian Aho",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "20:26"
+   },
+   {
+    "name": "Sebastian Strandberg",
+    "team": "VLH",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "15:19"
+   }
+  ],
+  "goalies": [
+   {
+    "name": "",
+    "team": "OHK",
+    "GA": 0,
+    "SVS": 14,
+    "SVSpct": 1.0
+   },
+   {
+    "name": "",
+    "team": "OHK",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   },
+   {
+    "name": "",
+    "team": "VLH",
+    "GA": 3,
+    "SVS": 27,
+    "SVSpct": 0.9
+   },
+   {
+    "name": "",
+    "team": "VLH",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   }
+  ]
+ },
+ "xt05qgj0dw": {
+  "uuid": "xt05qgj0dw",
+  "arena": "Löfbergs Arena",
+  "home": {
+   "code": "FBK",
+   "name": "Färjestad BK",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/fbk1_fbk.svg",
+   "score": 2
+  },
+  "away": {
+   "code": "IFB",
+   "name": "Björklöven",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/ifb1_ifb.svg",
+   "score": 1
+  },
+  "overtime": false,
+  "shootout": true,
+  "skaters": [
+   {
+    "name": "Jack Berglund",
+    "team": "FBK",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 25,
+    "PM": 1,
+    "TOI": "4:16"
+   },
+   {
+    "name": "Mikkel Øby-Olsen",
+    "team": "FBK",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:32"
+   },
+   {
+    "name": "Robin Kovacs",
+    "team": "IFB",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "22:04"
+   },
+   {
+    "name": "Axel Ottosson",
+    "team": "IFB",
+    "G": 0,
+    "A": 1,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "13:08"
+   },
+   {
+    "name": "Joakim Nygård",
+    "team": "FBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "14:48"
+   },
+   {
+    "name": "Per Åslund",
+    "team": "FBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "12:51"
+   },
+   {
+    "name": "Tarmo Reunanen",
+    "team": "IFB",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:18"
+   },
+   {
+    "name": "Adam Ollas Mattsson",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "22:43"
+   },
+   {
+    "name": "Albert Wikman",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:34"
+   },
+   {
+    "name": "Albin Lundin",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "9:56"
+   },
+   {
+    "name": "Alfred Barklund",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:58"
+   },
+   {
+    "name": "Axel Bergkvist",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:39"
+   },
+   {
+    "name": "Chris DiDomenico",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "17:30"
+   },
+   {
+    "name": "Christoffer Jansson",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "20:33"
+   },
+   {
+    "name": "Emil Alba",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "10:48"
+   },
+   {
+    "name": "Filip Roos",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 6,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "21:11"
+   },
+   {
+    "name": "Fredrik Forsberg",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "14:40"
+   },
+   {
+    "name": "Gabriel Carlsson",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "3:31"
+   },
+   {
+    "name": "Gustav Possler",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "13:52"
+   },
+   {
+    "name": "Isak Holtet",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "3:22"
+   },
+   {
+    "name": "Joel Mustonen",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "4:01"
+   },
+   {
+    "name": "Josiah Didier",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "17:18"
+   },
+   {
+    "name": "Lenni Killinen",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "7:14"
+   },
+   {
+    "name": "Linus Cronholm",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:27"
+   },
+   {
+    "name": "Linus Johansson",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "16:46"
+   },
+   {
+    "name": "Lucas Ekeståhl-Jonsson",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 1,
+    "TOI": "21:28"
+   },
+   {
+    "name": "Lucas Wallmark",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 5,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "22:14"
+   },
+   {
+    "name": "Magnus Nygren",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "20:49"
+   },
+   {
+    "name": "Marcus Björk",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:23"
+   },
+   {
+    "name": "Marcus Johansson",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 4,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "18:33"
+   },
+   {
+    "name": "Marcus Nilsson",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "11:46"
+   },
+   {
+    "name": "Marian Studenic",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "18:38"
+   },
+   {
+    "name": "Oscar Tellström",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "21:39"
+   },
+   {
+    "name": "Oskar Steen",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "13:41"
+   },
+   {
+    "name": "Petteri Lindbohm",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "15:51"
+   },
+   {
+    "name": "Phil Di Giuseppe",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "20:37"
+   },
+   {
+    "name": "Radim Zohorna",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "21:11"
+   },
+   {
+    "name": "Sebastian Cederle",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "8:26"
+   },
+   {
+    "name": "Topi Niemelä",
+    "team": "IFB",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "20:30"
+   },
+   {
+    "name": "Viktor Lodin",
+    "team": "FBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 6,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "22:56"
+   }
+  ],
+  "goalies": [
+   {
+    "name": "",
+    "team": "FBK",
+    "GA": 1,
+    "SVS": 23,
+    "SVSpct": 0.958
+   },
+   {
+    "name": "",
+    "team": "FBK",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   },
+   {
+    "name": "",
+    "team": "IFB",
+    "GA": 1,
+    "SVS": 36,
+    "SVSpct": 0.973
+   },
+   {
+    "name": "",
+    "team": "IFB",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   }
+  ]
+ },
+ "zfqaz94i2h": {
+  "uuid": "zfqaz94i2h",
+  "arena": "Husqvarna Garden",
+  "home": {
+   "code": "HV71",
+   "name": "HV71",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/hv711_hv71.svg",
+   "score": 2
+  },
+  "away": {
+   "code": "RBK",
+   "name": "Rögle BK",
+   "logo": "https://sportality.cdn.s8y.se/team-logos/rbk1_rbk.svg",
+   "score": 3
+  },
+  "overtime": false,
+  "shootout": false,
+  "skaters": [
+   {
+    "name": "Andreas Borgman",
+    "team": "HV71",
+    "G": 1,
+    "A": 0,
+    "SOG": 5,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "23:38"
+   },
+   {
+    "name": "Daniel Zaar",
+    "team": "RBK",
+    "G": 1,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "10:43"
+   },
+   {
+    "name": "Fredrik Olofsson",
+    "team": "RBK",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "19:48"
+   },
+   {
+    "name": "Jonathan Ang",
+    "team": "HV71",
+    "G": 1,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "16:54"
+   },
+   {
+    "name": "Nate Clurman",
+    "team": "RBK",
+    "G": 1,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "13:46"
+   },
+   {
+    "name": "Adam Erne",
+    "team": "RBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:15"
+   },
+   {
+    "name": "Filip Johansson",
+    "team": "RBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:45"
+   },
+   {
+    "name": "Jan Mysak",
+    "team": "HV71",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:26"
+   },
+   {
+    "name": "Joel Kellman",
+    "team": "RBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "17:46"
+   },
+   {
+    "name": "Lukas Rousek",
+    "team": "HV71",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "11:55"
+   },
+   {
+    "name": "Paul LaDue",
+    "team": "RBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "21:47"
+   },
+   {
+    "name": "Simon Zether",
+    "team": "RBK",
+    "G": 0,
+    "A": 1,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "8:41"
+   },
+   {
+    "name": "William Ignberg Nilsson",
+    "team": "HV71",
+    "G": 0,
+    "A": 1,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 1,
+    "TOI": "12:22"
+   },
+   {
+    "name": "Albin Sundsvik",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "17:06"
+   },
+   {
+    "name": "Aleksi Heponiemi",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "3:08"
+   },
+   {
+    "name": "Anton Bengtsson",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:29"
+   },
+   {
+    "name": "Axel Kumlin",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "6:27"
+   },
+   {
+    "name": "Calle Själin",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "20:11"
+   },
+   {
+    "name": "Calvin de Haan",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "19:37"
+   },
+   {
+    "name": "Dennis Everberg",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "20:37"
+   },
+   {
+    "name": "Hugo Fransson",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "22:15"
+   },
+   {
+    "name": "Isac Solberg",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "8:46"
+   },
+   {
+    "name": "Justin Kloos",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "21:27"
+   },
+   {
+    "name": "Karson Kuhlman",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": -1,
+    "TOI": "16:34"
+   },
+   {
+    "name": "Linus Lindström",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "10:23"
+   },
+   {
+    "name": "Lubos Horky",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "17:11"
+   },
+   {
+    "name": "Lucas Lagerberg",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "20:59"
+   },
+   {
+    "name": "Ludvig Claesson",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 2,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "15:17"
+   },
+   {
+    "name": "Ludvig Markman",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "15:42"
+   },
+   {
+    "name": "Markuss Komuls",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 2,
+    "TOI": "13:37"
+   },
+   {
+    "name": "Mikael Kim",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "9:07"
+   },
+   {
+    "name": "Mike Hardman",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "10:29"
+   },
+   {
+    "name": "Nikola Pasic",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "14:03"
+   },
+   {
+    "name": "Olle Alsing",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 3,
+    "PIM": 0,
+    "PM": -1,
+    "TOI": "18:32"
+   },
+   {
+    "name": "Oskar Jellvik",
+    "team": "RBK",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "Oskar Olausson",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": -2,
+    "TOI": "13:41"
+   },
+   {
+    "name": "Pavol Regenda",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 2,
+    "PM": 0,
+    "TOI": "18:25"
+   },
+   {
+    "name": "Riley Woods",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "12:25"
+   },
+   {
+    "name": "Sigge Lindh",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 0,
+    "PIM": 0,
+    "PM": 0,
+    "TOI": "0:00"
+   },
+   {
+    "name": "Victor Laz",
+    "team": "HV71",
+    "G": 0,
+    "A": 0,
+    "SOG": 1,
+    "PIM": 0,
+    "PM": 1,
+    "TOI": "14:39"
+   }
+  ],
+  "goalies": [
+   {
+    "name": "",
+    "team": "HV71",
+    "GA": 3,
+    "SVS": 10,
+    "SVSpct": 0.769
+   },
+   {
+    "name": "",
+    "team": "HV71",
+    "GA": 0,
+    "SVS": 10,
+    "SVSpct": 1.0
+   },
+   {
+    "name": "",
+    "team": "RBK",
+    "GA": 2,
+    "SVS": 21,
+    "SVSpct": 0.913
+   },
+   {
+    "name": "",
+    "team": "RBK",
+    "GA": 0,
+    "SVS": 0,
+    "SVSpct": 0
+   }
+  ]
+ }
+}
