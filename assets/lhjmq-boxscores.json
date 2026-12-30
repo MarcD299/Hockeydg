@@ -1,6 +1,6425 @@
 {
  "ligue": "LHJMQ",
- "date_donnees": "2026-12-27",
+ "date_donnees": "2026-12-30",
  "source": "HockeyTech/LeagueStat",
- "boxscores": {}
+ "boxscores": {
+  "33151": {
+   "meta": {
+    "id": "33151",
+    "season_id": "214",
+    "league_id": "1",
+    "home_team": "60",
+    "visiting_team": "16",
+    "game_number": "299",
+    "game_letter": "",
+    "type_id": "",
+    "if_necessary": "0",
+    "quick_score": "0",
+    "mvp1": "21391",
+    "mvp2": "21291",
+    "mvp3": "20219",
+    "featured_player_id": "",
+    "date_played": "2026-12-29",
+    "date_tbd": "0",
+    "schedule_time": "19:00:00",
+    "time_tbd": "0",
+    "timezone": "America/Toronto",
+    "start_time": "19:02:00",
+    "end_time": "21:24:00",
+    "forfeit": "0",
+    "shootout": "0",
+    "shootout_first_shooter_home": "0",
+    "attendance": "2996",
+    "location": "142",
+    "home_coach": "",
+    "home_assistant_coach1": "0",
+    "home_assistant_coach2": "0",
+    "home_manager": "",
+    "visiting_coach": "",
+    "visiting_assistant_coach1": "0",
+    "visiting_assistant_coach2": "0",
+    "visiting_manager": "",
+    "period": "3",
+    "game_clock": "00:00:00",
+    "status": "4",
+    "started": "1",
+    "pending_final": "0",
+    "final": "1",
+    "home_goal_count": "7",
+    "visiting_goal_count": "4",
+    "home_goals_actual": "7",
+    "public_notes": "",
+    "private_notes": "",
+    "league_game_notes": "",
+    "visiting_team_notes": "",
+    "home_team_notes": "",
+    "schedule_notes": "",
+    "schedule_notes_fr": "",
+    "home_audio_url": "https://stream.statsradio.com:8110/stream",
+    "home_video_url": "",
+    "home_webcast_url": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "home_audio_url_fr": "https://stream.statsradio.com:8110/stream",
+    "home_video_url_fr": "",
+    "home_webcast_url_fr": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "visiting_webcast_url": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "visiting_video_url": "",
+    "visiting_audio_url": "https://www.chlc.com/",
+    "visiting_webcast_url_fr": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "visiting_video_url_fr": "",
+    "visiting_audio_url_fr": "https://www.chlc.com/",
+    "tickets_url": "https://www.billetsphoenix.ca/",
+    "tickets_url_fr": "https://www.billetsphoenix.ca/",
+    "last_modified": "2026-12-30 04:13:01",
+    "watch_now_url": "",
+    "watch_now_droid_url": "",
+    "visiting_goals_actual": "4",
+    "imported_id": "",
+    "created": "2026-06-16 12:32:03",
+    "htv_game_id": "1152646",
+    "flo_core_event_id": "16025993",
+    "flo_live_event_id": "253429",
+    "uses_spalk_rc": "",
+    "tournament_id": "",
+    "start_time_without_seconds": "19:02",
+    "end_time_without_seconds": "21:24",
+    "12_hour_start_time_without_seconds": "7:02 pm",
+    "12_hour_end_time_without_seconds": "9:24 pm",
+    "length": "2:22",
+    "game_date_iso_8601": "2026-12-29T19:00:00-05:00",
+    "timezone_short": "HNE"
+   },
+   "txt_title": "SOMMAIRE DU MATCH",
+   "txt_scoring": "Buts",
+   "txt_total": "Total",
+   "txt_shots": "Lancers",
+   "game_ident": "299",
+   "game_date": "Le mardi 29 décembre 2026",
+   "game_length": "2:22",
+   "status_title": "Fin",
+   "status_value": "Final",
+   "periods": {
+    "1": {
+     "id": "1",
+     "short_name": "1",
+     "long_name": "1ère",
+     "sort_order": "1",
+     "period_id": "1",
+     "length": "1200",
+     "mandatory": "1"
+    },
+    "2": {
+     "id": "2",
+     "short_name": "2",
+     "long_name": "2ième",
+     "sort_order": "2",
+     "period_id": "2",
+     "length": "1200",
+     "mandatory": "1"
+    },
+    "3": {
+     "id": "3",
+     "short_name": "3",
+     "long_name": "3ième",
+     "sort_order": "3",
+     "period_id": "3",
+     "length": "1200",
+     "mandatory": "1"
+    }
+   },
+   "shootout": "0",
+   "visitor": {
+    "id": "16",
+    "league_id": "1",
+    "code": "BaC",
+    "team_code": "BaC",
+    "address1": "",
+    "address2": "",
+    "province": "",
+    "postal": "",
+    "country": "Canada",
+    "phone": "",
+    "fax": "",
+    "active": "1",
+    "placeholder": "0",
+    "team_id": "16",
+    "lang_id": "2",
+    "season_id": "214",
+    "name": "Baie-Comeau, Drakkar",
+    "city": "Baie-Comeau",
+    "nickname": "Drakkar",
+    "logo_caption": "Liam Armit"
+   },
+   "home": {
+    "id": "60",
+    "league_id": "1",
+    "code": "She",
+    "team_code": "She",
+    "address1": "",
+    "address2": "",
+    "province": "",
+    "postal": "",
+    "country": "Canada",
+    "phone": "",
+    "fax": "",
+    "active": "1",
+    "placeholder": "0",
+    "team_id": "60",
+    "lang_id": "2",
+    "season_id": "214",
+    "name": "Sherbrooke, Phœnix ",
+    "city": "Sherbrooke",
+    "nickname": "Phœnix",
+    "logo_caption": "Kyan Labbé"
+   },
+   "visitor_division": "Association Est",
+   "visitor_division_id": "19",
+   "home_division": "Association Ouest",
+   "home_division_id": "20",
+   "mvp_type": 1,
+   "shootoutDetail": [],
+   "mvps": [
+    {
+     "player_id": "21391",
+     "first_name": "Florent",
+     "last_name": "Houle",
+     "jersey_number": "16",
+     "home": 1
+    },
+    {
+     "player_id": "21291",
+     "first_name": "Thomas",
+     "last_name": "Rousseau",
+     "jersey_number": "91",
+     "home": 1
+    },
+    {
+     "player_id": "20219",
+     "first_name": "Robin",
+     "last_name": "Benoit",
+     "jersey_number": "15",
+     "home": 0
+    }
+   ],
+   "venue": "Palais des Sports Léopold-Drolet",
+   "referee1": "Mathieu Menniti (38)",
+   "referee2": "Marc-André Bernier (47)",
+   "linesman1": "Guillaume Brunelle (81)",
+   "linesman2": "Pierre-Olivier Schoeb (66)",
+   "officialsOnIce": [
+    {
+     "official_type_id": "1",
+     "description": "Arbitre 1",
+     "first_name": "Mathieu",
+     "last_name": "Menniti",
+     "jersey_number": "38",
+     "person_id": "20959"
+    },
+    {
+     "official_type_id": "2",
+     "description": "Arbitre 2",
+     "first_name": "Marc-André",
+     "last_name": "Bernier",
+     "jersey_number": "47",
+     "person_id": "21003"
+    },
+    {
+     "official_type_id": "3",
+     "description": "Juge de lignes 1",
+     "first_name": "Guillaume",
+     "last_name": "Brunelle",
+     "jersey_number": "81",
+     "person_id": "18668"
+    },
+    {
+     "official_type_id": "4",
+     "description": "Juge de lignes 2",
+     "first_name": "Pierre-Olivier",
+     "last_name": "Schoeb",
+     "jersey_number": "66",
+     "person_id": "26121"
+    }
+   ],
+   "officialsOffIce": [
+    {
+     "official_type_id": "25",
+     "description": "Juge Video",
+     "first_name": "Daniel",
+     "last_name": "Bergeron",
+     "jersey_number": "0",
+     "person_id": "3200"
+    },
+    {
+     "official_type_id": "6",
+     "description": "Chronométreur",
+     "first_name": "Caroline",
+     "last_name": "Morin",
+     "jersey_number": "0",
+     "person_id": "15613"
+    },
+    {
+     "official_type_id": "9",
+     "description": "Webmarqueur",
+     "first_name": "Simon",
+     "last_name": "L'Heureux",
+     "jersey_number": "0",
+     "person_id": "15615"
+    },
+    {
+     "official_type_id": "19",
+     "description": "Webmarqueur 2",
+     "first_name": "Anthony",
+     "last_name": "Fontaine",
+     "jersey_number": "0",
+     "person_id": "15688"
+    },
+    {
+     "official_type_id": "10",
+     "description": "Statisticien",
+     "first_name": "Serge (SHE)",
+     "last_name": "Gauthier",
+     "jersey_number": "0",
+     "person_id": "13147"
+    },
+    {
+     "official_type_id": "5",
+     "description": "Annonceur",
+     "first_name": "Jean-Pierre",
+     "last_name": "Quirion",
+     "jersey_number": "0",
+     "person_id": "15628"
+    },
+    {
+     "official_type_id": "11",
+     "description": "Statisticien adjoint",
+     "first_name": "Mikaël",
+     "last_name": "Langlois",
+     "jersey_number": "0",
+     "person_id": "15617"
+    },
+    {
+     "official_type_id": "8",
+     "description": "Marqueur",
+     "first_name": "Mélanie",
+     "last_name": "Carrière",
+     "jersey_number": "0",
+     "person_id": "13668"
+    },
+    {
+     "official_type_id": "12",
+     "description": "Médecin de l'équipe/match",
+     "first_name": "Eloik",
+     "last_name": "Guay",
+     "jersey_number": "0",
+     "person_id": "31420"
+    }
+   ],
+   "homeShootout": 0,
+   "visitorShootout": 0,
+   "benchGoalCount": null,
+   "penalties": [
+    {
+     "event": "penalty",
+     "time_off_formatted": "6:12",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "388",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Faire trébucher",
+     "s": 372,
+     "player_penalized_info": {
+      "player_id": "23378",
+      "jersey_number": "19",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Liam",
+      "last_name": "Armit"
+     },
+     "player_served_info": {
+      "player_id": "23378",
+      "jersey_number": "19",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Liam",
+      "last_name": "Armit"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "9:44",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "347",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Donner un coup de bâton",
+     "s": 584,
+     "player_penalized_info": {
+      "player_id": "23384",
+      "jersey_number": "2",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Kurt",
+      "last_name": "Beck"
+     },
+     "player_served_info": {
+      "player_id": "23384",
+      "jersey_number": "2",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Kurt",
+      "last_name": "Beck"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "15:51",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "388",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Faire trébucher",
+     "s": 951,
+     "player_penalized_info": {
+      "player_id": "24333",
+      "jersey_number": "2",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Nick",
+      "last_name": "Evans"
+     },
+     "player_served_info": {
+      "player_id": "24333",
+      "jersey_number": "2",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Nick",
+      "last_name": "Evans"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "18:05",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "378",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Donner du genou",
+     "s": 1085,
+     "player_penalized_info": {
+      "player_id": "23341",
+      "jersey_number": "13",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Clément",
+      "last_name": "Landry"
+     },
+     "player_served_info": {
+      "player_id": "23341",
+      "jersey_number": "13",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Clément",
+      "last_name": "Landry"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "1:45",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "388",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Faire trébucher",
+     "s": 105,
+     "player_penalized_info": {
+      "player_id": "24300",
+      "jersey_number": "8",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Noah",
+      "last_name": "Mazzola"
+     },
+     "player_served_info": {
+      "player_id": "24300",
+      "jersey_number": "8",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Noah",
+      "last_name": "Mazzola"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "6:20",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "403",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Rudesse",
+     "s": 380,
+     "player_penalized_info": {
+      "player_id": "23896",
+      "jersey_number": "5",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Nathan",
+      "last_name": "Nadeau"
+     },
+     "player_served_info": {
+      "player_id": "23896",
+      "jersey_number": "5",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Nathan",
+      "last_name": "Nadeau"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "6:20",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "403",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Rudesse",
+     "s": 380,
+     "player_penalized_info": {
+      "player_id": "23857",
+      "jersey_number": "26",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Éloi",
+      "last_name": "Bénard"
+     },
+     "player_served_info": {
+      "player_id": "23857",
+      "jersey_number": "26",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Éloi",
+      "last_name": "Bénard"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "9:24",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "347",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Donner un coup de bâton",
+     "s": 564,
+     "player_penalized_info": {
+      "player_id": "21307",
+      "jersey_number": "51",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Samuel",
+      "last_name": "Rochon"
+     },
+     "player_served_info": {
+      "player_id": "21307",
+      "jersey_number": "51",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Samuel",
+      "last_name": "Rochon"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "3:15",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "361",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Double-échec",
+     "s": 195,
+     "player_penalized_info": {
+      "player_id": "20461",
+      "jersey_number": "17",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Samuel",
+      "last_name": "Brunet"
+     },
+     "player_served_info": {
+      "player_id": "20461",
+      "jersey_number": "17",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Samuel",
+      "last_name": "Brunet"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "5:17",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "361",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Double-échec",
+     "s": 317,
+     "player_penalized_info": {
+      "player_id": "20205",
+      "jersey_number": "6",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Zachary",
+      "last_name": "Hachey"
+     },
+     "player_served_info": {
+      "player_id": "20205",
+      "jersey_number": "6",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Zachary",
+      "last_name": "Hachey"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "5:17",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "361",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Double-échec",
+     "s": 317,
+     "player_penalized_info": {
+      "player_id": "23341",
+      "jersey_number": "13",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Clément",
+      "last_name": "Landry"
+     },
+     "player_served_info": {
+      "player_id": "23341",
+      "jersey_number": "13",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Clément",
+      "last_name": "Landry"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "5:32",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "428",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 0,
+     "minutes_formatted": "0:00",
+     "penalty_class_id": "5",
+     "penalty_class": "Inconduite",
+     "lang_penalty_description": "Conduite non sportive",
+     "s": 332,
+     "player_penalized_info": {
+      "player_id": "23341",
+      "jersey_number": "13",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Clément",
+      "last_name": "Landry"
+     },
+     "player_served_info": {
+      "player_id": "23341",
+      "jersey_number": "13",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Clément",
+      "last_name": "Landry"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "10:36",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "398",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Donner de la bande",
+     "s": 636,
+     "player_penalized_info": {
+      "player_id": "19705",
+      "jersey_number": "72",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Alexandre",
+      "last_name": "Carbonneau"
+     },
+     "player_served_info": {
+      "player_id": "19705",
+      "jersey_number": "72",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Alexandre",
+      "last_name": "Carbonneau"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "14:19",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "361",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Double-échec",
+     "s": 859,
+     "player_penalized_info": {
+      "player_id": "23378",
+      "jersey_number": "19",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Liam",
+      "last_name": "Armit"
+     },
+     "player_served_info": {
+      "player_id": "23378",
+      "jersey_number": "19",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Liam",
+      "last_name": "Armit"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "14:19",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "347",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Donner un coup de bâton",
+     "s": 859,
+     "player_penalized_info": {
+      "player_id": "21307",
+      "jersey_number": "51",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Samuel",
+      "last_name": "Rochon"
+     },
+     "player_served_info": {
+      "player_id": "21307",
+      "jersey_number": "51",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Samuel",
+      "last_name": "Rochon"
+     }
+    }
+   ],
+   "goals": [
+    {
+     "event": "goal",
+     "x_location": "607",
+     "y_location": "164",
+     "time": "8:48",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "1",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "2",
+     "s": 528,
+     "goal_scorer": {
+      "player_id": "23857",
+      "jersey_number": "26",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Éloi",
+      "last_name": "Bénard"
+     },
+     "assist1_player": {
+      "player_id": "23472",
+      "jersey_number": "12",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Mason",
+      "last_name": "St-Louis"
+     },
+     "assist2_player": {
+      "player_id": "23360",
+      "jersey_number": "89",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Raphaël",
+      "last_name": "Dupré"
+     },
+     "plus": [
+      {
+       "player_id": "23472",
+       "jersey_number": "12",
+       "first_name": "Mason",
+       "last_name": "St-Louis"
+      },
+      {
+       "player_id": "23857",
+       "jersey_number": "26",
+       "first_name": "Éloi",
+       "last_name": "Bénard"
+      },
+      {
+       "player_id": "24576",
+       "jersey_number": "57",
+       "first_name": "Daniyar",
+       "last_name": "Aibatov"
+      },
+      {
+       "player_id": "19705",
+       "jersey_number": "72",
+       "first_name": "Alexandre",
+       "last_name": "Carbonneau"
+      },
+      {
+       "player_id": "23360",
+       "jersey_number": "89",
+       "first_name": "Raphaël",
+       "last_name": "Dupré"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24333",
+       "jersey_number": "2",
+       "first_name": "Nick",
+       "last_name": "Evans"
+      },
+      {
+       "player_id": "20205",
+       "jersey_number": "6",
+       "first_name": "Zachary",
+       "last_name": "Hachey"
+      },
+      {
+       "player_id": "20219",
+       "jersey_number": "15",
+       "first_name": "Robin",
+       "last_name": "Benoit"
+      },
+      {
+       "player_id": "23378",
+       "jersey_number": "19",
+       "first_name": "Liam",
+       "last_name": "Armit"
+      },
+      {
+       "player_id": "21305",
+       "jersey_number": "42",
+       "first_name": "Xavier",
+       "last_name": "Sabourin"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "51",
+     "y_location": "193",
+     "time": "9:07",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "1",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "6",
+     "s": 547,
+     "goal_scorer": {
+      "player_id": "19562",
+      "jersey_number": "72",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Dominic",
+      "last_name": "Pilote"
+     },
+     "assist1_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "23431",
+       "jersey_number": "12",
+       "first_name": "Jacob",
+       "last_name": "Labranche"
+      },
+      {
+       "player_id": "20219",
+       "jersey_number": "15",
+       "first_name": "Robin",
+       "last_name": "Benoit"
+      },
+      {
+       "player_id": "20461",
+       "jersey_number": "17",
+       "first_name": "Samuel",
+       "last_name": "Brunet"
+      },
+      {
+       "player_id": "21305",
+       "jersey_number": "42",
+       "first_name": "Xavier",
+       "last_name": "Sabourin"
+      },
+      {
+       "player_id": "19562",
+       "jersey_number": "72",
+       "first_name": "Dominic",
+       "last_name": "Pilote"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "21391",
+       "jersey_number": "16",
+       "first_name": "Florent",
+       "last_name": "Houle"
+      },
+      {
+       "player_id": "21307",
+       "jersey_number": "51",
+       "first_name": "Samuel",
+       "last_name": "Rochon"
+      },
+      {
+       "player_id": "24576",
+       "jersey_number": "57",
+       "first_name": "Daniyar",
+       "last_name": "Aibatov"
+      },
+      {
+       "player_id": "19705",
+       "jersey_number": "72",
+       "first_name": "Alexandre",
+       "last_name": "Carbonneau"
+      },
+      {
+       "player_id": "21291",
+       "jersey_number": "91",
+       "first_name": "Thomas",
+       "last_name": "Rousseau"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "597",
+     "y_location": "241",
+     "time": "13:22",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "1",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "12",
+     "s": 802,
+     "goal_scorer": {
+      "player_id": "21391",
+      "jersey_number": "16",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Florent",
+      "last_name": "Houle"
+     },
+     "assist1_player": {
+      "player_id": "23384",
+      "jersey_number": "2",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Kurt",
+      "last_name": "Beck"
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "23472",
+       "jersey_number": "12",
+       "first_name": "Mason",
+       "last_name": "St-Louis"
+      },
+      {
+       "player_id": "21391",
+       "jersey_number": "16",
+       "first_name": "Florent",
+       "last_name": "Houle"
+      },
+      {
+       "player_id": "24254",
+       "jersey_number": "27",
+       "first_name": "Damien",
+       "last_name": "Leduc"
+      },
+      {
+       "player_id": "24576",
+       "jersey_number": "57",
+       "first_name": "Daniyar",
+       "last_name": "Aibatov"
+      },
+      {
+       "player_id": "20176",
+       "jersey_number": "77",
+       "first_name": "Louis-Alex",
+       "last_name": "Tremblay"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23896",
+       "jersey_number": "5",
+       "first_name": "Nathan",
+       "last_name": "Nadeau"
+      },
+      {
+       "player_id": "20461",
+       "jersey_number": "17",
+       "first_name": "Samuel",
+       "last_name": "Brunet"
+      },
+      {
+       "player_id": "23368",
+       "jersey_number": "22",
+       "first_name": "Léo-Gabriel",
+       "last_name": "Gosselin"
+      },
+      {
+       "player_id": "24574",
+       "jersey_number": "27",
+       "first_name": "Jonathan",
+       "last_name": "Oschgan"
+      },
+      {
+       "player_id": "19562",
+       "jersey_number": "72",
+       "first_name": "Dominic",
+       "last_name": "Pilote"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "610",
+     "y_location": "191",
+     "time": "16:16",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "1",
+     "goal_type": "AN",
+     "location_set": "0",
+     "power_play": "1",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "9",
+     "s": 976,
+     "goal_scorer": {
+      "player_id": "21291",
+      "jersey_number": "91",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Thomas",
+      "last_name": "Rousseau"
+     },
+     "assist1_player": {
+      "player_id": "24594",
+      "jersey_number": "55",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Ilya",
+      "last_name": "Kuzminykh"
+     },
+     "assist2_player": {
+      "player_id": "21284",
+      "jersey_number": "37",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Jayden",
+      "last_name": "Plouffe"
+     },
+     "plus": [
+      {
+       "player_id": "21391",
+       "jersey_number": "16",
+       "first_name": "Florent",
+       "last_name": "Houle"
+      },
+      {
+       "player_id": "21284",
+       "jersey_number": "37",
+       "first_name": "Jayden",
+       "last_name": "Plouffe"
+      },
+      {
+       "player_id": "24594",
+       "jersey_number": "55",
+       "first_name": "Ilya",
+       "last_name": "Kuzminykh"
+      },
+      {
+       "player_id": "20176",
+       "jersey_number": "77",
+       "first_name": "Louis-Alex",
+       "last_name": "Tremblay"
+      },
+      {
+       "player_id": "21291",
+       "jersey_number": "91",
+       "first_name": "Thomas",
+       "last_name": "Rousseau"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23896",
+       "jersey_number": "5",
+       "first_name": "Nathan",
+       "last_name": "Nadeau"
+      },
+      {
+       "player_id": "24574",
+       "jersey_number": "27",
+       "first_name": "Jonathan",
+       "last_name": "Oschgan"
+      },
+      {
+       "player_id": "24369",
+       "jersey_number": "28",
+       "first_name": "Ryan",
+       "last_name": "Poirier"
+      },
+      {
+       "player_id": "21348",
+       "jersey_number": "29",
+       "first_name": "Aiden",
+       "last_name": "Kirkwood"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "68",
+     "y_location": "168",
+     "time": "19:58",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "1",
+     "goal_type": "DN",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "1",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "6",
+     "s": 1198,
+     "goal_scorer": {
+      "player_id": "20219",
+      "jersey_number": "15",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Robin",
+      "last_name": "Benoit"
+     },
+     "assist1_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "24333",
+       "jersey_number": "2",
+       "first_name": "Nick",
+       "last_name": "Evans"
+      },
+      {
+       "player_id": "20219",
+       "jersey_number": "15",
+       "first_name": "Robin",
+       "last_name": "Benoit"
+      },
+      {
+       "player_id": "20461",
+       "jersey_number": "17",
+       "first_name": "Samuel",
+       "last_name": "Brunet"
+      },
+      {
+       "player_id": "24604",
+       "jersey_number": "20",
+       "first_name": "Johannes",
+       "last_name": "Dobrovolny"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23344",
+       "jersey_number": "15",
+       "first_name": "Emrick",
+       "last_name": "Nolette-Robidoux"
+      },
+      {
+       "player_id": "19575",
+       "jersey_number": "18",
+       "first_name": "Chad",
+       "last_name": "Bellemare"
+      },
+      {
+       "player_id": "24254",
+       "jersey_number": "27",
+       "first_name": "Damien",
+       "last_name": "Leduc"
+      },
+      {
+       "player_id": "21307",
+       "jersey_number": "51",
+       "first_name": "Samuel",
+       "last_name": "Rochon"
+      },
+      {
+       "player_id": "20190",
+       "jersey_number": "79",
+       "first_name": "Justin",
+       "last_name": "Blais"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "67",
+     "y_location": "163",
+     "time": "5:22",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "2",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "11",
+     "s": 322,
+     "goal_scorer": {
+      "player_id": "21307",
+      "jersey_number": "51",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Samuel",
+      "last_name": "Rochon"
+     },
+     "assist1_player": {
+      "player_id": "20176",
+      "jersey_number": "77",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Louis-Alex",
+      "last_name": "Tremblay"
+     },
+     "assist2_player": {
+      "player_id": "19575",
+      "jersey_number": "18",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Chad",
+      "last_name": "Bellemare"
+     },
+     "plus": [
+      {
+       "player_id": "23384",
+       "jersey_number": "2",
+       "first_name": "Kurt",
+       "last_name": "Beck"
+      },
+      {
+       "player_id": "19575",
+       "jersey_number": "18",
+       "first_name": "Chad",
+       "last_name": "Bellemare"
+      },
+      {
+       "player_id": "21307",
+       "jersey_number": "51",
+       "first_name": "Samuel",
+       "last_name": "Rochon"
+      },
+      {
+       "player_id": "20176",
+       "jersey_number": "77",
+       "first_name": "Louis-Alex",
+       "last_name": "Tremblay"
+      },
+      {
+       "player_id": "21291",
+       "jersey_number": "91",
+       "first_name": "Thomas",
+       "last_name": "Rousseau"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23341",
+       "jersey_number": "13",
+       "first_name": "Clément",
+       "last_name": "Landry"
+      },
+      {
+       "player_id": "20219",
+       "jersey_number": "15",
+       "first_name": "Robin",
+       "last_name": "Benoit"
+      },
+      {
+       "player_id": "20461",
+       "jersey_number": "17",
+       "first_name": "Samuel",
+       "last_name": "Brunet"
+      },
+      {
+       "player_id": "23378",
+       "jersey_number": "19",
+       "first_name": "Liam",
+       "last_name": "Armit"
+      },
+      {
+       "player_id": "21348",
+       "jersey_number": "29",
+       "first_name": "Aiden",
+       "last_name": "Kirkwood"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "63",
+     "y_location": "155",
+     "time": "10:20",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "2",
+     "goal_type": "DN",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "1",
+     "insurance_goal": "0",
+     "game_winning": "1",
+     "game_tieing": "0",
+     "scorer_goal_num": "6",
+     "s": 620,
+     "goal_scorer": {
+      "player_id": "20190",
+      "jersey_number": "79",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Justin",
+      "last_name": "Blais"
+     },
+     "assist1_player": {
+      "player_id": "21391",
+      "jersey_number": "16",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Florent",
+      "last_name": "Houle"
+     },
+     "assist2_player": {
+      "player_id": "21284",
+      "jersey_number": "37",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Jayden",
+      "last_name": "Plouffe"
+     },
+     "plus": [
+      {
+       "player_id": "21391",
+       "jersey_number": "16",
+       "first_name": "Florent",
+       "last_name": "Houle"
+      },
+      {
+       "player_id": "21284",
+       "jersey_number": "37",
+       "first_name": "Jayden",
+       "last_name": "Plouffe"
+      },
+      {
+       "player_id": "19705",
+       "jersey_number": "72",
+       "first_name": "Alexandre",
+       "last_name": "Carbonneau"
+      },
+      {
+       "player_id": "20190",
+       "jersey_number": "79",
+       "first_name": "Justin",
+       "last_name": "Blais"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23431",
+       "jersey_number": "12",
+       "first_name": "Jacob",
+       "last_name": "Labranche"
+      },
+      {
+       "player_id": "20219",
+       "jersey_number": "15",
+       "first_name": "Robin",
+       "last_name": "Benoit"
+      },
+      {
+       "player_id": "23378",
+       "jersey_number": "19",
+       "first_name": "Liam",
+       "last_name": "Armit"
+      },
+      {
+       "player_id": "24750",
+       "jersey_number": "55",
+       "first_name": "Tate",
+       "last_name": "Collins"
+      },
+      {
+       "player_id": "19562",
+       "jersey_number": "72",
+       "first_name": "Dominic",
+       "last_name": "Pilote"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "626",
+     "y_location": "207",
+     "time": "14:19",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "2",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "2",
+     "s": 859,
+     "goal_scorer": {
+      "player_id": "24817",
+      "jersey_number": "7",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Jayden",
+      "last_name": "Oleskiw"
+     },
+     "assist1_player": {
+      "player_id": "24750",
+      "jersey_number": "55",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Tate",
+      "last_name": "Collins"
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "23896",
+       "jersey_number": "5",
+       "first_name": "Nathan",
+       "last_name": "Nadeau"
+      },
+      {
+       "player_id": "24817",
+       "jersey_number": "7",
+       "first_name": "Jayden",
+       "last_name": "Oleskiw"
+      },
+      {
+       "player_id": "24604",
+       "jersey_number": "20",
+       "first_name": "Johannes",
+       "last_name": "Dobrovolny"
+      },
+      {
+       "player_id": "24369",
+       "jersey_number": "28",
+       "first_name": "Ryan",
+       "last_name": "Poirier"
+      },
+      {
+       "player_id": "24750",
+       "jersey_number": "55",
+       "first_name": "Tate",
+       "last_name": "Collins"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "21391",
+       "jersey_number": "16",
+       "first_name": "Florent",
+       "last_name": "Houle"
+      },
+      {
+       "player_id": "21284",
+       "jersey_number": "37",
+       "first_name": "Jayden",
+       "last_name": "Plouffe"
+      },
+      {
+       "player_id": "24594",
+       "jersey_number": "55",
+       "first_name": "Ilya",
+       "last_name": "Kuzminykh"
+      },
+      {
+       "player_id": "24576",
+       "jersey_number": "57",
+       "first_name": "Daniyar",
+       "last_name": "Aibatov"
+      },
+      {
+       "player_id": "19705",
+       "jersey_number": "72",
+       "first_name": "Alexandre",
+       "last_name": "Carbonneau"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "590",
+     "y_location": "194",
+     "time": "1:45",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "3",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "1",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "10",
+     "s": 105,
+     "goal_scorer": {
+      "player_id": "19575",
+      "jersey_number": "18",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Chad",
+      "last_name": "Bellemare"
+     },
+     "assist1_player": {
+      "player_id": "24300",
+      "jersey_number": "8",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Noah",
+      "last_name": "Mazzola"
+     },
+     "assist2_player": {
+      "player_id": "21291",
+      "jersey_number": "91",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Thomas",
+      "last_name": "Rousseau"
+     },
+     "plus": [
+      {
+       "player_id": "24300",
+       "jersey_number": "8",
+       "first_name": "Noah",
+       "last_name": "Mazzola"
+      },
+      {
+       "player_id": "19575",
+       "jersey_number": "18",
+       "first_name": "Chad",
+       "last_name": "Bellemare"
+      },
+      {
+       "player_id": "21307",
+       "jersey_number": "51",
+       "first_name": "Samuel",
+       "last_name": "Rochon"
+      },
+      {
+       "player_id": "19705",
+       "jersey_number": "72",
+       "first_name": "Alexandre",
+       "last_name": "Carbonneau"
+      },
+      {
+       "player_id": "21291",
+       "jersey_number": "91",
+       "first_name": "Thomas",
+       "last_name": "Rousseau"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23896",
+       "jersey_number": "5",
+       "first_name": "Nathan",
+       "last_name": "Nadeau"
+      },
+      {
+       "player_id": "23368",
+       "jersey_number": "22",
+       "first_name": "Léo-Gabriel",
+       "last_name": "Gosselin"
+      },
+      {
+       "player_id": "24574",
+       "jersey_number": "27",
+       "first_name": "Jonathan",
+       "last_name": "Oschgan"
+      },
+      {
+       "player_id": "24369",
+       "jersey_number": "28",
+       "first_name": "Ryan",
+       "last_name": "Poirier"
+      },
+      {
+       "player_id": "19562",
+       "jersey_number": "72",
+       "first_name": "Dominic",
+       "last_name": "Pilote"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "574",
+     "y_location": "183",
+     "time": "5:32",
+     "team_id": "60",
+     "home": "1",
+     "period_id": "3",
+     "goal_type": "AN",
+     "location_set": "0",
+     "power_play": "1",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "4",
+     "s": 332,
+     "goal_scorer": {
+      "player_id": "20176",
+      "jersey_number": "77",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Louis-Alex",
+      "last_name": "Tremblay"
+     },
+     "assist1_player": {
+      "player_id": "21291",
+      "jersey_number": "91",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Thomas",
+      "last_name": "Rousseau"
+     },
+     "assist2_player": {
+      "player_id": "21391",
+      "jersey_number": "16",
+      "team_id": "60",
+      "team_code": "She",
+      "first_name": "Florent",
+      "last_name": "Houle"
+     },
+     "plus": [
+      {
+       "player_id": "21391",
+       "jersey_number": "16",
+       "first_name": "Florent",
+       "last_name": "Houle"
+      },
+      {
+       "player_id": "21284",
+       "jersey_number": "37",
+       "first_name": "Jayden",
+       "last_name": "Plouffe"
+      },
+      {
+       "player_id": "24594",
+       "jersey_number": "55",
+       "first_name": "Ilya",
+       "last_name": "Kuzminykh"
+      },
+      {
+       "player_id": "20176",
+       "jersey_number": "77",
+       "first_name": "Louis-Alex",
+       "last_name": "Tremblay"
+      },
+      {
+       "player_id": "21291",
+       "jersey_number": "91",
+       "first_name": "Thomas",
+       "last_name": "Rousseau"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23896",
+       "jersey_number": "5",
+       "first_name": "Nathan",
+       "last_name": "Nadeau"
+      },
+      {
+       "player_id": "24574",
+       "jersey_number": "27",
+       "first_name": "Jonathan",
+       "last_name": "Oschgan"
+      },
+      {
+       "player_id": "24369",
+       "jersey_number": "28",
+       "first_name": "Ryan",
+       "last_name": "Poirier"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "111",
+     "y_location": "242",
+     "time": "12:02",
+     "team_id": "16",
+     "home": "0",
+     "period_id": "3",
+     "goal_type": "AN",
+     "location_set": "0",
+     "power_play": "1",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "7",
+     "s": 722,
+     "goal_scorer": {
+      "player_id": "20219",
+      "jersey_number": "15",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Robin",
+      "last_name": "Benoit"
+     },
+     "assist1_player": {
+      "player_id": "23431",
+      "jersey_number": "12",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Jacob",
+      "last_name": "Labranche"
+     },
+     "assist2_player": {
+      "player_id": "24750",
+      "jersey_number": "55",
+      "team_id": "16",
+      "team_code": "BaC",
+      "first_name": "Tate",
+      "last_name": "Collins"
+     },
+     "plus": [
+      {
+       "player_id": "23431",
+       "jersey_number": "12",
+       "first_name": "Jacob",
+       "last_name": "Labranche"
+      },
+      {
+       "player_id": "20219",
+       "jersey_number": "15",
+       "first_name": "Robin",
+       "last_name": "Benoit"
+      },
+      {
+       "player_id": "23378",
+       "jersey_number": "19",
+       "first_name": "Liam",
+       "last_name": "Armit"
+      },
+      {
+       "player_id": "24750",
+       "jersey_number": "55",
+       "first_name": "Tate",
+       "last_name": "Collins"
+      },
+      {
+       "player_id": "19562",
+       "jersey_number": "72",
+       "first_name": "Dominic",
+       "last_name": "Pilote"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23857",
+       "jersey_number": "26",
+       "first_name": "Éloi",
+       "last_name": "Bénard"
+      },
+      {
+       "player_id": "21284",
+       "jersey_number": "37",
+       "first_name": "Jayden",
+       "last_name": "Plouffe"
+      },
+      {
+       "player_id": "20176",
+       "jersey_number": "77",
+       "first_name": "Louis-Alex",
+       "last_name": "Tremblay"
+      },
+      {
+       "player_id": "20190",
+       "jersey_number": "79",
+       "first_name": "Justin",
+       "last_name": "Blais"
+      }
+     ]
+    }
+   ],
+   "goalies": {
+    "visitor": [
+     {
+      "id": "85455",
+      "player_id": "24262",
+      "first_name": "Nathan",
+      "last_name": "Boulanger",
+      "period_start": "1ère",
+      "time_start": "0:00",
+      "period_end": "3ième",
+      "time_end": "20:00",
+      "saves": "34",
+      "secs": "3600",
+      "seconds": "3600",
+      "goals_against": "7",
+      "win": "0",
+      "loss": "1",
+      "shootout_loss": "0",
+      "ot_loss": "0",
+      "tie": "0",
+      "shutout": "0",
+      "shootout_goals_against": "0",
+      "shootout_saves": "0",
+      "secs_mmss": "60:00",
+      "shots_against": 41
+     }
+    ],
+    "home": [
+     {
+      "id": "85454",
+      "player_id": "23537",
+      "first_name": "Zachary",
+      "last_name": "Poitras",
+      "period_start": "1ère",
+      "time_start": "0:00",
+      "period_end": "3ième",
+      "time_end": "20:00",
+      "saves": "22",
+      "secs": "3600",
+      "seconds": "3600",
+      "goals_against": "4",
+      "win": "1",
+      "loss": "0",
+      "shootout_loss": "0",
+      "ot_loss": "0",
+      "tie": "0",
+      "shutout": "0",
+      "shootout_goals_against": "0",
+      "shootout_saves": "0",
+      "secs_mmss": "60:00",
+      "shots_against": 26
+     }
+    ]
+   },
+   "home_team_lineup": {
+    "goalies": [
+     {
+      "person_id": "25749",
+      "player_id": "20239",
+      "first_name": "Kyan",
+      "last_name": "Labbé",
+      "start": "0",
+      "position": "7",
+      "position_str": "G",
+      "status": "",
+      "rookie": "0",
+      "seconds": 0,
+      "time": null,
+      "shots_against": 0,
+      "goals_against": 0,
+      "saves": 0,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "30"
+     },
+     {
+      "person_id": "28948",
+      "player_id": "23537",
+      "first_name": "Zachary",
+      "last_name": "Poitras",
+      "start": "1",
+      "position": "7",
+      "position_str": "G",
+      "status": "JA",
+      "rookie": "1",
+      "seconds": 3600,
+      "time": "60:00",
+      "shots_against": 26,
+      "goals_against": 4,
+      "saves": 22,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "31"
+     }
+    ],
+    "players": [
+     {
+      "person_id": "28636",
+      "player_id": "23384",
+      "first_name": "Kurt",
+      "last_name": "Beck",
+      "start": "1",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": "+1",
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "2"
+     },
+     {
+      "person_id": "30645",
+      "player_id": "24300",
+      "first_name": "Noah",
+      "last_name": "Mazzola",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": "+1",
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "5",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "8"
+     },
+     {
+      "person_id": "27288",
+      "player_id": "23472",
+      "first_name": "Mason",
+      "last_name": "St-Louis",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": "+2",
+      "pim": 0,
+      "faceoff_wins": "5",
+      "faceoff_attempts": "7",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "12"
+     },
+     {
+      "person_id": "28736",
+      "player_id": "23344",
+      "first_name": "Emrick",
+      "last_name": "Nolette-Robidoux",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "15"
+     },
+     {
+      "person_id": "26943",
+      "player_id": "21391",
+      "first_name": "Florent",
+      "last_name": "Houle",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "A",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 2,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "3",
+      "faceoff_attempts": "4",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "2",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "16"
+     },
+     {
+      "person_id": "24645",
+      "player_id": "19575",
+      "first_name": "Chad",
+      "last_name": "Bellemare",
+      "start": "1",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 1,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "18"
+     },
+     {
+      "person_id": "30082",
+      "player_id": "23876",
+      "first_name": "Andrew",
+      "last_name": "Martin",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "23"
+     },
+     {
+      "person_id": "27205",
+      "player_id": "23857",
+      "first_name": "Éloi",
+      "last_name": "Bénard",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": "+1",
+      "pim": 2,
+      "faceoff_wins": "2",
+      "faceoff_attempts": "9",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "2",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "26"
+     },
+     {
+      "person_id": "30822",
+      "player_id": "24254",
+      "first_name": "Damien",
+      "last_name": "Leduc",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "5",
+      "faceoff_attempts": "9",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "27"
+     },
+     {
+      "person_id": "27037",
+      "player_id": "21284",
+      "first_name": "Jayden",
+      "last_name": "Plouffe",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "A",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 2,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "2",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "37"
+     },
+     {
+      "person_id": "27056",
+      "player_id": "21307",
+      "first_name": "Samuel",
+      "last_name": "Rochon",
+      "start": "1",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 4,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "51"
+     },
+     {
+      "person_id": "31170",
+      "player_id": "24594",
+      "first_name": "Ilya",
+      "last_name": "Kuzminykh",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "3",
+      "faceoff_attempts": "7",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "55"
+     },
+     {
+      "person_id": "31152",
+      "player_id": "24576",
+      "first_name": "Daniyar",
+      "last_name": "Aibatov",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "57"
+     },
+     {
+      "person_id": "24714",
+      "player_id": "19705",
+      "first_name": "Alexandre",
+      "last_name": "Carbonneau",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": "+1",
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "2",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "72"
+     },
+     {
+      "person_id": "25896",
+      "player_id": "20176",
+      "first_name": "Louis-Alex",
+      "last_name": "Tremblay",
+      "start": "1",
+      "position": "6",
+      "position_str": "DD",
+      "status": "A",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 1,
+      "plusminus": "+2",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 1,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "77"
+     },
+     {
+      "person_id": "25632",
+      "player_id": "20190",
+      "first_name": "Justin",
+      "last_name": "Blais",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 1,
+      "game_winning_goal": 1,
+      "jersey_number": "79"
+     },
+     {
+      "person_id": "28751",
+      "player_id": "23360",
+      "first_name": "Raphaël",
+      "last_name": "Dupré",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "2",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "89"
+     },
+     {
+      "person_id": "27060",
+      "player_id": "21291",
+      "first_name": "Thomas",
+      "last_name": "Rousseau",
+      "start": "1",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 2,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "12",
+      "faceoff_attempts": "22",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "4",
+      "shots_on": "3",
+      "power_play_goals": 1,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "91"
+     }
+    ]
+   },
+   "visitor_team_lineup": {
+    "goalies": [
+     {
+      "person_id": "30714",
+      "player_id": "24262",
+      "first_name": "Nathan",
+      "last_name": "Boulanger",
+      "start": "1",
+      "position": "7",
+      "position_str": "G",
+      "status": "JA",
+      "rookie": "1",
+      "seconds": 3600,
+      "time": "60:00",
+      "shots_against": 41,
+      "goals_against": 7,
+      "saves": 34,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "35"
+     },
+     {
+      "person_id": "31426",
+      "player_id": "24812",
+      "first_name": "Kyle",
+      "last_name": "Jones",
+      "start": "0",
+      "position": "7",
+      "position_str": "G",
+      "status": "",
+      "rookie": "0",
+      "seconds": 0,
+      "time": null,
+      "shots_against": 0,
+      "goals_against": 0,
+      "saves": 0,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "37"
+     }
+    ],
+    "players": [
+     {
+      "person_id": "25511",
+      "player_id": "24333",
+      "first_name": "Nick",
+      "last_name": "Evans",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "2"
+     },
+     {
+      "person_id": "30103",
+      "player_id": "23896",
+      "first_name": "Nathan",
+      "last_name": "Nadeau",
+      "start": "1",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "5"
+     },
+     {
+      "person_id": "25727",
+      "player_id": "20205",
+      "first_name": "Zachary",
+      "last_name": "Hachey",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "A",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "6"
+     },
+     {
+      "person_id": "31443",
+      "player_id": "24817",
+      "first_name": "Jayden",
+      "last_name": "Oleskiw",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "7"
+     },
+     {
+      "person_id": "28791",
+      "player_id": "23431",
+      "first_name": "Jacob",
+      "last_name": "Labranche",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "1",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "12"
+     },
+     {
+      "person_id": "28713",
+      "player_id": "23341",
+      "first_name": "Clément",
+      "last_name": "Landry",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 4,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "4",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "13"
+     },
+     {
+      "person_id": "25627",
+      "player_id": "20219",
+      "first_name": "Robin",
+      "last_name": "Benoit",
+      "start": "1",
+      "position": "4",
+      "position_str": "C",
+      "status": "C",
+      "rookie": "0",
+      "goals": 2,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "12",
+      "faceoff_attempts": "19",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "5",
+      "shots_on": "3",
+      "power_play_goals": 1,
+      "short_handed_goals": 1,
+      "game_winning_goal": 0,
+      "jersey_number": "15"
+     },
+     {
+      "person_id": "26050",
+      "player_id": "20461",
+      "first_name": "Samuel",
+      "last_name": "Brunet",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "A",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "17"
+     },
+     {
+      "person_id": "28766",
+      "player_id": "23378",
+      "first_name": "Liam",
+      "last_name": "Armit",
+      "start": "1",
+      "position": "2",
+      "position_str": "AD",
+      "status": "A",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -3,
+      "pim": 4,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "19"
+     },
+     {
+      "person_id": "31180",
+      "player_id": "24604",
+      "first_name": "Johannes",
+      "last_name": "Dobrovolny",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": "+2",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "20"
+     },
+     {
+      "person_id": "28730",
+      "player_id": "23368",
+      "first_name": "Léo-Gabriel",
+      "last_name": "Gosselin",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -2,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "1",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "22"
+     },
+     {
+      "person_id": "30825",
+      "player_id": "24256",
+      "first_name": "Tommy",
+      "last_name": "Leroux",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "JA",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "3",
+      "faceoff_attempts": "5",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "23"
+     },
+     {
+      "person_id": "31150",
+      "player_id": "24574",
+      "first_name": "Jonathan",
+      "last_name": "Oschgan",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -2,
+      "pim": 0,
+      "faceoff_wins": "4",
+      "faceoff_attempts": "15",
+      "hits": "2",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "27"
+     },
+     {
+      "person_id": "27133",
+      "player_id": "24369",
+      "first_name": "Ryan",
+      "last_name": "Poirier",
+      "start": "1",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "28"
+     },
+     {
+      "person_id": "26949",
+      "player_id": "21348",
+      "first_name": "Aiden",
+      "last_name": "Kirkwood",
+      "start": "1",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "4",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "29"
+     },
+     {
+      "person_id": "27068",
+      "player_id": "21305",
+      "first_name": "Xavier",
+      "last_name": "Sabourin",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "42"
+     },
+     {
+      "person_id": "31346",
+      "player_id": "24750",
+      "first_name": "Tate",
+      "last_name": "Collins",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 2,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "8",
+      "faceoff_attempts": "15",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "3",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "55"
+     },
+     {
+      "person_id": "24699",
+      "player_id": "19562",
+      "first_name": "Dominic",
+      "last_name": "Pilote",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": -2,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "72"
+     }
+    ]
+   },
+   "game_date_iso_8601": "2026-12-29T19:00:00-05:00",
+   "coaches": {
+    "visitor": [
+     {
+      "coach_id": "937",
+      "last_name": "Bosch",
+      "first_name": "Patrice",
+      "description": "Entraîneur-chef",
+      "person_role_id": "2",
+      "roster": "1",
+      "person_id": "15018"
+     },
+     {
+      "coach_id": "4316",
+      "last_name": "Corso",
+      "first_name": "Daniel",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "4702"
+     },
+     {
+      "coach_id": "",
+      "last_name": "Flanagan",
+      "first_name": "Jeff",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "31217"
+     },
+     {
+      "coach_id": "",
+      "last_name": "Fortin",
+      "first_name": "Gabriel",
+      "description": "Thérapeute athlétique",
+      "person_role_id": "6",
+      "roster": "1",
+      "person_id": "31218"
+     },
+     {
+      "coach_id": "58",
+      "last_name": "St-Louis",
+      "first_name": "Brian",
+      "description": "Préposé à l'équipement",
+      "person_role_id": "5",
+      "roster": "1",
+      "person_id": "489"
+     }
+    ],
+    "home": [
+     {
+      "coach_id": "982",
+      "last_name": "Bouchard",
+      "first_name": "Gilles",
+      "description": "Entraîneur-chef",
+      "person_role_id": "2",
+      "roster": "1",
+      "person_id": "5954"
+     },
+     {
+      "coach_id": "4744",
+      "last_name": "Archambault",
+      "first_name": "Timothy",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "15964"
+     },
+     {
+      "coach_id": "4546",
+      "last_name": "Bouchard",
+      "first_name": "Eric",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "25195"
+     },
+     {
+      "coach_id": "4690",
+      "last_name": "Scott",
+      "first_name": "Sarah",
+      "description": "Thérapeute athlétique",
+      "person_role_id": "6",
+      "roster": "1",
+      "person_id": "27526"
+     },
+     {
+      "coach_id": "4729",
+      "last_name": "Lévesque",
+      "first_name": "Noah",
+      "description": "Préposé à l'équipement",
+      "person_role_id": "5",
+      "roster": "1",
+      "person_id": "29006"
+     }
+    ]
+   },
+   "pimBench": {
+    "visitor": 0,
+    "home": 0
+   },
+   "powerPlayGoals": {
+    "visitor": 1,
+    "home": 2
+   },
+   "powerPlayCount": {
+    "visitor": 4,
+    "home": 6
+   },
+   "goalCount": {
+    "visitor": 4,
+    "home": 7
+   },
+   "assistCount": {
+    "visitor": 3,
+    "home": 13
+   },
+   "pointsCount": {
+    "visitor": 7,
+    "home": 20
+   },
+   "pimTotal": {
+    "visitor": 16,
+    "home": 12
+   },
+   "infCount": {
+    "visitor": 9,
+    "home": 6
+   },
+   "shotsByPeriod": {
+    "visitor": {
+     "1": 10,
+     "2": 7,
+     "3": 9
+    },
+    "home": {
+     "1": 13,
+     "2": 11,
+     "3": 17
+    }
+   },
+   "penaltyshots": {
+    "visitor": [],
+    "home": []
+   },
+   "totalFaceoffs": {
+    "visitor": {
+     "att": 60,
+     "won": 29
+    },
+    "home": {
+     "att": 60,
+     "won": 31
+    }
+   },
+   "totalHits": {
+    "visitor": 18,
+    "home": 13
+   },
+   "totalGoals": {
+    "visitor": 4,
+    "home": 7
+   },
+   "totalShots": {
+    "visitor": 26,
+    "home": 41
+   },
+   "totalShotsOn": {
+    "visitor": 11,
+    "home": 18
+   },
+   "goalsByPeriod": {
+    "visitor": {
+     "1": 2,
+     "2": 1,
+     "3": 1
+    },
+    "home": {
+     "1": 3,
+     "2": 2,
+     "3": 2
+    }
+   }
+  },
+  "33216": {
+   "meta": {
+    "id": "33216",
+    "season_id": "214",
+    "league_id": "1",
+    "home_team": "17",
+    "visiting_team": "13",
+    "game_number": "300",
+    "game_letter": "",
+    "type_id": "",
+    "if_necessary": "0",
+    "quick_score": "0",
+    "mvp1": "19527",
+    "mvp2": "23339",
+    "mvp3": "24250",
+    "featured_player_id": "",
+    "date_played": "2026-12-29",
+    "date_tbd": "0",
+    "schedule_time": "19:00:00",
+    "time_tbd": "0",
+    "timezone": "America/Toronto",
+    "start_time": "19:03:00",
+    "end_time": "21:31:00",
+    "forfeit": "0",
+    "shootout": "0",
+    "shootout_first_shooter_home": "0",
+    "attendance": "2502",
+    "location": "32",
+    "home_coach": "",
+    "home_assistant_coach1": "0",
+    "home_assistant_coach2": "0",
+    "home_manager": "",
+    "visiting_coach": "",
+    "visiting_assistant_coach1": "0",
+    "visiting_assistant_coach2": "0",
+    "visiting_manager": "",
+    "period": "3",
+    "game_clock": "00:00:00",
+    "status": "4",
+    "started": "1",
+    "pending_final": "0",
+    "final": "1",
+    "home_goal_count": "7",
+    "visiting_goal_count": "4",
+    "home_goals_actual": "7",
+    "public_notes": "",
+    "private_notes": "",
+    "league_game_notes": "",
+    "visiting_team_notes": "",
+    "home_team_notes": "",
+    "schedule_notes": "",
+    "schedule_notes_fr": "",
+    "home_audio_url": "https://chl.ca/lhjmq-tigres/radio-des-tigres/",
+    "home_video_url": "",
+    "home_webcast_url": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "home_audio_url_fr": "https://chl.ca/lhjmq-tigres/radio-des-tigres/",
+    "home_video_url_fr": "",
+    "home_webcast_url_fr": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "visiting_webcast_url": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "visiting_video_url": "",
+    "visiting_audio_url": "https://www.fm1069.ca/",
+    "visiting_webcast_url_fr": "https://www.flohockey.tv/leagues/10826800-ligue-de-hockey-junior-maritimes-quebec-lhjmq?nav_id=680",
+    "visiting_video_url_fr": "",
+    "visiting_audio_url_fr": "https://www.fm1069.ca/",
+    "tickets_url": "https://tigresvictoriaville.ticketacces.net/fr/organisation/index.cfm",
+    "tickets_url_fr": "https://tigresvictoriaville.ticketacces.net/fr/organisation/index.cfm",
+    "last_modified": "2026-12-30 04:41:17",
+    "watch_now_url": "",
+    "watch_now_droid_url": "",
+    "visiting_goals_actual": "4",
+    "imported_id": "",
+    "created": "2026-06-16 12:32:03",
+    "htv_game_id": "1152730",
+    "flo_core_event_id": "16026199",
+    "flo_live_event_id": "253533",
+    "uses_spalk_rc": "",
+    "tournament_id": "",
+    "start_time_without_seconds": "19:03",
+    "end_time_without_seconds": "21:31",
+    "12_hour_start_time_without_seconds": "7:03 pm",
+    "12_hour_end_time_without_seconds": "9:31 pm",
+    "length": "2:28",
+    "game_date_iso_8601": "2026-12-29T19:00:00-05:00",
+    "timezone_short": "HNE"
+   },
+   "txt_title": "SOMMAIRE DU MATCH",
+   "txt_scoring": "Buts",
+   "txt_total": "Total",
+   "txt_shots": "Lancers",
+   "game_ident": "300",
+   "game_date": "Le mardi 29 décembre 2026",
+   "game_length": "2:28",
+   "status_title": "Fin",
+   "status_value": "Final",
+   "periods": {
+    "1": {
+     "id": "1",
+     "short_name": "1",
+     "long_name": "1ère",
+     "sort_order": "1",
+     "period_id": "1",
+     "length": "1200",
+     "mandatory": "1"
+    },
+    "2": {
+     "id": "2",
+     "short_name": "2",
+     "long_name": "2ième",
+     "sort_order": "2",
+     "period_id": "2",
+     "length": "1200",
+     "mandatory": "1"
+    },
+    "3": {
+     "id": "3",
+     "short_name": "3",
+     "long_name": "3ième",
+     "sort_order": "3",
+     "period_id": "3",
+     "length": "1200",
+     "mandatory": "1"
+    }
+   },
+   "shootout": "0",
+   "visitor": {
+    "id": "13",
+    "league_id": "1",
+    "code": "Sha",
+    "team_code": "Sha",
+    "address1": "",
+    "address2": "",
+    "province": "",
+    "postal": "",
+    "country": "Canada",
+    "phone": "",
+    "fax": "",
+    "active": "1",
+    "placeholder": "0",
+    "team_id": "13",
+    "lang_id": "2",
+    "season_id": "214",
+    "name": "Shawinigan, Cataractes",
+    "city": "Shawinigan",
+    "nickname": "Cataractes",
+    "logo_caption": "Chad Lygitsakos"
+   },
+   "home": {
+    "id": "17",
+    "league_id": "1",
+    "code": "Vic",
+    "team_code": "Vic",
+    "address1": "",
+    "address2": "",
+    "province": "",
+    "postal": "",
+    "country": "Canada",
+    "phone": "",
+    "fax": "",
+    "active": "1",
+    "placeholder": "0",
+    "team_id": "17",
+    "lang_id": "2",
+    "season_id": "214",
+    "name": "Victoriaville, Tigres",
+    "city": "Victoriaville",
+    "nickname": "Tigres",
+    "logo_caption": "Egor Shilov"
+   },
+   "visitor_division": "Association Ouest",
+   "visitor_division_id": "20",
+   "home_division": "Association Ouest",
+   "home_division_id": "20",
+   "mvp_type": 1,
+   "shootoutDetail": [],
+   "mvps": [
+    {
+     "player_id": "19527",
+     "first_name": "Thomas",
+     "last_name": "Desruisseaux",
+     "jersey_number": "17",
+     "home": 1
+    },
+    {
+     "player_id": "23339",
+     "first_name": "Deryk",
+     "last_name": "Lemaire",
+     "jersey_number": "22",
+     "home": 1
+    },
+    {
+     "player_id": "24250",
+     "first_name": "Jakob",
+     "last_name": "Royer",
+     "jersey_number": "37",
+     "home": 1
+    }
+   ],
+   "venue": "Colisée Desjardins",
+   "referee1": "Simon Cholette (41)",
+   "referee2": "Cédric Pauzé (48)",
+   "linesman1": "Antoine Leblanc (80)",
+   "linesman2": "Emeric Massé (63)",
+   "officialsOnIce": [
+    {
+     "official_type_id": "1",
+     "description": "Arbitre 1",
+     "first_name": "Simon",
+     "last_name": "Cholette",
+     "jersey_number": "41",
+     "person_id": "30159"
+    },
+    {
+     "official_type_id": "2",
+     "description": "Arbitre 2",
+     "first_name": "Cédric",
+     "last_name": "Pauzé",
+     "jersey_number": "48",
+     "person_id": "31236"
+    },
+    {
+     "official_type_id": "3",
+     "description": "Juge de lignes 1",
+     "first_name": "Antoine",
+     "last_name": "Leblanc",
+     "jersey_number": "80",
+     "person_id": "15611"
+    },
+    {
+     "official_type_id": "4",
+     "description": "Juge de lignes 2",
+     "first_name": "Emeric",
+     "last_name": "Massé",
+     "jersey_number": "63",
+     "person_id": "27696"
+    }
+   ],
+   "officialsOffIce": [
+    {
+     "official_type_id": "25",
+     "description": "Juge Video",
+     "first_name": "Ian",
+     "last_name": "Charron",
+     "jersey_number": "0",
+     "person_id": "2845"
+    },
+    {
+     "official_type_id": "6",
+     "description": "Chronométreur",
+     "first_name": "Marcel",
+     "last_name": "Côté",
+     "jersey_number": "0",
+     "person_id": "13534"
+    },
+    {
+     "official_type_id": "7",
+     "description": "Juge de but",
+     "first_name": "Sylvain",
+     "last_name": "Toutant",
+     "jersey_number": "0",
+     "person_id": "11843"
+    },
+    {
+     "official_type_id": "13",
+     "description": "Juge de but 2",
+     "first_name": "Yannick",
+     "last_name": "Sarasin",
+     "jersey_number": "0",
+     "person_id": "31339"
+    },
+    {
+     "official_type_id": "9",
+     "description": "Webmarqueur",
+     "first_name": "Erick",
+     "last_name": "Prévost",
+     "jersey_number": "0",
+     "person_id": "12198"
+    },
+    {
+     "official_type_id": "19",
+     "description": "Webmarqueur 2",
+     "first_name": "Martin",
+     "last_name": "Gosselin",
+     "jersey_number": "0",
+     "person_id": "6963"
+    },
+    {
+     "official_type_id": "10",
+     "description": "Statisticien",
+     "first_name": "Alexandre",
+     "last_name": "Lévesque",
+     "jersey_number": "0",
+     "person_id": "12635"
+    },
+    {
+     "official_type_id": "5",
+     "description": "Annonceur",
+     "first_name": "Maxime",
+     "last_name": "Lamontagne",
+     "jersey_number": "0",
+     "person_id": "26240"
+    },
+    {
+     "official_type_id": "11",
+     "description": "Statisticien adjoint",
+     "first_name": "Marie-Laurence",
+     "last_name": "Prévost",
+     "jersey_number": "0",
+     "person_id": "24477"
+    },
+    {
+     "official_type_id": "8",
+     "description": "Marqueur",
+     "first_name": "Zoé",
+     "last_name": "Prévost",
+     "jersey_number": "0",
+     "person_id": "20089"
+    },
+    {
+     "official_type_id": "12",
+     "description": "Médecin de l'équipe/match",
+     "first_name": "Ève",
+     "last_name": "Bétit",
+     "jersey_number": "0",
+     "person_id": "19783"
+    }
+   ],
+   "homeShootout": 0,
+   "visitorShootout": 0,
+   "benchGoalCount": null,
+   "penalties": [
+    {
+     "event": "penalty",
+     "time_off_formatted": "12:21",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "388",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Faire trébucher",
+     "s": 741,
+     "player_penalized_info": {
+      "player_id": "24815",
+      "jersey_number": "97",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Elias",
+      "last_name": "Matousek"
+     },
+     "player_served_info": {
+      "player_id": "24815",
+      "jersey_number": "97",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Elias",
+      "last_name": "Matousek"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "16:26",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "364",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Bâton trop élevé",
+     "s": 986,
+     "player_penalized_info": {
+      "player_id": "20225",
+      "jersey_number": "3",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Drew",
+      "last_name": "Allison"
+     },
+     "player_served_info": {
+      "player_id": "20225",
+      "jersey_number": "3",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Drew",
+      "last_name": "Allison"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "16:26",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "1",
+     "period": "1ère",
+     "offence": "364",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Bâton trop élevé",
+     "s": 986,
+     "player_penalized_info": {
+      "player_id": "20225",
+      "jersey_number": "3",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Drew",
+      "last_name": "Allison"
+     },
+     "player_served_info": {
+      "player_id": "20225",
+      "jersey_number": "3",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Drew",
+      "last_name": "Allison"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "10:32",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "449",
+     "pp": "1",
+     "bench": "1",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Trop de joueurs sur la patinoire",
+     "s": 632,
+     "player_penalized_info": {
+      "team_id": "17",
+      "team_code": "Vic"
+     },
+     "player_served_info": {
+      "player_id": "23565",
+      "jersey_number": "86",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Joshua",
+      "last_name": "Vincent"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "13:03",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "449",
+     "pp": "1",
+     "bench": "1",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Trop de joueurs sur la patinoire",
+     "s": 783,
+     "player_penalized_info": {
+      "team_id": "13",
+      "team_code": "Sha"
+     },
+     "player_served_info": {
+      "player_id": "23342",
+      "jersey_number": "44",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Olivier",
+      "last_name": "Charron"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "18:17",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "305",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 5,
+     "minutes_formatted": "5:00",
+     "penalty_class_id": "3",
+     "penalty_class": "Majeure",
+     "lang_penalty_description": "Bataille",
+     "s": 1097,
+     "player_penalized_info": {
+      "player_id": "24249",
+      "jersey_number": "86",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Pierre-Alexandre",
+      "last_name": "Lemieux"
+     },
+     "player_served_info": {
+      "player_id": "24249",
+      "jersey_number": "86",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Pierre-Alexandre",
+      "last_name": "Lemieux"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "18:17",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "842",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 0,
+     "minutes_formatted": "0:00",
+     "penalty_class_id": "6",
+     "penalty_class": "Extrême inconduite de partie",
+     "lang_penalty_description": "Bataille",
+     "s": 1097,
+     "player_penalized_info": {
+      "player_id": "24249",
+      "jersey_number": "86",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Pierre-Alexandre",
+      "last_name": "Lemieux"
+     },
+     "player_served_info": {
+      "player_id": "24249",
+      "jersey_number": "86",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Pierre-Alexandre",
+      "last_name": "Lemieux"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "18:17",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "305",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 5,
+     "minutes_formatted": "5:00",
+     "penalty_class_id": "3",
+     "penalty_class": "Majeure",
+     "lang_penalty_description": "Bataille",
+     "s": 1097,
+     "player_penalized_info": {
+      "player_id": "21361",
+      "jersey_number": "18",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Mathieu",
+      "last_name": "Perron"
+     },
+     "player_served_info": {
+      "player_id": "21361",
+      "jersey_number": "18",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Mathieu",
+      "last_name": "Perron"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "18:17",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "2",
+     "period": "2ième",
+     "offence": "842",
+     "pp": "0",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 0,
+     "minutes_formatted": "0:00",
+     "penalty_class_id": "6",
+     "penalty_class": "Extrême inconduite de partie",
+     "lang_penalty_description": "Bataille",
+     "s": 1097,
+     "player_penalized_info": {
+      "player_id": "21361",
+      "jersey_number": "18",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Mathieu",
+      "last_name": "Perron"
+     },
+     "player_served_info": {
+      "player_id": "21361",
+      "jersey_number": "18",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Mathieu",
+      "last_name": "Perron"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "7:49",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "388",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Faire trébucher",
+     "s": 469,
+     "player_penalized_info": {
+      "player_id": "19599",
+      "jersey_number": "96",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Kody",
+      "last_name": "Dupuis"
+     },
+     "player_served_info": {
+      "player_id": "19599",
+      "jersey_number": "96",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Kody",
+      "last_name": "Dupuis"
+     }
+    },
+    {
+     "event": "penalty",
+     "time_off_formatted": "10:52",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "3",
+     "period": "3ième",
+     "offence": "398",
+     "pp": "1",
+     "bench": "0",
+     "penalty_shot": "0",
+     "minutes": 2,
+     "minutes_formatted": "2:00",
+     "penalty_class_id": "1",
+     "penalty_class": "Mineure",
+     "lang_penalty_description": "Donner de la bande",
+     "s": 652,
+     "player_penalized_info": {
+      "player_id": "19527",
+      "jersey_number": "17",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux"
+     },
+     "player_served_info": {
+      "player_id": "19527",
+      "jersey_number": "17",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux"
+     }
+    }
+   ],
+   "goals": [
+    {
+     "event": "goal",
+     "x_location": "631",
+     "y_location": "200",
+     "time": "11:11",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "1",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "20",
+     "s": 671,
+     "goal_scorer": {
+      "player_id": "23769",
+      "jersey_number": "9",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Egor",
+      "last_name": "Shilov"
+     },
+     "assist1_player": {
+      "player_id": "19527",
+      "jersey_number": "17",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux"
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "23769",
+       "jersey_number": "9",
+       "first_name": "Egor",
+       "last_name": "Shilov"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      },
+      {
+       "player_id": "23770",
+       "jersey_number": "71",
+       "first_name": "Alexey",
+       "last_name": "Vlasov"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24778",
+       "jersey_number": "6",
+       "first_name": "Rhys",
+       "last_name": "Pederson"
+      },
+      {
+       "player_id": "23408",
+       "jersey_number": "13",
+       "first_name": "Louis-Émile",
+       "last_name": "Dumais"
+      },
+      {
+       "player_id": "24263",
+       "jersey_number": "23",
+       "first_name": "Eliot",
+       "last_name": "Faucher"
+      },
+      {
+       "player_id": "23411",
+       "jersey_number": "81",
+       "first_name": "Simon",
+       "last_name": "Chartier"
+      },
+      {
+       "player_id": "24251",
+       "jersey_number": "95",
+       "first_name": "Julien",
+       "last_name": "Bergeron"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "628",
+     "y_location": "158",
+     "time": "11:27",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "1",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "11",
+     "s": 687,
+     "goal_scorer": {
+      "player_id": "23395",
+      "jersey_number": "27",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Alexis",
+      "last_name": "Desroches"
+     },
+     "assist1_player": {
+      "player_id": "23339",
+      "jersey_number": "22",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Deryk",
+      "last_name": "Lemaire"
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "23412",
+       "jersey_number": "21",
+       "first_name": "Alexis",
+       "last_name": "Guévin"
+      },
+      {
+       "player_id": "23339",
+       "jersey_number": "22",
+       "first_name": "Deryk",
+       "last_name": "Lemaire"
+      },
+      {
+       "player_id": "23395",
+       "jersey_number": "27",
+       "first_name": "Alexis",
+       "last_name": "Desroches"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24263",
+       "jersey_number": "23",
+       "first_name": "Eliot",
+       "last_name": "Faucher"
+      },
+      {
+       "player_id": "23379",
+       "jersey_number": "29",
+       "first_name": "Nathan",
+       "last_name": "Ouellet"
+      },
+      {
+       "player_id": "21493",
+       "jersey_number": "59",
+       "first_name": "Ludovic",
+       "last_name": "Fréchette"
+      },
+      {
+       "player_id": "21281",
+       "jersey_number": "72",
+       "first_name": "Chad",
+       "last_name": "Lygitsakos"
+      },
+      {
+       "player_id": "24249",
+       "jersey_number": "86",
+       "first_name": "Pierre-Alexandre",
+       "last_name": "Lemieux"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "92",
+     "y_location": "230",
+     "time": "16:43",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "1",
+     "goal_type": "AN",
+     "location_set": "0",
+     "power_play": "1",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "15",
+     "s": 1003,
+     "goal_scorer": {
+      "player_id": "23342",
+      "jersey_number": "44",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Olivier",
+      "last_name": "Charron"
+     },
+     "assist1_player": {
+      "player_id": "24579",
+      "jersey_number": "78",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Vladimir",
+      "last_name": "Shtyrkhunov"
+     },
+     "assist2_player": {
+      "player_id": "21480",
+      "jersey_number": "30",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Jacob",
+      "last_name": "St-Cyr"
+     },
+     "plus": [
+      {
+       "player_id": "23343",
+       "jersey_number": "37",
+       "first_name": "Frédéric",
+       "last_name": "Bergeron"
+      },
+      {
+       "player_id": "23342",
+       "jersey_number": "44",
+       "first_name": "Olivier",
+       "last_name": "Charron"
+      },
+      {
+       "player_id": "21281",
+       "jersey_number": "72",
+       "first_name": "Chad",
+       "last_name": "Lygitsakos"
+      },
+      {
+       "player_id": "24579",
+       "jersey_number": "78",
+       "first_name": "Vladimir",
+       "last_name": "Shtyrkhunov"
+      },
+      {
+       "player_id": "24249",
+       "jersey_number": "86",
+       "first_name": "Pierre-Alexandre",
+       "last_name": "Lemieux"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24247",
+       "jersey_number": "5",
+       "first_name": "Vincent",
+       "last_name": "Boutet"
+      },
+      {
+       "player_id": "23393",
+       "jersey_number": "14",
+       "first_name": "Louis-Félix",
+       "last_name": "Guay"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "20285",
+       "jersey_number": "92",
+       "first_name": "Xavier",
+       "last_name": "Lebel"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "616",
+     "y_location": "194",
+     "time": "1:27",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "2",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "11",
+     "s": 87,
+     "goal_scorer": {
+      "player_id": "24249",
+      "jersey_number": "86",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Pierre-Alexandre",
+      "last_name": "Lemieux"
+     },
+     "assist1_player": {
+      "player_id": "21281",
+      "jersey_number": "72",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Chad",
+      "last_name": "Lygitsakos"
+     },
+     "assist2_player": {
+      "player_id": "23379",
+      "jersey_number": "29",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Nathan",
+      "last_name": "Ouellet"
+     },
+     "plus": [
+      {
+       "player_id": "24778",
+       "jersey_number": "6",
+       "first_name": "Rhys",
+       "last_name": "Pederson"
+      },
+      {
+       "player_id": "23379",
+       "jersey_number": "29",
+       "first_name": "Nathan",
+       "last_name": "Ouellet"
+      },
+      {
+       "player_id": "21281",
+       "jersey_number": "72",
+       "first_name": "Chad",
+       "last_name": "Lygitsakos"
+      },
+      {
+       "player_id": "24579",
+       "jersey_number": "78",
+       "first_name": "Vladimir",
+       "last_name": "Shtyrkhunov"
+      },
+      {
+       "player_id": "24249",
+       "jersey_number": "86",
+       "first_name": "Pierre-Alexandre",
+       "last_name": "Lemieux"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "23769",
+       "jersey_number": "9",
+       "first_name": "Egor",
+       "last_name": "Shilov"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      },
+      {
+       "player_id": "23770",
+       "jersey_number": "71",
+       "first_name": "Alexey",
+       "last_name": "Vlasov"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "646",
+     "y_location": "154",
+     "time": "5:15",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "2",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "1",
+     "s": 315,
+     "goal_scorer": {
+      "player_id": "23411",
+      "jersey_number": "81",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Simon",
+      "last_name": "Chartier"
+     },
+     "assist1_player": {
+      "player_id": "23408",
+      "jersey_number": "13",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Louis-Émile",
+      "last_name": "Dumais"
+     },
+     "assist2_player": {
+      "player_id": null,
+      "jersey_number": null,
+      "team_id": null,
+      "team_code": null,
+      "first_name": null,
+      "last_name": null
+     },
+     "plus": [
+      {
+       "player_id": "23408",
+       "jersey_number": "13",
+       "first_name": "Louis-Émile",
+       "last_name": "Dumais"
+      },
+      {
+       "player_id": "24263",
+       "jersey_number": "23",
+       "first_name": "Eliot",
+       "last_name": "Faucher"
+      },
+      {
+       "player_id": "21493",
+       "jersey_number": "59",
+       "first_name": "Ludovic",
+       "last_name": "Fréchette"
+      },
+      {
+       "player_id": "23411",
+       "jersey_number": "81",
+       "first_name": "Simon",
+       "last_name": "Chartier"
+      },
+      {
+       "player_id": "24251",
+       "jersey_number": "95",
+       "first_name": "Julien",
+       "last_name": "Bergeron"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24247",
+       "jersey_number": "5",
+       "first_name": "Vincent",
+       "last_name": "Boutet"
+      },
+      {
+       "player_id": "23393",
+       "jersey_number": "14",
+       "first_name": "Louis-Félix",
+       "last_name": "Guay"
+      },
+      {
+       "player_id": "23412",
+       "jersey_number": "21",
+       "first_name": "Alexis",
+       "last_name": "Guévin"
+      },
+      {
+       "player_id": "23339",
+       "jersey_number": "22",
+       "first_name": "Deryk",
+       "last_name": "Lemaire"
+      },
+      {
+       "player_id": "23395",
+       "jersey_number": "27",
+       "first_name": "Alexis",
+       "last_name": "Desroches"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "47",
+     "y_location": "154",
+     "time": "14:49",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "2",
+     "goal_type": "AN",
+     "location_set": "0",
+     "power_play": "1",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "16",
+     "s": 889,
+     "goal_scorer": {
+      "player_id": "23339",
+      "jersey_number": "22",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Deryk",
+      "last_name": "Lemaire"
+     },
+     "assist1_player": {
+      "player_id": "23770",
+      "jersey_number": "71",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Alexey",
+      "last_name": "Vlasov"
+     },
+     "assist2_player": {
+      "player_id": "23769",
+      "jersey_number": "9",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Egor",
+      "last_name": "Shilov"
+     },
+     "plus": [
+      {
+       "player_id": "23769",
+       "jersey_number": "9",
+       "first_name": "Egor",
+       "last_name": "Shilov"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "23339",
+       "jersey_number": "22",
+       "first_name": "Deryk",
+       "last_name": "Lemaire"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      },
+      {
+       "player_id": "23770",
+       "jersey_number": "71",
+       "first_name": "Alexey",
+       "last_name": "Vlasov"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24778",
+       "jersey_number": "6",
+       "first_name": "Rhys",
+       "last_name": "Pederson"
+      },
+      {
+       "player_id": "21493",
+       "jersey_number": "59",
+       "first_name": "Ludovic",
+       "last_name": "Fréchette"
+      },
+      {
+       "player_id": "21325",
+       "jersey_number": "93",
+       "first_name": "Dylan",
+       "last_name": "Laframboise"
+      },
+      {
+       "player_id": "19599",
+       "jersey_number": "96",
+       "first_name": "Kody",
+       "last_name": "Dupuis"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "623",
+     "y_location": "178",
+     "time": "18:42",
+     "team_id": "13",
+     "home": "0",
+     "period_id": "2",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "8",
+     "s": 1122,
+     "goal_scorer": {
+      "player_id": "23343",
+      "jersey_number": "37",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Frédéric",
+      "last_name": "Bergeron"
+     },
+     "assist1_player": {
+      "player_id": "21281",
+      "jersey_number": "72",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Chad",
+      "last_name": "Lygitsakos"
+     },
+     "assist2_player": {
+      "player_id": "23342",
+      "jersey_number": "44",
+      "team_id": "13",
+      "team_code": "Sha",
+      "first_name": "Olivier",
+      "last_name": "Charron"
+     },
+     "plus": [
+      {
+       "player_id": "24778",
+       "jersey_number": "6",
+       "first_name": "Rhys",
+       "last_name": "Pederson"
+      },
+      {
+       "player_id": "23343",
+       "jersey_number": "37",
+       "first_name": "Frédéric",
+       "last_name": "Bergeron"
+      },
+      {
+       "player_id": "23342",
+       "jersey_number": "44",
+       "first_name": "Olivier",
+       "last_name": "Charron"
+      },
+      {
+       "player_id": "21281",
+       "jersey_number": "72",
+       "first_name": "Chad",
+       "last_name": "Lygitsakos"
+      },
+      {
+       "player_id": "24579",
+       "jersey_number": "78",
+       "first_name": "Vladimir",
+       "last_name": "Shtyrkhunov"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "23769",
+       "jersey_number": "9",
+       "first_name": "Egor",
+       "last_name": "Shilov"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      },
+      {
+       "player_id": "23770",
+       "jersey_number": "71",
+       "first_name": "Alexey",
+       "last_name": "Vlasov"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "640",
+     "y_location": "177",
+     "time": "8:39",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "3",
+     "goal_type": "AN",
+     "location_set": "0",
+     "power_play": "1",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "18",
+     "s": 519,
+     "goal_scorer": {
+      "player_id": "19527",
+      "jersey_number": "17",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux"
+     },
+     "assist1_player": {
+      "player_id": "23770",
+      "jersey_number": "71",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Alexey",
+      "last_name": "Vlasov"
+     },
+     "assist2_player": {
+      "player_id": "20317",
+      "jersey_number": "44",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Mathéo",
+      "last_name": "Lepage"
+     },
+     "plus": [
+      {
+       "player_id": "23769",
+       "jersey_number": "9",
+       "first_name": "Egor",
+       "last_name": "Shilov"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "23339",
+       "jersey_number": "22",
+       "first_name": "Deryk",
+       "last_name": "Lemaire"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      },
+      {
+       "player_id": "23770",
+       "jersey_number": "71",
+       "first_name": "Alexey",
+       "last_name": "Vlasov"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24778",
+       "jersey_number": "6",
+       "first_name": "Rhys",
+       "last_name": "Pederson"
+      },
+      {
+       "player_id": "23343",
+       "jersey_number": "37",
+       "first_name": "Frédéric",
+       "last_name": "Bergeron"
+      },
+      {
+       "player_id": "21493",
+       "jersey_number": "59",
+       "first_name": "Ludovic",
+       "last_name": "Fréchette"
+      },
+      {
+       "player_id": "21281",
+       "jersey_number": "72",
+       "first_name": "Chad",
+       "last_name": "Lygitsakos"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "640",
+     "y_location": "169",
+     "time": "9:57",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "3",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "1",
+     "game_tieing": "0",
+     "scorer_goal_num": "6",
+     "s": 597,
+     "goal_scorer": {
+      "player_id": "24250",
+      "jersey_number": "37",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Jakob",
+      "last_name": "Royer"
+     },
+     "assist1_player": {
+      "player_id": "20312",
+      "jersey_number": "26",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Théo",
+      "last_name": "Gravel"
+     },
+     "assist2_player": {
+      "player_id": "20285",
+      "jersey_number": "92",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Xavier",
+      "last_name": "Lebel"
+     },
+     "plus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "23393",
+       "jersey_number": "14",
+       "first_name": "Louis-Félix",
+       "last_name": "Guay"
+      },
+      {
+       "player_id": "20312",
+       "jersey_number": "26",
+       "first_name": "Théo",
+       "last_name": "Gravel"
+      },
+      {
+       "player_id": "24250",
+       "jersey_number": "37",
+       "first_name": "Jakob",
+       "last_name": "Royer"
+      },
+      {
+       "player_id": "20285",
+       "jersey_number": "92",
+       "first_name": "Xavier",
+       "last_name": "Lebel"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24778",
+       "jersey_number": "6",
+       "first_name": "Rhys",
+       "last_name": "Pederson"
+      },
+      {
+       "player_id": "24266",
+       "jersey_number": "12",
+       "first_name": "Émile",
+       "last_name": "Guévin"
+      },
+      {
+       "player_id": "23379",
+       "jersey_number": "29",
+       "first_name": "Nathan",
+       "last_name": "Ouellet"
+      },
+      {
+       "player_id": "24579",
+       "jersey_number": "78",
+       "first_name": "Vladimir",
+       "last_name": "Shtyrkhunov"
+      },
+      {
+       "player_id": "23411",
+       "jersey_number": "81",
+       "first_name": "Simon",
+       "last_name": "Chartier"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "605",
+     "y_location": "273",
+     "time": "15:20",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "3",
+     "goal_type": "",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "0",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "1",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "7",
+     "s": 920,
+     "goal_scorer": {
+      "player_id": "20317",
+      "jersey_number": "44",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Mathéo",
+      "last_name": "Lepage"
+     },
+     "assist1_player": {
+      "player_id": "19527",
+      "jersey_number": "17",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux"
+     },
+     "assist2_player": {
+      "player_id": "20312",
+      "jersey_number": "26",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Théo",
+      "last_name": "Gravel"
+     },
+     "plus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "20312",
+       "jersey_number": "26",
+       "first_name": "Théo",
+       "last_name": "Gravel"
+      },
+      {
+       "player_id": "20317",
+       "jersey_number": "44",
+       "first_name": "Mathéo",
+       "last_name": "Lepage"
+      },
+      {
+       "player_id": "20285",
+       "jersey_number": "92",
+       "first_name": "Xavier",
+       "last_name": "Lebel"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "24266",
+       "jersey_number": "12",
+       "first_name": "Émile",
+       "last_name": "Guévin"
+      },
+      {
+       "player_id": "24263",
+       "jersey_number": "23",
+       "first_name": "Eliot",
+       "last_name": "Faucher"
+      },
+      {
+       "player_id": "23379",
+       "jersey_number": "29",
+       "first_name": "Nathan",
+       "last_name": "Ouellet"
+      },
+      {
+       "player_id": "21493",
+       "jersey_number": "59",
+       "first_name": "Ludovic",
+       "last_name": "Fréchette"
+      },
+      {
+       "player_id": "19599",
+       "jersey_number": "96",
+       "first_name": "Kody",
+       "last_name": "Dupuis"
+      }
+     ]
+    },
+    {
+     "event": "goal",
+     "x_location": "609",
+     "y_location": "224",
+     "time": "17:10",
+     "team_id": "17",
+     "home": "1",
+     "period_id": "3",
+     "goal_type": "FD",
+     "location_set": "0",
+     "power_play": "0",
+     "empty_net": "1",
+     "penalty_shot": "0",
+     "short_handed": "0",
+     "insurance_goal": "0",
+     "game_winning": "0",
+     "game_tieing": "0",
+     "scorer_goal_num": "19",
+     "s": 1030,
+     "goal_scorer": {
+      "player_id": "19527",
+      "jersey_number": "17",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux"
+     },
+     "assist1_player": {
+      "player_id": "23339",
+      "jersey_number": "22",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Deryk",
+      "last_name": "Lemaire"
+     },
+     "assist2_player": {
+      "player_id": "23395",
+      "jersey_number": "27",
+      "team_id": "17",
+      "team_code": "Vic",
+      "first_name": "Alexis",
+      "last_name": "Desroches"
+     },
+     "plus": [
+      {
+       "player_id": "20225",
+       "jersey_number": "3",
+       "first_name": "Drew",
+       "last_name": "Allison"
+      },
+      {
+       "player_id": "23393",
+       "jersey_number": "14",
+       "first_name": "Louis-Félix",
+       "last_name": "Guay"
+      },
+      {
+       "player_id": "19527",
+       "jersey_number": "17",
+       "first_name": "Thomas",
+       "last_name": "Desruisseaux"
+      },
+      {
+       "player_id": "23339",
+       "jersey_number": "22",
+       "first_name": "Deryk",
+       "last_name": "Lemaire"
+      },
+      {
+       "player_id": "23395",
+       "jersey_number": "27",
+       "first_name": "Alexis",
+       "last_name": "Desroches"
+      }
+     ],
+     "minus": [
+      {
+       "player_id": "23379",
+       "jersey_number": "29",
+       "first_name": "Nathan",
+       "last_name": "Ouellet"
+      },
+      {
+       "player_id": "23343",
+       "jersey_number": "37",
+       "first_name": "Frédéric",
+       "last_name": "Bergeron"
+      },
+      {
+       "player_id": "23342",
+       "jersey_number": "44",
+       "first_name": "Olivier",
+       "last_name": "Charron"
+      },
+      {
+       "player_id": "21281",
+       "jersey_number": "72",
+       "first_name": "Chad",
+       "last_name": "Lygitsakos"
+      },
+      {
+       "player_id": "24579",
+       "jersey_number": "78",
+       "first_name": "Vladimir",
+       "last_name": "Shtyrkhunov"
+      },
+      {
+       "player_id": "19599",
+       "jersey_number": "96",
+       "first_name": "Kody",
+       "last_name": "Dupuis"
+      }
+     ]
+    }
+   ],
+   "goalies": {
+    "visitor": [
+     {
+      "id": "85453",
+      "player_id": "21480",
+      "first_name": "Jacob",
+      "last_name": "St-Cyr",
+      "period_start": "1ère",
+      "time_start": "0:00",
+      "period_end": "3ième",
+      "time_end": "15:53",
+      "saves": "22",
+      "secs": "3353",
+      "seconds": "3353",
+      "goals_against": "6",
+      "win": "0",
+      "loss": "1",
+      "shootout_loss": "0",
+      "ot_loss": "0",
+      "tie": "0",
+      "shutout": "0",
+      "shootout_goals_against": "0",
+      "shootout_saves": "0",
+      "secs_mmss": "55:53",
+      "shots_against": 28
+     },
+     {
+      "id": "85456",
+      "player_id": "21480",
+      "first_name": "Jacob",
+      "last_name": "St-Cyr",
+      "period_start": "3ième",
+      "time_start": "17:10",
+      "period_end": "3ième",
+      "time_end": "20:00",
+      "saves": "0",
+      "secs": "170",
+      "seconds": "170",
+      "goals_against": "0",
+      "win": "0",
+      "loss": "1",
+      "shootout_loss": "0",
+      "ot_loss": "0",
+      "tie": "0",
+      "shutout": "0",
+      "shootout_goals_against": "0",
+      "shootout_saves": "0",
+      "secs_mmss": "02:50",
+      "shots_against": 0
+     }
+    ],
+    "home": [
+     {
+      "id": "85452",
+      "player_id": "24571",
+      "first_name": "Andrei",
+      "last_name": "Nikolayev",
+      "period_start": "1ère",
+      "time_start": "0:00",
+      "period_end": "3ième",
+      "time_end": "20:00",
+      "saves": "24",
+      "secs": "3600",
+      "seconds": "3600",
+      "goals_against": "4",
+      "win": "1",
+      "loss": "0",
+      "shootout_loss": "0",
+      "ot_loss": "0",
+      "tie": "0",
+      "shutout": "0",
+      "shootout_goals_against": "0",
+      "shootout_saves": "0",
+      "secs_mmss": "60:00",
+      "shots_against": 28
+     }
+    ]
+   },
+   "home_team_lineup": {
+    "goalies": [
+     {
+      "person_id": "25844",
+      "player_id": "20254",
+      "first_name": "Raphaël",
+      "last_name": "Précourt",
+      "start": "0",
+      "position": "7",
+      "position_str": "G",
+      "status": "",
+      "rookie": "0",
+      "seconds": 0,
+      "time": null,
+      "shots_against": 0,
+      "goals_against": 0,
+      "saves": 0,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "30"
+     },
+     {
+      "person_id": "31147",
+      "player_id": "24571",
+      "first_name": "Andrei",
+      "last_name": "Nikolayev",
+      "start": "1",
+      "position": "7",
+      "position_str": "G",
+      "status": "",
+      "rookie": "1",
+      "seconds": 3600,
+      "time": "60:00",
+      "shots_against": 28,
+      "goals_against": 4,
+      "saves": 24,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "33"
+     }
+    ],
+    "players": [
+     {
+      "person_id": "25611",
+      "player_id": "20225",
+      "first_name": "Drew",
+      "last_name": "Allison",
+      "start": "1",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": "+3",
+      "pim": 4,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "3"
+     },
+     {
+      "person_id": "30716",
+      "player_id": "24247",
+      "first_name": "Vincent",
+      "last_name": "Boutet",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "2",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "5"
+     },
+     {
+      "person_id": "29987",
+      "player_id": "23769",
+      "first_name": "Egor",
+      "last_name": "Shilov",
+      "start": "1",
+      "position": "3",
+      "position_str": "AG",
+      "status": "C",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 1,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "2",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "2",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "9"
+     },
+     {
+      "person_id": "28731",
+      "player_id": "23393",
+      "first_name": "Louis-Félix",
+      "last_name": "Guay",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "14"
+     },
+     {
+      "person_id": "24619",
+      "player_id": "19527",
+      "first_name": "Thomas",
+      "last_name": "Desruisseaux",
+      "start": "1",
+      "position": "4",
+      "position_str": "C",
+      "status": "A",
+      "rookie": "0",
+      "goals": 2,
+      "assists": 2,
+      "plusminus": "+1",
+      "pim": 2,
+      "faceoff_wins": "13",
+      "faceoff_attempts": "21",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "5",
+      "shots_on": "5",
+      "power_play_goals": 1,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "17"
+     },
+     {
+      "person_id": "27031",
+      "player_id": "21361",
+      "first_name": "Mathieu",
+      "last_name": "Perron",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 5,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "18"
+     },
+     {
+      "person_id": "26996",
+      "player_id": "21376",
+      "first_name": "Zack",
+      "last_name": "Miller",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "2",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "19"
+     },
+     {
+      "person_id": "28776",
+      "player_id": "23412",
+      "first_name": "Alexis",
+      "last_name": "Guévin",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "5",
+      "faceoff_attempts": "11",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "21"
+     },
+     {
+      "person_id": "28714",
+      "player_id": "23339",
+      "first_name": "Deryk",
+      "last_name": "Lemaire",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 2,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "1",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 1,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "22"
+     },
+     {
+      "person_id": "27011",
+      "player_id": "21322",
+      "first_name": "Dominik",
+      "last_name": "Necak",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "2",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "25"
+     },
+     {
+      "person_id": "25719",
+      "player_id": "20312",
+      "first_name": "Théo",
+      "last_name": "Gravel",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 2,
+      "plusminus": "+2",
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "4",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "26"
+     },
+     {
+      "person_id": "28772",
+      "player_id": "23395",
+      "first_name": "Alexis",
+      "last_name": "Desroches",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 1,
+      "assists": 1,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "27"
+     },
+     {
+      "person_id": "30886",
+      "player_id": "24250",
+      "first_name": "Jakob",
+      "last_name": "Royer",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "1",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "10",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 1,
+      "jersey_number": "37"
+     },
+     {
+      "person_id": "25781",
+      "player_id": "20317",
+      "first_name": "Mathéo",
+      "last_name": "Lepage",
+      "start": "1",
+      "position": "6",
+      "position_str": "DD",
+      "status": "A",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 1,
+      "plusminus": "+1",
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "5",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "44"
+     },
+     {
+      "person_id": "29988",
+      "player_id": "23770",
+      "first_name": "Alexey",
+      "last_name": "Vlasov",
+      "start": "1",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 2,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "71"
+     },
+     {
+      "person_id": "27107",
+      "player_id": "23565",
+      "first_name": "Joshua",
+      "last_name": "Vincent",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "86"
+     },
+     {
+      "person_id": "25773",
+      "player_id": "20285",
+      "first_name": "Xavier",
+      "last_name": "Lebel",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": "+2",
+      "pim": 0,
+      "faceoff_wins": "1",
+      "faceoff_attempts": "2",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "2",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "92"
+     },
+     {
+      "person_id": "29275",
+      "player_id": "23363",
+      "first_name": "Maxime",
+      "last_name": "Dodier",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "93"
+     }
+    ]
+   },
+   "visitor_team_lineup": {
+    "goalies": [
+     {
+      "person_id": "27085",
+      "player_id": "21480",
+      "first_name": "Jacob",
+      "last_name": "St-Cyr",
+      "start": "1",
+      "position": "7",
+      "position_str": "G",
+      "status": "JA",
+      "rookie": "1",
+      "seconds": 3523,
+      "time": "58:43",
+      "shots_against": 28,
+      "goals_against": 6,
+      "saves": 22,
+      "goals": 0,
+      "assists": 1,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "30"
+     },
+     {
+      "person_id": "25638",
+      "player_id": "20260",
+      "first_name": "Philippe",
+      "last_name": "Boucher",
+      "start": "0",
+      "position": "7",
+      "position_str": "G",
+      "status": "",
+      "rookie": "0",
+      "seconds": 0,
+      "time": null,
+      "shots_against": 0,
+      "goals_against": 0,
+      "saves": 0,
+      "goals": 0,
+      "assists": 0,
+      "pim": 0,
+      "shots": "0",
+      "jersey_number": "40"
+     }
+    ],
+    "players": [
+     {
+      "person_id": "31385",
+      "player_id": "24778",
+      "first_name": "Rhys",
+      "last_name": "Pederson",
+      "start": "1",
+      "position": "5",
+      "position_str": "DG",
+      "status": "A",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "6"
+     },
+     {
+      "person_id": "30782",
+      "player_id": "24266",
+      "first_name": "Émile",
+      "last_name": "Guévin",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "JA",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -2,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "12"
+     },
+     {
+      "person_id": "28788",
+      "player_id": "23408",
+      "first_name": "Louis-Émile",
+      "last_name": "Dumais",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "7",
+      "faceoff_attempts": "9",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "13"
+     },
+     {
+      "person_id": "31169",
+      "player_id": "24593",
+      "first_name": "Petr",
+      "last_name": "Novozhilov",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "15"
+     },
+     {
+      "person_id": "30762",
+      "player_id": "24263",
+      "first_name": "Eliot",
+      "last_name": "Faucher",
+      "start": "0",
+      "position": "5",
+      "position_str": "DG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -2,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "23"
+     },
+     {
+      "person_id": "28763",
+      "player_id": "23379",
+      "first_name": "Nathan",
+      "last_name": "Ouellet",
+      "start": "1",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": -3,
+      "pim": 0,
+      "faceoff_wins": "2",
+      "faceoff_attempts": "7",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "2",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "29"
+     },
+     {
+      "person_id": "28768",
+      "player_id": "23343",
+      "first_name": "Frédéric",
+      "last_name": "Bergeron",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "5",
+      "faceoff_attempts": "9",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "37"
+     },
+     {
+      "person_id": "28708",
+      "player_id": "23342",
+      "first_name": "Olivier",
+      "last_name": "Charron",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "A",
+      "rookie": "0",
+      "goals": 1,
+      "assists": 1,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "9",
+      "faceoff_attempts": "16",
+      "hits": "2",
+      "icings": null,
+      "offsides": null,
+      "shots": "7",
+      "shots_on": "5",
+      "power_play_goals": 1,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "44"
+     },
+     {
+      "person_id": "26914",
+      "player_id": "21493",
+      "first_name": "Ludovic",
+      "last_name": "Fréchette",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "59"
+     },
+     {
+      "person_id": "28725",
+      "player_id": "23400",
+      "first_name": "Benjamin",
+      "last_name": "Corso",
+      "start": "0",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "1",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "71"
+     },
+     {
+      "person_id": "26979",
+      "player_id": "21281",
+      "first_name": "Chad",
+      "last_name": "Lygitsakos",
+      "start": "1",
+      "position": "4",
+      "position_str": "C",
+      "status": "C",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 2,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "2",
+      "faceoff_attempts": "4",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "2",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "72"
+     },
+     {
+      "person_id": "31155",
+      "player_id": "24579",
+      "first_name": "Vladimir",
+      "last_name": "Shtyrkhunov",
+      "start": "1",
+      "position": "6",
+      "position_str": "DD",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 1,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "2",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "78"
+     },
+     {
+      "person_id": "28770",
+      "player_id": "23411",
+      "first_name": "Simon",
+      "last_name": "Chartier",
+      "start": "0",
+      "position": "2",
+      "position_str": "AD",
+      "status": "",
+      "rookie": "1",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": -1,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "3",
+      "icings": null,
+      "offsides": null,
+      "shots": "3",
+      "shots_on": "3",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "81"
+     },
+     {
+      "person_id": "30824",
+      "player_id": "24249",
+      "first_name": "Pierre-Alexandre",
+      "last_name": "Lemieux",
+      "start": "1",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 1,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 5,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "4",
+      "shots_on": "4",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "86"
+     },
+     {
+      "person_id": "26958",
+      "player_id": "21325",
+      "first_name": "Dylan",
+      "last_name": "Laframboise",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "93"
+     },
+     {
+      "person_id": "30699",
+      "player_id": "24251",
+      "first_name": "Julien",
+      "last_name": "Bergeron",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 0,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "0",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "95"
+     },
+     {
+      "person_id": "24774",
+      "player_id": "19599",
+      "first_name": "Kody",
+      "last_name": "Dupuis",
+      "start": "0",
+      "position": "4",
+      "position_str": "C",
+      "status": "A",
+      "rookie": "0",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": -2,
+      "pim": 2,
+      "faceoff_wins": "6",
+      "faceoff_attempts": "8",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "0",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "96"
+     },
+     {
+      "person_id": "31431",
+      "player_id": "24815",
+      "first_name": "Elias",
+      "last_name": "Matousek",
+      "start": "0",
+      "position": "3",
+      "position_str": "AG",
+      "status": "",
+      "rookie": "1",
+      "goals": 0,
+      "assists": 0,
+      "plusminus": 0,
+      "pim": 2,
+      "faceoff_wins": "0",
+      "faceoff_attempts": "0",
+      "hits": "0",
+      "icings": null,
+      "offsides": null,
+      "shots": "1",
+      "shots_on": "1",
+      "power_play_goals": 0,
+      "short_handed_goals": 0,
+      "game_winning_goal": 0,
+      "jersey_number": "97"
+     }
+    ]
+   },
+   "game_date_iso_8601": "2026-12-29T19:00:00-05:00",
+   "coaches": {
+    "visitor": [
+     {
+      "coach_id": "916",
+      "last_name": "Renaud",
+      "first_name": "Daniel",
+      "description": "Entraîneur-chef",
+      "person_role_id": "2",
+      "roster": "1",
+      "person_id": "14632"
+     },
+     {
+      "coach_id": "",
+      "last_name": "Gillam",
+      "first_name": "Zach",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "31228"
+     },
+     {
+      "coach_id": "",
+      "last_name": "Lygitsakos",
+      "first_name": "Dean",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "31227"
+     },
+     {
+      "coach_id": "4642",
+      "last_name": "Dessureault",
+      "first_name": "Maxime",
+      "description": "Thérapeute athlétique",
+      "person_role_id": "6",
+      "roster": "1",
+      "person_id": "26251"
+     },
+     {
+      "coach_id": "4700",
+      "last_name": "Gavillet",
+      "first_name": "Jacob",
+      "description": "Préposé à l'équipement",
+      "person_role_id": "5",
+      "roster": "1",
+      "person_id": "27781"
+     }
+    ],
+    "home": [
+     {
+      "coach_id": "131",
+      "last_name": "Olivier",
+      "first_name": "Simon",
+      "description": "Entraîneur-chef",
+      "person_role_id": "2",
+      "roster": "1",
+      "person_id": "562"
+     },
+     {
+      "coach_id": "4616",
+      "last_name": "Gaudreault",
+      "first_name": "Yan-Cédric",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "19065"
+     },
+     {
+      "coach_id": "4304",
+      "last_name": "Loiseau",
+      "first_name": "Alexis",
+      "description": "Entraîneur adjoint",
+      "person_role_id": "9",
+      "roster": "1",
+      "person_id": "1411"
+     },
+     {
+      "coach_id": "",
+      "last_name": "Parent",
+      "first_name": "Alexis",
+      "description": "Thérapeute athlétique",
+      "person_role_id": "6",
+      "roster": "1",
+      "person_id": "31209"
+     },
+     {
+      "coach_id": "",
+      "last_name": "Boudreault",
+      "first_name": "Raphaël",
+      "description": "Préposé à l'équipement",
+      "person_role_id": "5",
+      "roster": "1",
+      "person_id": "31210"
+     }
+    ]
+   },
+   "pimBench": {
+    "visitor": 2,
+    "home": 2
+   },
+   "powerPlayGoals": {
+    "visitor": 1,
+    "home": 2
+   },
+   "powerPlayCount": {
+    "visitor": 4,
+    "home": 3
+   },
+   "goalCount": {
+    "visitor": 4,
+    "home": 7
+   },
+   "assistCount": {
+    "visitor": 7,
+    "home": 12
+   },
+   "pointsCount": {
+    "visitor": 11,
+    "home": 19
+   },
+   "pimTotal": {
+    "visitor": 11,
+    "home": 13
+   },
+   "infCount": {
+    "visitor": 5,
+    "home": 6
+   },
+   "shotsByPeriod": {
+    "visitor": {
+     "1": 5,
+     "2": 13,
+     "3": 10
+    },
+    "home": {
+     "1": 12,
+     "2": 7,
+     "3": 10
+    }
+   },
+   "penaltyshots": {
+    "visitor": [],
+    "home": []
+   },
+   "totalFaceoffs": {
+    "visitor": {
+     "att": 53,
+     "won": 31
+    },
+    "home": {
+     "att": 53,
+     "won": 22
+    }
+   },
+   "totalHits": {
+    "visitor": 15,
+    "home": 15
+   },
+   "totalGoals": {
+    "visitor": 4,
+    "home": 7
+   },
+   "totalShots": {
+    "visitor": 28,
+    "home": 29
+   },
+   "totalShotsOn": {
+    "visitor": 18,
+    "home": 15
+   },
+   "goalsByPeriod": {
+    "visitor": {
+     "1": 1,
+     "2": 3,
+     "3": 0
+    },
+    "home": {
+     "1": 2,
+     "2": 1,
+     "3": 4
+    }
+   }
+  }
+ }
 }

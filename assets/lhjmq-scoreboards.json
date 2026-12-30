@@ -1,367 +1,165 @@
 {
  "ligue": "LHJMQ",
- "date_donnees": "2026-12-27",
+ "date_donnees": "2026-12-30",
  "source": "HockeyTech/LeagueStat",
  "hier": {
-  "date": "",
-  "matchs": []
+  "date": "2026-12-29",
+  "matchs": [
+   {
+    "game_id": "33151",
+    "date": "2026-12-29",
+    "visiteur": {
+     "code": "BaC",
+     "nom": "Baie-Comeau, Drakkar",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
+    },
+    "domicile": {
+     "code": "She",
+     "nom": "Sherbrooke, Phœnix ",
+     "buts": "7",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Palais des Sports Léopold-Drolet"
+   },
+   {
+    "game_id": "33216",
+    "date": "2026-12-29",
+    "visiteur": {
+     "code": "Sha",
+     "nom": "Shawinigan, Cataractes",
+     "buts": "4",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
+    },
+    "domicile": {
+     "code": "Vic",
+     "nom": "Victoriaville, Tigres",
+     "buts": "7",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png"
+    },
+    "statut": "FINAL",
+    "detail": "Final",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Colisée Desjardins"
+   }
+  ]
  },
  "aujourdhui": {
-  "date": "2026-12-27",
-  "matchs": []
+  "date": "2026-12-30",
+  "matchs": [
+   {
+    "game_id": "33086",
+    "date": "2026-12-30",
+    "visiteur": {
+     "code": "NFL",
+     "nom": "Terre-Neuve, Régiment",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
+    },
+    "domicile": {
+     "code": "SNB",
+     "nom": "Saint John, Sea Dogs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Halifax)",
+    "heure_he": "6:00pm",
+    "arena": "TD Station"
+   },
+   {
+    "game_id": "32730",
+    "date": "2026-12-30",
+    "visiteur": {
+     "code": "Hal",
+     "nom": "Halifax, Mooseheads",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png"
+    },
+    "domicile": {
+     "code": "Cap",
+     "nom": "Cape Breton, Eagles",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Halifax)",
+    "heure_he": "6:00pm",
+    "arena": "Centre 200"
+   },
+   {
+    "game_id": "32989",
+    "date": "2026-12-30",
+    "visiteur": {
+     "code": "Rim",
+     "nom": "Rimouski, Océanic",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
+    },
+    "domicile": {
+     "code": "Que",
+     "nom": "Québec, Remparts",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Centre Vidéotron"
+   },
+   {
+    "game_id": "33053",
+    "date": "2026-12-30",
+    "visiteur": {
+     "code": "VdO",
+     "nom": "Val-d'Or, Foreurs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
+    },
+    "domicile": {
+     "code": "Rou",
+     "nom": "Rouyn-Noranda, Huskies",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Aréna Glencore"
+   },
+   {
+    "game_id": "32828",
+    "date": "2026-12-30",
+    "visiteur": {
+     "code": "Gat",
+     "nom": "Gatineau, Olympiques",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
+    },
+    "domicile": {
+     "code": "Dru",
+     "nom": "Drummondville, Voltigeurs",
+     "buts": "0",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
+    },
+    "statut": "À VENIR",
+    "detail": "",
+    "heure_locale": "7:00 pm (America/Toronto)",
+    "heure_he": "7:00pm",
+    "arena": "Centre Marcel Dionne"
+   }
+  ]
  },
  "prochains": [
-  {
-   "date": "2026-12-28",
-   "matchs": [
-    {
-     "game_id": "32729",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "SNB",
-      "nom": "Saint John, Sea Dogs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
-     },
-     "domicile": {
-      "code": "Cap",
-      "nom": "Cape Breton, Eagles",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "Centre 200"
-    },
-    {
-     "game_id": "32763",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "Hal",
-      "nom": "Halifax, Mooseheads",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png"
-     },
-     "domicile": {
-      "code": "Cha",
-      "nom": "Charlottetown, Islanders",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/7.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "Eastlink Centre"
-    },
-    {
-     "game_id": "32925",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "NFL",
-      "nom": "Terre-Neuve, Régiment",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
-     },
-     "domicile": {
-      "code": "Mon",
-      "nom": "Moncton, Wildcats",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/1.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "Centre Avenir"
-    },
-    {
-     "game_id": "33150",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "Vic",
-      "nom": "Victoriaville, Tigres",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png"
-     },
-     "domicile": {
-      "code": "She",
-      "nom": "Sherbrooke, Phœnix ",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Palais des Sports Léopold-Drolet"
-    },
-    {
-     "game_id": "33116",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "Que",
-      "nom": "Québec, Remparts",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
-     },
-     "domicile": {
-      "code": "Sha",
-      "nom": "Shawinigan, Cataractes",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Gervais Auto"
-    },
-    {
-     "game_id": "32860",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "Rou",
-      "nom": "Rouyn-Noranda, Huskies",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
-     },
-     "domicile": {
-      "code": "Gat",
-      "nom": "Gatineau, Olympiques",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Slush Puppie"
-    },
-    {
-     "game_id": "32827",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "BaC",
-      "nom": "Baie-Comeau, Drakkar",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
-     },
-     "domicile": {
-      "code": "Dru",
-      "nom": "Drummondville, Voltigeurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Marcel Dionne"
-    },
-    {
-     "game_id": "32701",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "VdO",
-      "nom": "Val-d'Or, Foreurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
-     },
-     "domicile": {
-      "code": "BLB",
-      "nom": "Blainville-Boisbriand, Armada",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Excellence Sports Rousseau"
-    },
-    {
-     "game_id": "33022",
-     "date": "2026-12-28",
-     "visiteur": {
-      "code": "Chi",
-      "nom": "Chicoutimi, Saguenéens",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
-     },
-     "domicile": {
-      "code": "Rim",
-      "nom": "Rimouski, Océanic",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Colisée Financière Sun Life"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "matchs": [
-    {
-     "game_id": "33151",
-     "date": "2026-12-29",
-     "visiteur": {
-      "code": "BaC",
-      "nom": "Baie-Comeau, Drakkar",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
-     },
-     "domicile": {
-      "code": "She",
-      "nom": "Sherbrooke, Phœnix ",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Palais des Sports Léopold-Drolet"
-    },
-    {
-     "game_id": "33216",
-     "date": "2026-12-29",
-     "visiteur": {
-      "code": "Sha",
-      "nom": "Shawinigan, Cataractes",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
-     },
-     "domicile": {
-      "code": "Vic",
-      "nom": "Victoriaville, Tigres",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Colisée Desjardins"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "matchs": [
-    {
-     "game_id": "33086",
-     "date": "2026-12-30",
-     "visiteur": {
-      "code": "NFL",
-      "nom": "Terre-Neuve, Régiment",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png"
-     },
-     "domicile": {
-      "code": "SNB",
-      "nom": "Saint John, Sea Dogs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "TD Station"
-    },
-    {
-     "game_id": "32730",
-     "date": "2026-12-30",
-     "visiteur": {
-      "code": "Hal",
-      "nom": "Halifax, Mooseheads",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png"
-     },
-     "domicile": {
-      "code": "Cap",
-      "nom": "Cape Breton, Eagles",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Halifax)",
-     "heure_he": "6:00pm",
-     "arena": "Centre 200"
-    },
-    {
-     "game_id": "32828",
-     "date": "2026-12-30",
-     "visiteur": {
-      "code": "Gat",
-      "nom": "Gatineau, Olympiques",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
-     },
-     "domicile": {
-      "code": "Dru",
-      "nom": "Drummondville, Voltigeurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Marcel Dionne"
-    },
-    {
-     "game_id": "32989",
-     "date": "2026-12-30",
-     "visiteur": {
-      "code": "Rim",
-      "nom": "Rimouski, Océanic",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png"
-     },
-     "domicile": {
-      "code": "Que",
-      "nom": "Québec, Remparts",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Centre Vidéotron"
-    },
-    {
-     "game_id": "33053",
-     "date": "2026-12-30",
-     "visiteur": {
-      "code": "VdO",
-      "nom": "Val-d'Or, Foreurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
-     },
-     "domicile": {
-      "code": "Rou",
-      "nom": "Rouyn-Noranda, Huskies",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "7:00 pm (America/Toronto)",
-     "heure_he": "7:00pm",
-     "arena": "Aréna Glencore"
-    }
-   ]
-  },
   {
    "date": "2026-12-31",
    "matchs": [
@@ -408,48 +206,6 @@
      "arena": "TD Station"
     },
     {
-     "game_id": "32666",
-     "date": "2026-12-31",
-     "visiteur": {
-      "code": "Chi",
-      "nom": "Chicoutimi, Saguenéens",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
-     },
-     "domicile": {
-      "code": "BaC",
-      "nom": "Baie-Comeau, Drakkar",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "2:00 pm (America/Toronto)",
-     "heure_he": "2:00pm",
-     "arena": "Centre sportif Alcoa"
-    },
-    {
-     "game_id": "32990",
-     "date": "2026-12-31",
-     "visiteur": {
-      "code": "Dru",
-      "nom": "Drummondville, Voltigeurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
-     },
-     "domicile": {
-      "code": "Que",
-      "nom": "Québec, Remparts",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "2:00 pm (America/Toronto)",
-     "heure_he": "2:00pm",
-     "arena": "Centre Vidéotron"
-    },
-    {
      "game_id": "33117",
      "date": "2026-12-31",
      "visiteur": {
@@ -469,48 +225,6 @@
      "heure_locale": "2:00 pm (America/Toronto)",
      "heure_he": "2:00pm",
      "arena": "Centre Gervais Auto"
-    },
-    {
-     "game_id": "33152",
-     "date": "2026-12-31",
-     "visiteur": {
-      "code": "Gat",
-      "nom": "Gatineau, Olympiques",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
-     },
-     "domicile": {
-      "code": "She",
-      "nom": "Sherbrooke, Phœnix ",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "2:00 pm (America/Toronto)",
-     "heure_he": "2:00pm",
-     "arena": "Palais des Sports Léopold-Drolet"
-    },
-    {
-     "game_id": "33182",
-     "date": "2026-12-31",
-     "visiteur": {
-      "code": "Rou",
-      "nom": "Rouyn-Noranda, Huskies",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
-     },
-     "domicile": {
-      "code": "VdO",
-      "nom": "Val-d'Or, Foreurs",
-      "buts": "0",
-      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
-     },
-     "statut": "À VENIR",
-     "detail": "",
-     "heure_locale": "2:00 pm (America/Toronto)",
-     "heure_he": "2:00pm",
-     "arena": "Centre Agnico Eagle"
     },
     {
      "game_id": "33217",
@@ -534,6 +248,90 @@
      "arena": "Colisée Desjardins"
     },
     {
+     "game_id": "33182",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Rou",
+      "nom": "Rouyn-Noranda, Huskies",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png"
+     },
+     "domicile": {
+      "code": "VdO",
+      "nom": "Val-d'Or, Foreurs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre Agnico Eagle"
+    },
+    {
+     "game_id": "33152",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Gat",
+      "nom": "Gatineau, Olympiques",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
+     },
+     "domicile": {
+      "code": "She",
+      "nom": "Sherbrooke, Phœnix ",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Palais des Sports Léopold-Drolet"
+    },
+    {
+     "game_id": "32990",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Dru",
+      "nom": "Drummondville, Voltigeurs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png"
+     },
+     "domicile": {
+      "code": "Que",
+      "nom": "Québec, Remparts",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre Vidéotron"
+    },
+    {
+     "game_id": "32666",
+     "date": "2026-12-31",
+     "visiteur": {
+      "code": "Chi",
+      "nom": "Chicoutimi, Saguenéens",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
+     },
+     "domicile": {
+      "code": "BaC",
+      "nom": "Baie-Comeau, Drakkar",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "2:00 pm (America/Toronto)",
+     "heure_he": "2:00pm",
+     "arena": "Centre sportif Alcoa"
+    },
+    {
      "game_id": "32926",
      "date": "2026-12-31",
      "visiteur": {
@@ -555,6 +353,116 @@
      "arena": "Centre Avenir"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "matchs": [
+    {
+     "game_id": "32927",
+     "date": "2027-01-02",
+     "visiteur": {
+      "code": "Cap",
+      "nom": "Cape Breton, Eagles",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png"
+     },
+     "domicile": {
+      "code": "Mon",
+      "nom": "Moncton, Wildcats",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/1.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Halifax)",
+     "heure_he": "3:00pm",
+     "arena": "Centre Avenir"
+    },
+    {
+     "game_id": "33088",
+     "date": "2027-01-02",
+     "visiteur": {
+      "code": "Cha",
+      "nom": "Charlottetown, Islanders",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/7.png"
+     },
+     "domicile": {
+      "code": "SNB",
+      "nom": "Saint John, Sea Dogs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Halifax)",
+     "heure_he": "3:00pm",
+     "arena": "TD Station"
+    },
+    {
+     "game_id": "32794",
+     "date": "2027-01-02",
+     "visiteur": {
+      "code": "Sha",
+      "nom": "Shawinigan, Cataractes",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png"
+     },
+     "domicile": {
+      "code": "Chi",
+      "nom": "Chicoutimi, Saguenéens",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Toronto)",
+     "heure_he": "4:00pm",
+     "arena": "Centre Georges-Vézina"
+    },
+    {
+     "game_id": "32861",
+     "date": "2027-01-02",
+     "visiteur": {
+      "code": "She",
+      "nom": "Sherbrooke, Phœnix ",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png"
+     },
+     "domicile": {
+      "code": "Gat",
+      "nom": "Gatineau, Olympiques",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Toronto)",
+     "heure_he": "4:00pm",
+     "arena": "Centre Slush Puppie"
+    },
+    {
+     "game_id": "33183",
+     "date": "2027-01-02",
+     "visiteur": {
+      "code": "BLB",
+      "nom": "Blainville-Boisbriand, Armada",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png"
+     },
+     "domicile": {
+      "code": "VdO",
+      "nom": "Val-d'Or, Foreurs",
+      "buts": "0",
+      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png"
+     },
+     "statut": "À VENIR",
+     "detail": "",
+     "heure_locale": "4:00 pm (America/Toronto)",
+     "heure_he": "4:00pm",
+     "arena": "Centre Agnico Eagle"
+    }
+   ]
   }
  ],
  "classement": [
@@ -564,142 +472,142 @@
     {
      "nom": "Québec, Remparts",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png",
-     "pj": "32",
-     "v": "25",
+     "pj": "33",
+     "v": "26",
      "d": "6",
      "dp": "1",
-     "bp": "134",
-     "bc": "87",
-     "pts": "51",
-     "an_pct": "23.3",
-     "dn_pct": "84.2",
-     "sequence": "1L"
+     "bp": "139",
+     "bc": "89",
+     "pts": "53",
+     "an_pct": "23.1",
+     "dn_pct": "84.6",
+     "sequence": "1W"
     },
     {
      "nom": "Saint John, Sea Dogs",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png",
-     "pj": "32",
-     "v": "22",
+     "pj": "33",
+     "v": "23",
      "d": "7",
      "dp": "3",
-     "bp": "132",
-     "bc": "100",
-     "pts": "47",
-     "an_pct": "29.0",
-     "dn_pct": "80.6",
-     "sequence": "1W"
+     "bp": "135",
+     "bc": "101",
+     "pts": "49",
+     "an_pct": "29.8",
+     "dn_pct": "81.1",
+     "sequence": "2W"
     },
     {
      "nom": "Halifax, Mooseheads",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png",
-     "pj": "31",
-     "v": "18",
+     "pj": "32",
+     "v": "19",
      "d": "9",
      "dp": "4",
-     "bp": "117",
-     "bc": "108",
-     "pts": "40",
-     "an_pct": "24.3",
-     "dn_pct": "74.3",
-     "sequence": "2W"
+     "bp": "120",
+     "bc": "110",
+     "pts": "42",
+     "an_pct": "23.8",
+     "dn_pct": "73.8",
+     "sequence": "3W"
     },
     {
      "nom": "Terre-Neuve, Régiment",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png",
-     "pj": "34",
+     "pj": "35",
      "v": "17",
-     "d": "13",
+     "d": "14",
      "dp": "4",
-     "bp": "113",
-     "bc": "111",
+     "bp": "116",
+     "bc": "116",
      "pts": "38",
-     "an_pct": "16.7",
-     "dn_pct": "76.4",
-     "sequence": "1L"
+     "an_pct": "16.6",
+     "dn_pct": "75.8",
+     "sequence": "2L"
     },
     {
      "nom": "Cape Breton, Eagles",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png",
-     "pj": "31",
+     "pj": "32",
      "v": "15",
-     "d": "11",
+     "d": "12",
      "dp": "5",
-     "bp": "105",
-     "bc": "93",
+     "bp": "106",
+     "bc": "96",
      "pts": "35",
-     "an_pct": "24.8",
-     "dn_pct": "80.7",
-     "sequence": "2L"
+     "an_pct": "24.1",
+     "dn_pct": "80.0",
+     "sequence": "3L"
     },
     {
      "nom": "Chicoutimi, Saguenéens",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png",
-     "pj": "31",
+     "pj": "32",
      "v": "15",
      "d": "13",
-     "dp": "3",
-     "bp": "103",
-     "bc": "103",
-     "pts": "33",
+     "dp": "4",
+     "bp": "105",
+     "bc": "106",
+     "pts": "34",
      "an_pct": "20.9",
-     "dn_pct": "83.5",
-     "sequence": "2L"
+     "dn_pct": "82.9",
+     "sequence": "3L"
     },
     {
      "nom": "Charlottetown, Islanders",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/7.png",
-     "pj": "33",
+     "pj": "34",
      "v": "15",
-     "d": "16",
+     "d": "17",
      "dp": "2",
-     "bp": "125",
-     "bc": "145",
+     "bp": "127",
+     "bc": "148",
      "pts": "32",
-     "an_pct": "22.6",
-     "dn_pct": "72.2",
-     "sequence": "1L"
+     "an_pct": "23.0",
+     "dn_pct": "72.6",
+     "sequence": "2L"
     },
     {
      "nom": "Rimouski, Océanic",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/18.png",
-     "pj": "31",
-     "v": "12",
+     "pj": "32",
+     "v": "13",
      "d": "14",
      "dp": "5",
-     "bp": "112",
-     "bc": "110",
-     "pts": "29",
-     "an_pct": "23.5",
-     "dn_pct": "81.2",
-     "sequence": "2W"
+     "bp": "115",
+     "bc": "112",
+     "pts": "31",
+     "an_pct": "24.0",
+     "dn_pct": "81.1",
+     "sequence": "3W"
     },
     {
      "nom": "Moncton, Wildcats",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/1.png",
-     "pj": "33",
-     "v": "13",
+     "pj": "34",
+     "v": "14",
      "d": "19",
      "dp": "1",
-     "bp": "101",
-     "bc": "131",
-     "pts": "27",
-     "an_pct": "26.4",
-     "dn_pct": "68.6",
-     "sequence": "1W"
+     "bp": "106",
+     "bc": "134",
+     "pts": "29",
+     "an_pct": "27.1",
+     "dn_pct": "68.9",
+     "sequence": "2W"
     },
     {
      "nom": "Baie-Comeau, Drakkar",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/16.png",
-     "pj": "31",
-     "v": "6",
-     "d": "22",
+     "pj": "33",
+     "v": "7",
+     "d": "23",
      "dp": "3",
-     "bp": "76",
-     "bc": "137",
-     "pts": "15",
-     "an_pct": "9.8",
-     "dn_pct": "75.2",
-     "sequence": "6L"
+     "bp": "85",
+     "bc": "148",
+     "pts": "17",
+     "an_pct": "10.4",
+     "dn_pct": "74.6",
+     "sequence": "1L"
     }
    ]
   },
@@ -709,114 +617,114 @@
     {
      "nom": "Val-d'Or, Foreurs",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png",
-     "pj": "31",
+     "pj": "32",
      "v": "22",
-     "d": "6",
+     "d": "7",
      "dp": "3",
      "bp": "129",
-     "bc": "86",
+     "bc": "88",
      "pts": "47",
-     "an_pct": "28.5",
-     "dn_pct": "78.5",
-     "sequence": "2L"
-    },
-    {
-     "nom": "Gatineau, Olympiques",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png",
-     "pj": "34",
-     "v": "18",
-     "d": "12",
-     "dp": "4",
-     "bp": "115",
-     "bc": "106",
-     "pts": "40",
-     "an_pct": "18.8",
-     "dn_pct": "76.7",
-     "sequence": "2W"
+     "an_pct": "27.8",
+     "dn_pct": "78.7",
+     "sequence": "3L"
     },
     {
      "nom": "Victoriaville, Tigres",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png",
-     "pj": "31",
-     "v": "19",
+     "pj": "33",
+     "v": "21",
      "d": "11",
      "dp": "1",
-     "bp": "128",
-     "bc": "120",
-     "pts": "39",
-     "an_pct": "27.7",
-     "dn_pct": "72.2",
-     "sequence": "1W"
+     "bp": "142",
+     "bc": "124",
+     "pts": "43",
+     "an_pct": "29.0",
+     "dn_pct": "73.3",
+     "sequence": "3W"
+    },
+    {
+     "nom": "Gatineau, Olympiques",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png",
+     "pj": "35",
+     "v": "19",
+     "d": "12",
+     "dp": "4",
+     "bp": "121",
+     "bc": "107",
+     "pts": "42",
+     "an_pct": "19.6",
+     "dn_pct": "77.9",
+     "sequence": "3W"
     },
     {
      "nom": "Sherbrooke, Phœnix ",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png",
-     "pj": "30",
-     "v": "16",
-     "d": "10",
+     "pj": "32",
+     "v": "17",
+     "d": "11",
      "dp": "4",
-     "bp": "105",
-     "bc": "89",
-     "pts": "36",
-     "an_pct": "20.7",
-     "dn_pct": "78.6",
-     "sequence": "1L"
+     "bp": "112",
+     "bc": "100",
+     "pts": "38",
+     "an_pct": "20.4",
+     "dn_pct": "78.0",
+     "sequence": "1W"
     },
     {
      "nom": "Rouyn-Noranda, Huskies",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png",
-     "pj": "32",
-     "v": "15",
-     "d": "11",
-     "dp": "6",
-     "bp": "95",
-     "bc": "100",
-     "pts": "36",
-     "an_pct": "26.3",
-     "dn_pct": "75.9",
-     "sequence": "4L"
-    },
-    {
-     "nom": "Drummondville, Voltigeurs",
-     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png",
      "pj": "33",
      "v": "15",
-     "d": "16",
-     "dp": "2",
-     "bp": "121",
-     "bc": "128",
-     "pts": "32",
-     "an_pct": "23.1",
-     "dn_pct": "78.3",
-     "sequence": "3W"
+     "d": "12",
+     "dp": "6",
+     "bp": "96",
+     "bc": "106",
+     "pts": "36",
+     "an_pct": "24.8",
+     "dn_pct": "75.0",
+     "sequence": "5L"
     },
     {
      "nom": "Blainville-Boisbriand, Armada",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/19.png",
-     "pj": "33",
-     "v": "14",
+     "pj": "34",
+     "v": "15",
      "d": "16",
      "dp": "3",
-     "bp": "91",
+     "bp": "93",
      "bc": "105",
-     "pts": "31",
-     "an_pct": "20.4",
-     "dn_pct": "80.3",
-     "sequence": "1W"
+     "pts": "33",
+     "an_pct": "20.2",
+     "dn_pct": "80.8",
+     "sequence": "2W"
+    },
+    {
+     "nom": "Drummondville, Voltigeurs",
+     "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/14.png",
+     "pj": "34",
+     "v": "15",
+     "d": "17",
+     "dp": "2",
+     "bp": "125",
+     "bc": "133",
+     "pts": "32",
+     "an_pct": "23.4",
+     "dn_pct": "78.3",
+     "sequence": "1L"
     },
     {
      "nom": "Shawinigan, Cataractes",
      "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png",
-     "pj": "30",
+     "pj": "32",
      "v": "12",
-     "d": "15",
+     "d": "17",
      "dp": "3",
-     "bp": "98",
-     "bc": "132",
+     "bp": "104",
+     "bc": "144",
      "pts": "27",
-     "an_pct": "25.7",
-     "dn_pct": "76.7",
-     "sequence": "2W"
+     "an_pct": "25.0",
+     "dn_pct": "75.9",
+     "sequence": "2L"
     }
    ]
   }
@@ -826,131 +734,121 @@
    "joueur": "Veilleux, Philippe",
    "equipe": "Val-d'Or, Foreurs",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png",
-   "pj": "31",
+   "pj": "32",
    "b": "27",
    "p": "35",
    "pts": "62",
-   "pun": "12"
-  },
-  {
-   "joueur": "Shilov, Egor",
-   "equipe": "Victoriaville, Tigres",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png",
-   "pj": "31",
-   "b": "19",
-   "p": "31",
-   "pts": "50",
-   "pun": "12"
+   "pun": "14"
   },
   {
    "joueur": "Desruisseaux, Thomas",
    "equipe": "Victoriaville, Tigres",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png",
-   "pj": "31",
-   "b": "16",
+   "pj": "33",
+   "b": "19",
+   "p": "36",
+   "pts": "55",
+   "pun": "26"
+  },
+  {
+   "joueur": "Shilov, Egor",
+   "equipe": "Victoriaville, Tigres",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png",
+   "pj": "33",
+   "b": "20",
    "p": "34",
-   "pts": "50",
-   "pun": "22"
+   "pts": "54",
+   "pun": "12"
   },
   {
    "joueur": "Glance, Jamie",
    "equipe": "Saint John, Sea Dogs",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png",
-   "pj": "32",
-   "b": "17",
+   "pj": "33",
+   "b": "20",
    "p": "28",
-   "pts": "45",
+   "pts": "48",
    "pun": "12"
   },
   {
    "joueur": "Lygitsakos, Chad",
    "equipe": "Shawinigan, Cataractes",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/13.png",
-   "pj": "30",
-   "b": "14",
-   "p": "29",
-   "pts": "43",
+   "pj": "32",
+   "b": "15",
+   "p": "31",
+   "pts": "46",
    "pun": "26"
-  },
-  {
-   "joueur": "Brisson, Nathan",
-   "equipe": "Val-d'Or, Foreurs",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png",
-   "pj": "31",
-   "b": "12",
-   "p": "30",
-   "pts": "42",
-   "pun": "51"
   },
   {
    "joueur": "Vlasov, Alexey",
    "equipe": "Victoriaville, Tigres",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/17.png",
-   "pj": "28",
-   "b": "22",
-   "p": "19",
-   "pts": "41",
+   "pj": "30",
+   "b": "23",
+   "p": "21",
+   "pts": "44",
    "pun": "22"
   },
   {
    "joueur": "Quinn, Nathan",
    "equipe": "Québec, Remparts",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png",
-   "pj": "31",
+   "pj": "32",
    "b": "19",
-   "p": "22",
-   "pts": "41",
+   "p": "23",
+   "pts": "42",
    "pun": "14"
   },
   {
-   "joueur": "Kennedy, Quinn",
-   "equipe": "Halifax, Mooseheads",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png",
-   "pj": "31",
-   "b": "11",
+   "joueur": "Brisson, Nathan",
+   "equipe": "Val-d'Or, Foreurs",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png",
+   "pj": "32",
+   "b": "12",
    "p": "30",
-   "pts": "41",
-   "pun": "30"
+   "pts": "42",
+   "pun": "51"
   },
   {
    "joueur": "Joseph, Alexis",
    "equipe": "Saint John, Sea Dogs",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png",
-   "pj": "29",
+   "pj": "30",
    "b": "18",
-   "p": "22",
-   "pts": "40",
-   "pun": "23"
+   "p": "23",
+   "pts": "41",
+   "pun": "25"
+  },
+  {
+   "joueur": "Kennedy, Quinn",
+   "equipe": "Halifax, Mooseheads",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/5.png",
+   "pj": "32",
+   "b": "11",
+   "p": "30",
+   "pts": "41",
+   "pun": "30"
   }
  ],
  "meneurs_gardiens": [
   {
-   "gardien": "Raymond, Alexandre",
-   "equipe": "Rouyn-Noranda, Huskies",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png",
-   "pj": "23",
-   "v": "12",
-   "moy": "2.42",
-   "pct": "0.900",
-   "blanch": "2"
-  },
-  {
    "gardien": "Déniger, Patrick",
    "equipe": "Québec, Remparts",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/9.png",
-   "pj": "22",
-   "v": "16",
-   "moy": "2.45",
-   "pct": "0.906",
+   "pj": "23",
+   "v": "17",
+   "moy": "2.43",
+   "pct": "0.908",
    "blanch": "2"
   },
   {
    "gardien": "Radkov, Arseni",
    "equipe": "Val-d'Or, Foreurs",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/15.png",
-   "pj": "17",
+   "pj": "18",
    "v": "12",
-   "moy": "2.48",
+   "moy": "2.46",
    "pct": "0.913",
    "blanch": "1"
   },
@@ -958,20 +856,30 @@
    "gardien": "Lee, Justin",
    "equipe": "Chicoutimi, Saguenéens",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/10.png",
-   "pj": "18",
+   "pj": "19",
    "v": "8",
-   "moy": "2.49",
-   "pct": "0.907",
+   "moy": "2.51",
+   "pct": "0.905",
    "blanch": "1"
   },
   {
    "gardien": "Beckman, Lucas",
    "equipe": "Cape Breton, Eagles",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/3.png",
+   "pj": "25",
+   "v": "12",
+   "moy": "2.54",
+   "pct": "0.908",
+   "blanch": "2"
+  },
+  {
+   "gardien": "Raymond, Alexandre",
+   "equipe": "Rouyn-Noranda, Huskies",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/11.png",
    "pj": "24",
    "v": "12",
    "moy": "2.57",
-   "pct": "0.908",
+   "pct": "0.894",
    "blanch": "2"
   },
   {
@@ -985,24 +893,24 @@
    "blanch": "1"
   },
   {
-   "gardien": "Labbé, Kyan",
-   "equipe": "Sherbrooke, Phœnix ",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png",
-   "pj": "21",
-   "v": "13",
-   "moy": "2.67",
-   "pct": "0.894",
-   "blanch": "3"
-  },
-  {
    "gardien": "Shaiikov, Danai",
    "equipe": "Gatineau, Olympiques",
    "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/12.png",
-   "pj": "26",
-   "v": "13",
-   "moy": "2.75",
-   "pct": "0.894",
+   "pj": "27",
+   "v": "14",
+   "moy": "2.69",
+   "pct": "0.897",
    "blanch": "1"
+  },
+  {
+   "gardien": "Labbé, Kyan",
+   "equipe": "Sherbrooke, Phœnix ",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/60.png",
+   "pj": "22",
+   "v": "13",
+   "moy": "2.76",
+   "pct": "0.891",
+   "blanch": "3"
   },
   {
    "gardien": "Gillham-Cirka, Nicolas",
@@ -1015,14 +923,14 @@
    "blanch": "2"
   },
   {
-   "gardien": "Proulx, Antoine",
-   "equipe": "Terre-Neuve, Régiment",
-   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/2.png",
-   "pj": "19",
-   "v": "10",
-   "moy": "3.01",
-   "pct": "0.900",
-   "blanch": "2"
+   "gardien": "Meloche, Samuel",
+   "equipe": "Saint John, Sea Dogs",
+   "logo": "https://assets.leaguestat.com/lhjmq/logos/50x50/8.png",
+   "pj": "23",
+   "v": "18",
+   "moy": "2.96",
+   "pct": "0.885",
+   "blanch": "0"
   }
  ],
  "saison_commencee": true
